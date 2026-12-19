@@ -82,6 +82,52 @@ It compares SQL results with independent calculations in pandas.
 python -m pytest --live -s tests/test_live.py
 ```
 
+## Website and Android app (optional)
+
+Both are extras on top of the assignment. They talk to one gateway API, which runs the same workflow as `main.py`.
+The Groq key stays on the computer running the gateway.
+
+**Start the website.** Finish the setup above, then install Node.js 22.13 or newer and
+[pnpm](https://pnpm.io/installation). From the project root, with the Python environment active:
+
+```bash
+python -m pip install -q -r gateway/requirements.txt
+pnpm install --frozen-lockfile
+pnpm --filter @novacart/web build
+python -m uvicorn gateway.main:app
+```
+
+Open http://127.0.0.1:8000. Press Ctrl+C in the terminal to stop.
+
+**Demo mode** uses scripted replies, needs no key and spends no quota. Both clients show "Demo data".
+It still needs the local embedding model that `build_index.py` downloads.
+
+```bash
+python -m uvicorn gateway.main:demo
+```
+
+Type one of these words as the question to play a scenario: `rag`, `sql`, `out`, `retry`, `search retry`, `sql retry`,
+`sql error`, `table`, `long`, `unverified`, `wait`, `error`.
+
+**Connect an Android phone.** The app needs Android 7 or newer and a 64-bit ARM phone.
+
+1. Copy `builds/novacart.apk` to the phone, open it and allow the install. Git ignores this file, so build it first in
+   a fresh clone.
+2. Put the phone and computer on the same Wi-Fi and start the gateway for the local network:
+   `python -m uvicorn gateway.main:app --host 0.0.0.0`. Use a trusted network, because anyone on it can then ask
+   questions with your Groq quota. Allow the connection if the firewall asks.
+3. Find the computer's Wi-Fi IP address. On macOS, run `ipconfig getifaddr en0`. On Windows, run `ipconfig`.
+4. In the app, open the gateway settings, enter `http://<that IP>:8000`, test the connection and save.
+
+**Build the APK** with JDK 17 and the Android SDK installed, and `JAVA_HOME` and `ANDROID_HOME` set. The result is
+signed with Android's debug key, which is fine for installing directly but not for an app store.
+
+```bash
+pnpm --filter @novacart/mobile release
+```
+
+**Check the apps:** `pnpm typecheck`, `pnpm lint` and `pnpm test`.
+
 ## How it works
 
 ```text
@@ -154,6 +200,9 @@ python build_index.py
 | `data/`, `scripts/` | Sources, PDFs, orders and data utilities |
 | `storage/` | Generated FAISS index and chunk metadata, ignored by Git |
 | `tests/` | Offline checks and opt-in live suite |
+| `gateway/` | API for the website and app, with demo mode |
+| `apps/web/`, `apps/mobile/` | React website and Expo Android app |
+| `packages/shared/` | Client code, types and design values used by both |
 
 ## Dependencies
 
@@ -170,8 +219,11 @@ python build_index.py
 | `duckdb` | Run in-memory SQL |
 | `pandas`, `pytest` | Reference calculations and test execution |
 
+The gateway adds FastAPI and Uvicorn, pinned in [gateway/requirements.txt](gateway/requirements.txt).
+
 ## Project notes
 
 [Requirements](docs/REQUIREMENTS.md) · [Architecture](docs/ARCHITECTURE.md) ·
 [Data plan](docs/DATA_PLAN.md) · [Implementation plan](docs/PLAN.md) ·
+[Website and app plan](docs/APPS_PLAN.md) ·
 [Rules](RULES.md) · [Agent instructions](AGENTS.md)

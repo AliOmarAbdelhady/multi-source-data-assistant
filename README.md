@@ -1,54 +1,177 @@
 # Multi-Source Intelligent Data Assistant
 
-An agentic assistant for a fictional online store, **NovaCart**. It classifies each question, routes it to
-document retrieval (RAG) or data querying (SQL), writes an answer from the evidence, and has a separate Judge
-Agent check that answer. Rejected answers go back to the stage that caused the problem, for at most 3 attempts.
+NovaCart is a fictional online store. This English command-line assistant answers product and
+policy questions from three PDFs and order questions from a CSV. A separate Judge checks each
+answer against its evidence. The assistant politely declines unsupported requests.
 
-> **Status: planning only.** No code, documents or dataset exist yet. Commands under "Planned usage" will work
-> once the phases in [docs/PLAN.md](docs/PLAN.md) are done.
+## Setup
 
-## How it works
+Install Python 3.12 and open a terminal in the project root. The PDFs and CSV are included.
+Choose the commands for your system.
 
-```text
-question -> classify intent -+-> RAG tool (3 PDFs, FAISS) ---+
-                             +-> SQL tool (CSV, DuckDB) -----+-> generate answer -> Judge
-                             +-> out of scope: polite decline                         |
-                                                                                      |
-                  approved ................................. return answer <----------+
-                  rejected, attempts left .................. retry retrieval, SQL or answer
-                  rejected, 3 attempts used ................ best answer + "not fully verified" notice
-```
-
-## Where things are
-
-| File | Read it for |
-|---|---|
-| [AGENTS.md](AGENTS.md) | Start here if you are the coding agent |
-| [RULES.md](RULES.md) | Hard rules and scope limits |
-| [docs/REQUIREMENTS.md](docs/REQUIREMENTS.md) | The assignment as numbered, checkable requirements |
-| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | Workflow, state, modules, retry logic |
-| [docs/DATA_PLAN.md](docs/DATA_PLAN.md) | Shared store facts, the 3 documents, the dataset, Orca steps |
-| [docs/PLAN.md](docs/PLAN.md) | Step-by-step phases, each with a finish check |
-
-## Planned dependencies
-
-Python 3.12 and: `langgraph`, `langchain-groq`, `langchain-text-splitters`, `sentence-transformers`,
-`faiss-cpu`, `duckdb`, `pandas`, `pypdf`, `reportlab`, `pydantic`, `python-dotenv`, `pytest`.
-Phase 1 pins the versions in `requirements.txt`.
-
-## Planned usage
+**macOS or Linux**
 
 ```bash
 python3.12 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
-cp .env.example .env          # then add your Groq API key
-
-python build_index.py         # build the vector index from the 3 PDFs
-python main.py                # interactive questions
-python main.py "What is the total revenue from completed orders?"
-python main.py --trace "How long do I have to return a laptop?"
-python -m pytest
+python -m pip install -q -r requirements.txt
+cp -n .env.example .env
 ```
 
-`--trace` prints the intent, evidence, Judge scores, feedback and retries.
+**Windows PowerShell**
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -q -r requirements.txt
+if (!(Test-Path .env)) { Copy-Item .env.example .env }
+```
+
+Create a key in the [Groq Console](https://console.groq.com/keys) and paste it after
+`GROQ_API_KEY=` in `.env`. Keep the key private. The default model is `openai/gpt-oss-120b`.
+You can skip the key for indexing and offline tests.
+
+On either system, build the local search index. First use downloads
+`sentence-transformers/all-MiniLM-L6-v2` from Hugging Face and requires internet access.
+
+```bash
+python build_index.py
+```
+
+## Ask a question
+
+With the environment active, choose a command below. In interactive mode (`python main.py`),
+press Enter on an empty line to exit. Each question stands alone.
+
+```bash
+python main.py --help
+python main.py
+python main.py "What is the total revenue from completed orders?"
+python main.py --trace "What warranty comes with the Laptop Pro 14?"
+```
+
+`--trace` shows the intent and each attempt's search query, PDF pages and similarity scores,
+or the SQL, result count and any error. It also shows Judge scores, feedback, suggestions
+and the retry target.
+
+| Intent | Example |
+|---|---|
+| RAG | How much does express delivery cost, and how long does it take? |
+| SQL | How many orders are there for each order status? |
+| OUT_OF_SCOPE | How many employees does NovaCart have? |
+
+**Limits.** Ask in English and focus on one request. Each question gets one intent, even if
+it spans two sources. All store data is synthetic. Questions and relevant evidence go to Groq.
+Free-tier rate limits can make an answer take a minute or more. A daily limit stops the run.
+
+## Tests
+
+After indexing, run the offline suite. It uses local retrieval, DuckDB and scripted model replies.
+It skips live checks. To prevent even a Hugging Face cache refresh, set `HF_HUB_OFFLINE=1`
+in your environment after the initial model download.
+
+```bash
+python -m pytest -q
+```
+
+The optional live suite requires a Groq key and spends API quota. It prints answers, traces,
+call counts and waits. It checks Judge decisions, unsupported questions and PDF answers.
+It compares SQL results with independent calculations in pandas.
+
+```bash
+python -m pytest --live -s tests/test_live.py
+```
+
+## How it works
+
+```text
+Question -> Classify
+              |-- OUT_OF_SCOPE -> Polite reply -> End
+              |-- RAG -> Search PDFs ----+
+              |-- SQL -> Query orders ---+-> Generate -> Judge
+                                                           |-- Approved -> Return answer
+                                                           |-- Rejected -> Retry the faulty stage
+                                                           +-- Third rejection -> Best answer + notice
+```
+
+- **Routing.** LangGraph sends the main request to one tool. Unsupported questions skip both tools,
+  generation and judging.
+- **Document search (RAG).** Each page is split into chunks of up to 800 characters with up to
+  150 characters of overlap to keep rules near their exceptions. Splitting prefers paragraphs,
+  lines, sentences and words in that order. FAISS ranks normalized embeddings by cosine similarity.
+  Answers cite the PDF filename and page.
+- **SQL.** The model writes SQL for each question. DuckDB loads the CSV into memory, disables
+  external access and locks its configuration. Its parser must find exactly one read-only
+  `SELECT`, optionally with `WITH`. The generator gets up to 50 rows and the full row count.
+- **Review.** The Judge checks whether the evidence answers the question before scoring the answer
+  for relevance, correctness, completeness and evidence support. Approval requires `Approved` and
+  at least 7/10 overall. A correct query can return zero rows.
+- **Retries.** Missing facts in the first 4 chunks force a new search for 6, then 8 if rejected again.
+  After a retry, the Judge may accept an honest statement that the documents lack the information.
+  Failed or insufficient SQL always triggers rejection and targets a new query. Answer mistakes
+  use the same evidence. Each retry uses Judge feedback.
+
+After three rejected attempts, the assistant returns the highest-scoring answer, preferring the
+latest in a tie, with this notice.
+
+> Note: this answer could not be fully verified after 3 attempts.
+
+## Data and regeneration
+
+Gemini Neon workers coordinated through Orca wrote the Markdown sources and the order generator
+using shared NovaCart facts. ReportLab renders the three PDFs in `data/documents/`.
+
+| PDF | Contents |
+|---|---|
+| `01_product_information.pdf` | Products, prices, care and warranty |
+| `02_shipping_and_delivery.pdf` | Processing, fees, tracking and delivery |
+| `03_returns_refunds_support.pdf` | Cancellation, returns, refunds and support |
+
+`data/structured/orders.csv` contains 1,500 synthetic orders from 2025, one product per order.
+Its columns are `order_id`, `customer_id`, `product`, `category`, `quantity`, `unit_price`,
+`order_date`, `order_status` and `payment_method`. Revenue is `quantity * unit_price` in USD.
+
+Run `python scripts/check_data.py` to validate the supplied files. To regenerate them, the following
+commands overwrite the CSV using seed `20250101`, render the PDFs from `data/sources/`, check
+the results and rebuild the index.
+
+```bash
+python scripts/generate_orders.py
+python scripts/render_documents.py
+python scripts/check_data.py
+python build_index.py
+```
+
+## Project structure
+
+| Path | Purpose |
+|---|---|
+| `main.py`, `build_index.py` | Command line and index builder |
+| `assistant/config.py`, `assistant/llm.py` | Settings and Groq client |
+| `assistant/graph.py`, `assistant/state.py`, `assistant/prompts.py` | Workflow, state, output models and instructions |
+| `assistant/agents/` | Classifier, generator and Judge |
+| `assistant/tools/` | PDF indexing, retrieval and SQL execution |
+| `data/`, `scripts/` | Sources, PDFs, orders and data utilities |
+| `storage/` | Generated FAISS index and chunk metadata, ignored by Git |
+| `tests/` | Offline checks and opt-in live suite |
+
+## Dependencies
+
+[requirements.txt](requirements.txt) pins the versions for Python 3.12.
+
+| Package | Role |
+|---|---|
+| `langgraph` | Routing and retries |
+| `langchain-groq` | Groq model calls |
+| `pydantic`, `python-dotenv` | Response validation and environment settings |
+| `pypdf`, `reportlab` | PDF extraction and rendering |
+| `langchain-text-splitters` | Split pages into overlapping chunks |
+| `sentence-transformers`, `faiss-cpu` | Text embeddings and vector search |
+| `duckdb` | Run in-memory SQL |
+| `pandas`, `pytest` | Reference calculations and test execution |
+
+## Project notes
+
+[Requirements](docs/REQUIREMENTS.md) · [Architecture](docs/ARCHITECTURE.md) ·
+[Data plan](docs/DATA_PLAN.md) · [Implementation plan](docs/PLAN.md) ·
+[Rules](RULES.md) · [Agent instructions](AGENTS.md)

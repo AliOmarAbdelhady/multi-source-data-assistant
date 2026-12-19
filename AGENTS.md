@@ -9,12 +9,13 @@ Instructions for the coding agent working in this repo.
 ## Before you write anything
 
 Read in this order: `RULES.md`, `docs/REQUIREMENTS.md`, `docs/ARCHITECTURE.md`, `docs/DATA_PLAN.md`, `docs/PLAN.md`.
+For the gateway, website or Android app, also read `docs/APPS_PLAN.md`.
 
-**Do not start implementing until the user tells you to.** The repo currently holds plans only.
+The user has approved all phases, 1 to 12.
 
 ## How to work
 
-1. Find the first phase in `docs/PLAN.md` with unticked steps. Work on that phase only.
+1. Find the first phase in `docs/PLAN.md` or `docs/APPS_PLAN.md` with unticked steps, or take the one you were given.
 2. Do its steps in order.
 3. Run its finish check. Fix problems until it passes.
 4. Tick the boxes, commit locally, and report what changed, what you ran and the result.

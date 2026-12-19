@@ -15,3 +15,11 @@ storage/
 .ipynb_checkpoints/
 
 .DS_Store
+
+node_modules/
+dist/
+.expo/
+apps/mobile/android/
+*.tsbuildinfo
+coverage/
+builds/

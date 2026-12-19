@@ -1,0 +1,17 @@
+{
+  "name": "novacart",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm -r --parallel run dev",
+    "test": "pnpm -r run test",
+    "lint": "pnpm -r run lint",
+    "typecheck": "pnpm -r run typecheck",
+    "build": "pnpm -r run build"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.3",
+    "eslint": "10.17.0",
+    "typescript-eslint": "8.76.0"
+  },
+  "packageManager": "pnpm@12.25.1"
+}

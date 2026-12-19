@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "NovaCart",
+    "slug": "novacart",
+    "platforms": ["android"],
+    "android": { "package": "com.novacart.assistant" },
+    "plugins": [
+      ["expo-build-properties", { "android": { "usesCleartextTraffic": true } }]
+    ]
+  }
+}

@@ -18,3 +18,31 @@ export const examples = {
 } as const
 
 export const demoQuestions = ['rag', 'sql', 'out', 'retry', 'search retry', 'sql retry', 'sql error', 'table', 'long', 'unverified', 'wait', 'error', 'error provider', 'error not ready', 'error busy'] as const
+
+const documentTitles = new Map([
+  ['01_product_information.pdf', 'Product information'],
+  ['02_shipping_and_delivery.pdf', 'Shipping and delivery'],
+  ['03_returns_refunds_support.pdf', 'Returns, refunds and support'],
+])
+
+export function documentTitle(document: string): string {
+  return documentTitles.get(document) ?? document
+}
+
+// The PDFs contain short, unpunctuated headings and table rows. Long lines
+// usually wrap at the page margin, even in the middle of a numbered step.
+export function passageParagraphs(text: string): string[] {
+  const paragraphs: string[] = []
+  let previous = ''
+  const item = /^(?:[-*•▪–]|\d+[.)])\s+/
+  const heading = (s: string) => /^[A-Z]/.test(s) && s.length <= 70 && !/[.,;:?!]$/.test(s)
+  for (const raw of text.split(/\r?\n/)) {
+    const line = raw.trim()
+    const boundary = !previous || item.test(line) || (heading(previous) && !/^[a-z]/.test(line)) ||
+      (heading(line) && !previous.endsWith(',')) || (/[.!?:]$/.test(previous) && /^[A-Z]/.test(line))
+    if (line && boundary) paragraphs.push(line)
+    else if (line) paragraphs[paragraphs.length - 1] += ' ' + line
+    previous = line
+  }
+  return paragraphs
+}

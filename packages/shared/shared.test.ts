@@ -1,5 +1,5 @@
 import { expect, test } from 'vitest'
-import { ask, createParser, initialState, reduceEvent } from './index'
+import { ask, createParser, documentTitle, passageParagraphs, initialState, reduceEvent } from './index'
 import type { GatewayEvent, Verdict } from './types'
 
 const bytes = new TextEncoder()
@@ -83,4 +83,25 @@ test('rejected answer keeps its verdict and shares evidence with the correction'
   expect(state.final?.answer).toBe('1,500')
   expect(state.steps).toHaveLength(2)
   expect(initialState.attempts).toHaveLength(0)
+})
+
+test('document names have readable titles and preserve unknown filenames', () => {
+  expect(documentTitle('03_returns_refunds_support.pdf')).toBe('Returns, refunds and support')
+  expect(documentTitle('01_product_information.pdf')).toBe('Product information')
+  expect(documentTitle('02_shipping_and_delivery.pdf')).toBe('Shipping and delivery')
+  expect(documentTitle('Other.pdf')).toBe('Other.pdf')
+})
+
+test('PDF wrap joins continuations and preserves structure', () => {
+  expect(passageParagraphs('Refunds\n- Failed inspection: Parcels missing original packaging or accessories may be sent back at your\nexpense, or accepted at warehouse discretion.\n- Delayed postings: Check your bank.\nDamaged, Faulty or Incorrect Items\n1. Your order ID and the\naffected product name.\n2. A description.\n\nContact us.')).toEqual([
+    'Refunds', '- Failed inspection: Parcels missing original packaging or accessories may be sent back at your expense, or accepted at warehouse discretion.',
+    '- Delayed postings: Check your bank.', 'Damaged, Faulty or Incorrect Items',
+    '1. Your order ID and the affected product name.', '2. A description.', 'Contact us.',
+  ])
+})
+
+test('short PDF rows and short sentences also wrap', () => {
+  expect(passageParagraphs('Electronics 14 days from\ndelivery\nParcels may be sent back at your\nexpense.')).toEqual([
+    'Electronics 14 days from delivery', 'Parcels may be sent back at your expense.',
+  ])
 })

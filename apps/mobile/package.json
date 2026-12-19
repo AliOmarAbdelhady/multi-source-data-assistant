@@ -6,6 +6,7 @@
     "lint": "eslint .",
     "test": "jest --runInBand",
     "dev": "expo start",
+    "release": "node --experimental-strip-types release.mts",
     "build": "expo export --platform android"
   },
   "devDependencies": {

@@ -17,4 +17,4 @@ export const examples = {
   OUT_OF_SCOPE: 'What is NovaCart’s stock price?',
 } as const
 
-export const demoQuestions = ['retry', 'unverified', 'wait', 'error'] as const
+export const demoQuestions = ['rag', 'sql', 'out', 'retry', 'search retry', 'sql retry', 'sql error', 'table', 'long', 'unverified', 'wait', 'error', 'error provider', 'error not ready', 'error busy'] as const

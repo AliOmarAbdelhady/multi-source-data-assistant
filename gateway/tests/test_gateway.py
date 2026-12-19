@@ -148,3 +148,57 @@ def test_model_startup_failure(monkeypatch):
     monkeypatch.setattr(main, "embedding_model", unavailable)
     with TestClient(main.demo) as client:
         assert ask(client, "orders") == [events.error("not_ready")]
+
+
+@pytest.mark.parametrize("prefix", ["", "demo: "])
+def test_sql_scenarios(prefix):
+    with TestClient(main.demo) as client:
+        for name in ("sql retry", "sql error"):
+            result = ask(client, prefix + name)
+            first, second = [e["evidence"] for e in result if e["type"] == "evidence"]
+            rejected, approved = [e["verdict"] for e in result if e["type"] == "verdict"]
+            assert rejected["retry_target"] == "sql" and not rejected["evidence_sufficient"]
+            assert rejected["feedback"] and rejected["suggestions"]
+            assert approved["decision"] == "Approved"
+            if name == "sql error":
+                assert "purchase_id" in first["error"] and not first["rows"]
+            else:
+                assert not first["error"] and "Completed" in first["sql"]
+                assert 0 < first["rows"][0][0] < 1500
+            assert second["rows"] == [[1500]] and not second["error"]
+            assert result[-1]["verified"] and result[-1]["attempts"] == 2
+
+        result = ask(client, prefix + "table")
+        table = result[3]["evidence"]
+        assert len(table["columns"]) == 9 and table["row_count"] == 1500
+        assert len(table["rows"]) == 50 and all(len(row) == 9 for row in table["rows"])
+        assert "50 of 1,500" in result[-1]["answer"]
+
+
+@pytest.mark.parametrize("prefix", ["", "demo: "])
+def test_search_scenarios(prefix, monkeypatch):
+    queries = []
+
+    def retrieve(query, limit):
+        queries.append((query, limit))
+        text = "Category Return Window" if query == demo.RETURN_QUESTION else "How to Return an Item"
+        return [dict(text=text, page=1, document="returns.pdf", score=0.9)]
+
+    monkeypatch.setattr("assistant.tools.rag_tool.retrieve", retrieve)
+    with TestClient(main.demo) as client:
+        result = ask(client, prefix + "search retry")
+        assert queries == [(demo.BROAD_QUESTION, 4), (demo.RETURN_QUESTION, 6)]
+        first, last = [e["verdict"] for e in result if e["type"] == "verdict"]
+        assert not first["evidence_sufficient"] and first["retry_target"] == "retrieval"
+        assert last["evidence_sufficient"] and last["decision"] == "Approved"
+        assert result[-1]["attempts"] == 2 and "30-day" in result[-1]["answer"]
+        answer = ask(client, prefix + "long")[-1]["answer"]
+        assert all(part in answer for part in ("## ", "**", "\n- ", "| --- |", "returns.pdf, p. 1"))
+
+
+@pytest.mark.parametrize("prefix", ["", "demo: "])
+def test_demo_errors(prefix):
+    with TestClient(main.demo) as client:
+        for name, code in [("error", "daily_limit"), ("error provider", "provider"),
+                           ("error not ready", "not_ready"), ("error busy", "busy")]:
+            assert ask(client, prefix + name)[-1] == events.error(code)

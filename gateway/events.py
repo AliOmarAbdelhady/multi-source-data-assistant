@@ -7,7 +7,7 @@ from threading import Event
 from assistant import config
 from assistant.graph import build_graph
 from assistant.llm import create_llm
-from gateway.demo import RETURN_QUESTION, scripted
+from gateway.demo import graph_question, pause, scenario_name, scripted
 
 MESSAGES = {
     "busy": "Another question is running. Try again shortly.",
@@ -44,9 +44,11 @@ def run(question: str, demo: bool, stopped: Event, emit: Callable[[dict], None])
         if kind == "retry":
             emit(dict(type="waiting", seconds=seconds))
 
+    if demo and scenario_name(question) == "error busy":
+        return error("busy")
     llm = scripted(question, notify) if demo else create_llm(on_request=notify)
-    if demo and question.lower() in ("rag", "demo: rag"):
-        question = RETURN_QUESTION
+    if demo:
+        question = graph_question(question)
     graph = build_graph(llm)
     attempt = 0
     intent = None
@@ -58,6 +60,10 @@ def run(question: str, demo: bool, stopped: Event, emit: Callable[[dict], None])
             if "input" in item and stage in {"classify", "retrieve", "query_sql", "generate", "judge"}:
                 number = attempt if stage == "judge" else attempt + 1
                 emit(dict(type="stage", stage=stage, attempt=number))
+                if demo:
+                    pause()
+                    if stopped.is_set():
+                        break
             continue
         for update in item.values():
             if "intent" in update:

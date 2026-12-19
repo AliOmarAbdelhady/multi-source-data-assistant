@@ -1,0 +1,1501 @@
+order_id,customer_id,product,category,quantity,unit_price,order_date,order_status,payment_method
+ORD-00001,CUST-161,Water Bottle,Sports,1,19.00,2025-01-01,Completed,Credit Card
+ORD-00002,CUST-048,Coffee Maker,Home & Kitchen,3,89.00,2025-01-01,Cancelled,Debit Card
+ORD-00003,CUST-181,Portable Charger,Electronics,3,39.00,2025-01-01,Completed,Cash on Delivery
+ORD-00004,CUST-029,Air Fryer XL,Home & Kitchen,1,119.00,2025-01-02,Completed,Cash on Delivery
+ORD-00005,CUST-124,Laptop Pro 14,Electronics,1,1199.00,2025-01-02,Completed,Debit Card
+ORD-00006,CUST-115,Yoga Mat,Sports,1,29.00,2025-01-02,Completed,Credit Card
+ORD-00007,CUST-173,Coffee Maker,Home & Kitchen,1,89.00,2025-01-02,Completed,PayPal
+ORD-00008,CUST-216,Dumbbell Set,Sports,2,135.00,2025-01-02,Completed,Debit Card
+ORD-00009,CUST-224,Denim Jacket,Fashion,2,79.00,2025-01-02,Returned,PayPal
+ORD-00010,CUST-156,Dumbbell Set,Sports,2,135.00,2025-01-03,Completed,Debit Card
+ORD-00011,CUST-227,Backpack,Fashion,2,65.00,2025-01-03,Completed,PayPal
+ORD-00012,CUST-029,Fitness Tracker,Sports,2,99.00,2025-01-04,Completed,PayPal
+ORD-00013,CUST-100,Skincare Set,Beauty,1,72.00,2025-01-05,Completed,Debit Card
+ORD-00014,CUST-063,Air Fryer XL,Home & Kitchen,4,119.00,2025-01-05,Completed,Debit Card
+ORD-00015,CUST-041,Water Bottle,Sports,1,19.00,2025-01-06,Completed,Debit Card
+ORD-00016,CUST-130,Coffee Maker,Home & Kitchen,2,89.00,2025-01-06,Completed,Credit Card
+ORD-00017,CUST-161,Smartwatch S2,Electronics,2,229.00,2025-01-06,Completed,Credit Card
+ORD-00018,CUST-090,Air Fryer XL,Home & Kitchen,1,119.00,2025-01-06,Completed,Credit Card
+ORD-00019,CUST-004,Wireless Headphones,Electronics,2,149.00,2025-01-07,Completed,Credit Card
+ORD-00020,CUST-137,Perfume 50ml,Beauty,1,84.00,2025-01-07,Completed,Credit Card
+ORD-00021,CUST-179,Running Shoes,Fashion,1,95.00,2025-01-07,Completed,Credit Card
+ORD-00022,CUST-228,Dumbbell Set,Sports,3,135.00,2025-01-08,Completed,Cash on Delivery
+ORD-00023,CUST-204,Wireless Headphones,Electronics,1,149.00,2025-01-08,Completed,Cash on Delivery
+ORD-00024,CUST-208,Leather Wallet,Fashion,2,45.00,2025-01-09,Completed,Cash on Delivery
+ORD-00025,CUST-059,Wireless Headphones,Electronics,4,149.00,2025-01-09,Completed,Credit Card
+ORD-00026,CUST-061,Water Bottle,Sports,1,19.00,2025-01-09,Completed,PayPal
+ORD-00027,CUST-100,Wireless Headphones,Electronics,1,149.00,2025-01-09,Completed,Debit Card
+ORD-00028,CUST-122,Skincare Set,Beauty,1,72.00,2025-01-09,Completed,Cash on Delivery
+ORD-00029,CUST-049,Air Fryer XL,Home & Kitchen,2,119.00,2025-01-10,Completed,Credit Card
+ORD-00030,CUST-204,Fitness Tracker,Sports,2,99.00,2025-01-10,Completed,Credit Card
+ORD-00031,CUST-208,Skincare Set,Beauty,2,72.00,2025-01-10,Cancelled,Credit Card
+ORD-00032,CUST-221,Water Bottle,Sports,1,19.00,2025-01-10,Completed,Credit Card
+ORD-00033,CUST-033,Air Fryer XL,Home & Kitchen,1,119.00,2025-01-10,Completed,Credit Card
+ORD-00034,CUST-015,Water Bottle,Sports,2,19.00,2025-01-11,Completed,Credit Card
+ORD-00035,CUST-216,Running Shoes,Fashion,1,95.00,2025-01-11,Completed,Debit Card
+ORD-00036,CUST-056,Leather Wallet,Fashion,2,45.00,2025-01-11,Completed,Credit Card
+ORD-00037,CUST-219,Smartwatch S2,Electronics,1,229.00,2025-01-11,Completed,Credit Card
+ORD-00038,CUST-235,Skincare Set,Beauty,2,72.00,2025-01-12,Completed,PayPal
+ORD-00039,CUST-161,Water Bottle,Sports,5,19.00,2025-01-12,Completed,Debit Card
+ORD-00040,CUST-006,Water Bottle,Sports,2,19.00,2025-01-12,Completed,Cash on Delivery
+ORD-00041,CUST-013,Portable Charger,Electronics,5,39.00,2025-01-13,Completed,Credit Card
+ORD-00042,CUST-101,Denim Jacket,Fashion,2,79.00,2025-01-13,Completed,Debit Card
+ORD-00043,CUST-009,Wireless Headphones,Electronics,1,149.00,2025-01-13,Completed,Credit Card
+ORD-00044,CUST-058,Air Fryer XL,Home & Kitchen,1,119.00,2025-01-14,Cancelled,Debit Card
+ORD-00045,CUST-234,Smartwatch S2,Electronics,1,229.00,2025-01-14,Completed,Credit Card
+ORD-00046,CUST-032,Portable Charger,Electronics,5,39.00,2025-01-14,Completed,Debit Card
+ORD-00047,CUST-042,Portable Charger,Electronics,2,39.00,2025-01-14,Cancelled,Cash on Delivery
+ORD-00048,CUST-152,Backpack,Fashion,1,65.00,2025-01-15,Completed,Cash on Delivery
+ORD-00049,CUST-161,Portable Charger,Electronics,2,39.00,2025-01-15,Completed,Credit Card
+ORD-00050,CUST-227,Portable Charger,Electronics,3,39.00,2025-01-15,Completed,Credit Card
+ORD-00051,CUST-056,Coffee Maker,Home & Kitchen,1,89.00,2025-01-16,Completed,Debit Card
+ORD-00052,CUST-134,Air Fryer XL,Home & Kitchen,1,119.00,2025-01-16,Completed,Credit Card
+ORD-00053,CUST-007,Water Bottle,Sports,3,19.00,2025-01-16,Completed,Cash on Delivery
+ORD-00054,CUST-114,Fitness Tracker,Sports,2,99.00,2025-01-17,Completed,Debit Card
+ORD-00055,CUST-103,Wireless Headphones,Electronics,2,149.00,2025-01-17,Completed,Cash on Delivery
+ORD-00056,CUST-191,Running Shoes,Fashion,4,95.00,2025-01-18,Completed,PayPal
+ORD-00057,CUST-140,Perfume 50ml,Beauty,1,84.00,2025-01-18,Completed,Credit Card
+ORD-00058,CUST-160,Wireless Headphones,Electronics,1,149.00,2025-01-18,Completed,PayPal
+ORD-00059,CUST-053,Wireless Headphones,Electronics,1,149.00,2025-01-19,Completed,Cash on Delivery
+ORD-00060,CUST-126,Running Shoes,Fashion,2,95.00,2025-01-19,Completed,Cash on Delivery
+ORD-00061,CUST-055,Backpack,Fashion,1,65.00,2025-01-19,Completed,PayPal
+ORD-00062,CUST-204,Wireless Headphones,Electronics,2,149.00,2025-01-21,Completed,Credit Card
+ORD-00063,CUST-112,Air Fryer XL,Home & Kitchen,1,119.00,2025-01-22,Completed,Credit Card
+ORD-00064,CUST-048,Yoga Mat,Sports,1,29.00,2025-01-23,Completed,PayPal
+ORD-00065,CUST-216,Running Shoes,Fashion,1,95.00,2025-01-23,Completed,Credit Card
+ORD-00066,CUST-024,Air Fryer XL,Home & Kitchen,1,119.00,2025-01-23,Completed,PayPal
+ORD-00067,CUST-155,Hair Dryer,Beauty,1,58.00,2025-01-24,Completed,Cash on Delivery
+ORD-00068,CUST-070,Smartwatch S2,Electronics,2,229.00,2025-01-24,Completed,PayPal
+ORD-00069,CUST-221,Yoga Mat,Sports,5,29.00,2025-01-25,Returned,PayPal
+ORD-00070,CUST-229,Water Bottle,Sports,4,19.00,2025-01-25,Returned,PayPal
+ORD-00071,CUST-051,Wireless Headphones,Electronics,2,149.00,2025-01-25,Returned,PayPal
+ORD-00072,CUST-114,Coffee Maker,Home & Kitchen,2,89.00,2025-01-26,Completed,PayPal
+ORD-00073,CUST-008,Water Bottle,Sports,1,19.00,2025-01-26,Cancelled,Debit Card
+ORD-00074,CUST-161,Portable Charger,Electronics,2,39.00,2025-01-26,Returned,Credit Card
+ORD-00075,CUST-046,Running Shoes,Fashion,1,95.00,2025-01-26,Completed,PayPal
+ORD-00076,CUST-100,Wireless Headphones,Electronics,3,149.00,2025-01-27,Completed,Cash on Delivery
+ORD-00077,CUST-224,Perfume 50ml,Beauty,1,84.00,2025-01-28,Completed,PayPal
+ORD-00078,CUST-093,Yoga Mat,Sports,4,29.00,2025-01-28,Completed,Debit Card
+ORD-00079,CUST-056,Wireless Headphones,Electronics,1,149.00,2025-01-28,Cancelled,Debit Card
+ORD-00080,CUST-043,Fitness Tracker,Sports,5,99.00,2025-01-28,Completed,PayPal
+ORD-00081,CUST-170,Desk Lamp,Home & Kitchen,1,34.00,2025-01-29,Completed,Debit Card
+ORD-00082,CUST-019,Denim Jacket,Fashion,1,79.00,2025-01-29,Completed,Credit Card
+ORD-00083,CUST-056,Wireless Headphones,Electronics,3,149.00,2025-01-30,Completed,Credit Card
+ORD-00084,CUST-194,Wireless Headphones,Electronics,1,149.00,2025-01-30,Completed,Credit Card
+ORD-00085,CUST-231,Yoga Mat,Sports,1,29.00,2025-01-30,Completed,Credit Card
+ORD-00086,CUST-063,Running Shoes,Fashion,2,95.00,2025-01-30,Completed,PayPal
+ORD-00087,CUST-218,Running Shoes,Fashion,1,95.00,2025-01-30,Cancelled,Cash on Delivery
+ORD-00088,CUST-215,Skincare Set,Beauty,2,72.00,2025-01-30,Completed,Credit Card
+ORD-00089,CUST-217,Denim Jacket,Fashion,3,79.00,2025-01-31,Completed,Credit Card
+ORD-00090,CUST-122,Yoga Mat,Sports,2,29.00,2025-01-31,Completed,PayPal
+ORD-00091,CUST-104,Yoga Mat,Sports,2,29.00,2025-01-31,Completed,Debit Card
+ORD-00092,CUST-174,Yoga Mat,Sports,3,29.00,2025-01-31,Completed,Credit Card
+ORD-00093,CUST-063,Dumbbell Set,Sports,1,135.00,2025-01-31,Completed,Credit Card
+ORD-00094,CUST-062,Desk Lamp,Home & Kitchen,3,34.00,2025-01-31,Completed,Debit Card
+ORD-00095,CUST-124,Skincare Set,Beauty,2,72.00,2025-02-01,Completed,PayPal
+ORD-00096,CUST-132,Denim Jacket,Fashion,2,79.00,2025-02-01,Completed,Credit Card
+ORD-00097,CUST-133,Coffee Maker,Home & Kitchen,3,89.00,2025-02-01,Completed,Cash on Delivery
+ORD-00098,CUST-035,Cookware Set,Home & Kitchen,3,159.00,2025-02-01,Cancelled,Debit Card
+ORD-00099,CUST-126,Perfume 50ml,Beauty,3,84.00,2025-02-02,Completed,PayPal
+ORD-00100,CUST-119,Perfume 50ml,Beauty,2,84.00,2025-02-02,Cancelled,Cash on Delivery
+ORD-00101,CUST-161,Portable Charger,Electronics,4,39.00,2025-02-03,Completed,PayPal
+ORD-00102,CUST-063,Running Shoes,Fashion,1,95.00,2025-02-03,Completed,PayPal
+ORD-00103,CUST-236,Denim Jacket,Fashion,4,79.00,2025-02-03,Cancelled,Cash on Delivery
+ORD-00104,CUST-204,Laptop Pro 14,Electronics,2,1199.00,2025-02-04,Cancelled,Credit Card
+ORD-00105,CUST-001,Running Shoes,Fashion,4,95.00,2025-02-04,Completed,Debit Card
+ORD-00106,CUST-226,Backpack,Fashion,1,65.00,2025-02-04,Completed,Credit Card
+ORD-00107,CUST-108,Portable Charger,Electronics,1,39.00,2025-02-05,Returned,Cash on Delivery
+ORD-00108,CUST-217,Wireless Headphones,Electronics,3,149.00,2025-02-05,Completed,PayPal
+ORD-00109,CUST-152,Running Shoes,Fashion,2,95.00,2025-02-05,Completed,Debit Card
+ORD-00110,CUST-013,Perfume 50ml,Beauty,2,84.00,2025-02-05,Completed,Credit Card
+ORD-00111,CUST-125,Wireless Headphones,Electronics,1,149.00,2025-02-06,Completed,Credit Card
+ORD-00112,CUST-216,Fitness Tracker,Sports,2,99.00,2025-02-06,Completed,Credit Card
+ORD-00113,CUST-072,Skincare Set,Beauty,1,72.00,2025-02-06,Completed,Debit Card
+ORD-00114,CUST-071,Perfume 50ml,Beauty,5,84.00,2025-02-07,Completed,Debit Card
+ORD-00115,CUST-161,Air Fryer XL,Home & Kitchen,1,119.00,2025-02-07,Completed,PayPal
+ORD-00116,CUST-114,Hair Dryer,Beauty,1,58.00,2025-02-07,Completed,Credit Card
+ORD-00117,CUST-006,Electric Toothbrush,Beauty,2,69.00,2025-02-07,Completed,PayPal
+ORD-00118,CUST-165,Portable Charger,Electronics,4,39.00,2025-02-07,Completed,PayPal
+ORD-00119,CUST-108,Water Bottle,Sports,1,19.00,2025-02-07,Completed,Credit Card
+ORD-00120,CUST-121,Electric Toothbrush,Beauty,3,69.00,2025-02-07,Completed,Credit Card
+ORD-00121,CUST-053,Yoga Mat,Sports,2,29.00,2025-02-08,Completed,Cash on Delivery
+ORD-00122,CUST-156,Fitness Tracker,Sports,1,99.00,2025-02-08,Completed,PayPal
+ORD-00123,CUST-063,Fitness Tracker,Sports,5,99.00,2025-02-08,Completed,Credit Card
+ORD-00124,CUST-137,Backpack,Fashion,1,65.00,2025-02-09,Completed,Debit Card
+ORD-00125,CUST-224,Desk Lamp,Home & Kitchen,2,34.00,2025-02-09,Completed,Credit Card
+ORD-00126,CUST-203,Portable Charger,Electronics,2,39.00,2025-02-09,Completed,Credit Card
+ORD-00127,CUST-150,Perfume 50ml,Beauty,5,84.00,2025-02-09,Completed,Cash on Delivery
+ORD-00128,CUST-122,Hair Dryer,Beauty,2,58.00,2025-02-10,Completed,PayPal
+ORD-00129,CUST-053,Wireless Headphones,Electronics,2,149.00,2025-02-10,Completed,Credit Card
+ORD-00130,CUST-232,Denim Jacket,Fashion,1,79.00,2025-02-10,Completed,Credit Card
+ORD-00131,CUST-090,Hair Dryer,Beauty,1,58.00,2025-02-11,Returned,Debit Card
+ORD-00132,CUST-219,Water Bottle,Sports,1,19.00,2025-02-12,Completed,Debit Card
+ORD-00133,CUST-122,Wireless Headphones,Electronics,1,149.00,2025-02-12,Completed,PayPal
+ORD-00134,CUST-056,Coffee Maker,Home & Kitchen,1,89.00,2025-02-12,Completed,Debit Card
+ORD-00135,CUST-206,Running Shoes,Fashion,3,95.00,2025-02-12,Completed,PayPal
+ORD-00136,CUST-217,Portable Charger,Electronics,1,39.00,2025-02-13,Returned,Credit Card
+ORD-00137,CUST-130,Coffee Maker,Home & Kitchen,1,89.00,2025-02-13,Completed,Debit Card
+ORD-00138,CUST-161,Skincare Set,Beauty,1,72.00,2025-02-14,Completed,PayPal
+ORD-00139,CUST-213,Fitness Tracker,Sports,1,99.00,2025-02-14,Completed,Credit Card
+ORD-00140,CUST-043,Wireless Headphones,Electronics,2,149.00,2025-02-14,Returned,Credit Card
+ORD-00141,CUST-152,Portable Charger,Electronics,2,39.00,2025-02-15,Returned,Credit Card
+ORD-00142,CUST-230,Wireless Headphones,Electronics,4,149.00,2025-02-15,Cancelled,Debit Card
+ORD-00143,CUST-176,Wireless Headphones,Electronics,2,149.00,2025-02-16,Completed,Debit Card
+ORD-00144,CUST-224,Desk Lamp,Home & Kitchen,3,34.00,2025-02-16,Returned,PayPal
+ORD-00145,CUST-142,Coffee Maker,Home & Kitchen,2,89.00,2025-02-16,Completed,PayPal
+ORD-00146,CUST-124,Air Fryer XL,Home & Kitchen,1,119.00,2025-02-16,Returned,Credit Card
+ORD-00147,CUST-238,Leather Wallet,Fashion,1,45.00,2025-02-17,Completed,Debit Card
+ORD-00148,CUST-186,Portable Charger,Electronics,3,39.00,2025-02-17,Completed,Credit Card
+ORD-00149,CUST-053,Desk Lamp,Home & Kitchen,2,34.00,2025-02-17,Completed,PayPal
+ORD-00150,CUST-050,Coffee Maker,Home & Kitchen,1,89.00,2025-02-18,Completed,Cash on Delivery
+ORD-00151,CUST-137,Yoga Mat,Sports,1,29.00,2025-02-18,Completed,PayPal
+ORD-00152,CUST-055,Backpack,Fashion,1,65.00,2025-02-18,Cancelled,Credit Card
+ORD-00153,CUST-216,Water Bottle,Sports,2,19.00,2025-02-19,Completed,PayPal
+ORD-00154,CUST-116,Running Shoes,Fashion,1,95.00,2025-02-19,Completed,Debit Card
+ORD-00155,CUST-161,Backpack,Fashion,1,65.00,2025-02-19,Completed,Cash on Delivery
+ORD-00156,CUST-140,Yoga Mat,Sports,2,29.00,2025-02-19,Completed,PayPal
+ORD-00157,CUST-133,Portable Charger,Electronics,1,39.00,2025-02-20,Completed,Cash on Delivery
+ORD-00158,CUST-035,Air Fryer XL,Home & Kitchen,1,119.00,2025-02-20,Completed,Credit Card
+ORD-00159,CUST-114,Cookware Set,Home & Kitchen,1,159.00,2025-02-20,Completed,Credit Card
+ORD-00160,CUST-067,Denim Jacket,Fashion,4,79.00,2025-02-21,Completed,Cash on Delivery
+ORD-00161,CUST-232,Wireless Headphones,Electronics,1,149.00,2025-02-22,Completed,Credit Card
+ORD-00162,CUST-204,Portable Charger,Electronics,1,39.00,2025-02-23,Completed,Debit Card
+ORD-00163,CUST-157,Running Shoes,Fashion,3,95.00,2025-02-23,Completed,PayPal
+ORD-00164,CUST-179,Wireless Headphones,Electronics,1,149.00,2025-02-23,Completed,PayPal
+ORD-00165,CUST-100,Water Bottle,Sports,1,19.00,2025-02-23,Completed,Cash on Delivery
+ORD-00166,CUST-203,Skincare Set,Beauty,2,72.00,2025-02-24,Completed,Credit Card
+ORD-00167,CUST-237,Desk Lamp,Home & Kitchen,3,34.00,2025-02-24,Completed,Credit Card
+ORD-00168,CUST-104,Smartwatch S2,Electronics,1,229.00,2025-02-24,Completed,Credit Card
+ORD-00169,CUST-209,Wireless Headphones,Electronics,1,149.00,2025-02-24,Completed,Credit Card
+ORD-00170,CUST-200,Fitness Tracker,Sports,1,99.00,2025-02-24,Completed,Credit Card
+ORD-00171,CUST-152,Wireless Headphones,Electronics,1,149.00,2025-02-24,Completed,Credit Card
+ORD-00172,CUST-126,Portable Charger,Electronics,2,39.00,2025-02-25,Completed,PayPal
+ORD-00173,CUST-053,Water Bottle,Sports,2,19.00,2025-02-25,Completed,PayPal
+ORD-00174,CUST-101,Running Shoes,Fashion,1,95.00,2025-02-27,Completed,Credit Card
+ORD-00175,CUST-063,Air Fryer XL,Home & Kitchen,3,119.00,2025-02-27,Completed,PayPal
+ORD-00176,CUST-142,Wireless Headphones,Electronics,1,149.00,2025-02-27,Completed,Debit Card
+ORD-00177,CUST-015,Running Shoes,Fashion,1,95.00,2025-02-27,Completed,PayPal
+ORD-00178,CUST-063,Portable Charger,Electronics,1,39.00,2025-02-27,Returned,Debit Card
+ORD-00179,CUST-244,Smartwatch S2,Electronics,2,229.00,2025-02-28,Completed,Debit Card
+ORD-00180,CUST-023,Electric Toothbrush,Beauty,4,69.00,2025-02-28,Completed,PayPal
+ORD-00181,CUST-152,Running Shoes,Fashion,1,95.00,2025-02-28,Completed,Debit Card
+ORD-00182,CUST-029,Smartwatch S2,Electronics,2,229.00,2025-02-28,Completed,PayPal
+ORD-00183,CUST-048,Denim Jacket,Fashion,1,79.00,2025-02-28,Completed,Debit Card
+ORD-00184,CUST-121,Fitness Tracker,Sports,1,99.00,2025-02-28,Completed,Credit Card
+ORD-00185,CUST-159,Running Shoes,Fashion,2,95.00,2025-03-01,Completed,Debit Card
+ORD-00186,CUST-242,Smartwatch S2,Electronics,1,229.00,2025-03-01,Completed,Credit Card
+ORD-00187,CUST-131,Skincare Set,Beauty,2,72.00,2025-03-01,Completed,Credit Card
+ORD-00188,CUST-042,Air Fryer XL,Home & Kitchen,1,119.00,2025-03-01,Completed,Debit Card
+ORD-00189,CUST-130,Cookware Set,Home & Kitchen,3,159.00,2025-03-02,Completed,Debit Card
+ORD-00190,CUST-006,Backpack,Fashion,1,65.00,2025-03-02,Completed,Debit Card
+ORD-00191,CUST-058,Wireless Headphones,Electronics,2,149.00,2025-03-02,Cancelled,PayPal
+ORD-00192,CUST-130,Portable Charger,Electronics,3,39.00,2025-03-03,Completed,Cash on Delivery
+ORD-00193,CUST-152,Coffee Maker,Home & Kitchen,2,89.00,2025-03-03,Completed,PayPal
+ORD-00194,CUST-215,Yoga Mat,Sports,3,29.00,2025-03-03,Completed,Debit Card
+ORD-00195,CUST-236,Smartwatch S2,Electronics,1,229.00,2025-03-04,Completed,Credit Card
+ORD-00196,CUST-078,Backpack,Fashion,4,65.00,2025-03-04,Completed,Cash on Delivery
+ORD-00197,CUST-140,Fitness Tracker,Sports,1,99.00,2025-03-05,Completed,Debit Card
+ORD-00198,CUST-237,Wireless Headphones,Electronics,1,149.00,2025-03-05,Completed,Debit Card
+ORD-00199,CUST-099,Running Shoes,Fashion,1,95.00,2025-03-05,Completed,Credit Card
+ORD-00200,CUST-192,Water Bottle,Sports,5,19.00,2025-03-06,Completed,PayPal
+ORD-00201,CUST-150,Smartwatch S2,Electronics,3,229.00,2025-03-06,Completed,PayPal
+ORD-00202,CUST-133,Fitness Tracker,Sports,2,99.00,2025-03-06,Completed,Credit Card
+ORD-00203,CUST-243,Coffee Maker,Home & Kitchen,5,89.00,2025-03-06,Completed,PayPal
+ORD-00204,CUST-053,Denim Jacket,Fashion,1,79.00,2025-03-06,Completed,PayPal
+ORD-00205,CUST-161,Wireless Headphones,Electronics,1,149.00,2025-03-07,Completed,Debit Card
+ORD-00206,CUST-053,Air Fryer XL,Home & Kitchen,1,119.00,2025-03-07,Completed,Credit Card
+ORD-00207,CUST-110,Wireless Headphones,Electronics,1,149.00,2025-03-07,Completed,Cash on Delivery
+ORD-00208,CUST-153,Backpack,Fashion,1,65.00,2025-03-08,Completed,Credit Card
+ORD-00209,CUST-054,Portable Charger,Electronics,2,39.00,2025-03-08,Completed,Credit Card
+ORD-00210,CUST-182,Water Bottle,Sports,1,19.00,2025-03-08,Returned,Credit Card
+ORD-00211,CUST-005,Coffee Maker,Home & Kitchen,3,89.00,2025-03-09,Completed,Debit Card
+ORD-00212,CUST-037,Backpack,Fashion,2,65.00,2025-03-10,Completed,Debit Card
+ORD-00213,CUST-068,Portable Charger,Electronics,3,39.00,2025-03-10,Completed,PayPal
+ORD-00214,CUST-130,Yoga Mat,Sports,1,29.00,2025-03-10,Completed,Credit Card
+ORD-00215,CUST-041,Cookware Set,Home & Kitchen,3,159.00,2025-03-10,Completed,Credit Card
+ORD-00216,CUST-216,Skincare Set,Beauty,1,72.00,2025-03-11,Completed,Credit Card
+ORD-00217,CUST-100,Backpack,Fashion,2,65.00,2025-03-11,Cancelled,Debit Card
+ORD-00218,CUST-023,Wireless Headphones,Electronics,2,149.00,2025-03-11,Cancelled,Credit Card
+ORD-00219,CUST-092,Water Bottle,Sports,1,19.00,2025-03-11,Completed,Debit Card
+ORD-00220,CUST-124,Cookware Set,Home & Kitchen,1,159.00,2025-03-13,Completed,Credit Card
+ORD-00221,CUST-114,Portable Charger,Electronics,1,39.00,2025-03-13,Returned,PayPal
+ORD-00222,CUST-161,Fitness Tracker,Sports,2,99.00,2025-03-14,Completed,PayPal
+ORD-00223,CUST-125,Skincare Set,Beauty,2,72.00,2025-03-14,Completed,Debit Card
+ORD-00224,CUST-001,Running Shoes,Fashion,1,95.00,2025-03-15,Completed,Credit Card
+ORD-00225,CUST-056,Backpack,Fashion,1,65.00,2025-03-15,Completed,Credit Card
+ORD-00226,CUST-100,Fitness Tracker,Sports,1,99.00,2025-03-16,Completed,PayPal
+ORD-00227,CUST-231,Air Fryer XL,Home & Kitchen,1,119.00,2025-03-16,Returned,Credit Card
+ORD-00228,CUST-086,Portable Charger,Electronics,2,39.00,2025-03-16,Completed,Debit Card
+ORD-00229,CUST-216,Electric Toothbrush,Beauty,2,69.00,2025-03-16,Completed,PayPal
+ORD-00230,CUST-213,Water Bottle,Sports,3,19.00,2025-03-17,Completed,Cash on Delivery
+ORD-00231,CUST-206,Backpack,Fashion,2,65.00,2025-03-17,Completed,Credit Card
+ORD-00232,CUST-071,Running Shoes,Fashion,4,95.00,2025-03-17,Completed,PayPal
+ORD-00233,CUST-063,Water Bottle,Sports,5,19.00,2025-03-18,Completed,Cash on Delivery
+ORD-00234,CUST-121,Backpack,Fashion,1,65.00,2025-03-18,Completed,Debit Card
+ORD-00235,CUST-203,Skincare Set,Beauty,1,72.00,2025-03-18,Completed,PayPal
+ORD-00236,CUST-125,Fitness Tracker,Sports,2,99.00,2025-03-18,Completed,Debit Card
+ORD-00237,CUST-040,Denim Jacket,Fashion,3,79.00,2025-03-18,Completed,PayPal
+ORD-00238,CUST-135,Laptop Pro 14,Electronics,1,1199.00,2025-03-18,Completed,Credit Card
+ORD-00239,CUST-152,Electric Toothbrush,Beauty,1,69.00,2025-03-18,Cancelled,PayPal
+ORD-00240,CUST-147,Skincare Set,Beauty,1,72.00,2025-03-18,Cancelled,Cash on Delivery
+ORD-00241,CUST-053,Air Fryer XL,Home & Kitchen,1,119.00,2025-03-19,Completed,PayPal
+ORD-00242,CUST-137,Yoga Mat,Sports,1,29.00,2025-03-20,Completed,Debit Card
+ORD-00243,CUST-043,Running Shoes,Fashion,5,95.00,2025-03-20,Completed,PayPal
+ORD-00244,CUST-018,Skincare Set,Beauty,2,72.00,2025-03-20,Completed,Debit Card
+ORD-00245,CUST-215,Air Fryer XL,Home & Kitchen,2,119.00,2025-03-21,Completed,PayPal
+ORD-00246,CUST-022,Portable Charger,Electronics,4,39.00,2025-03-21,Completed,Cash on Delivery
+ORD-00247,CUST-137,Running Shoes,Fashion,2,95.00,2025-03-21,Completed,Credit Card
+ORD-00248,CUST-217,Wireless Headphones,Electronics,1,149.00,2025-03-22,Completed,Debit Card
+ORD-00249,CUST-145,Running Shoes,Fashion,3,95.00,2025-03-23,Completed,Credit Card
+ORD-00250,CUST-229,Portable Charger,Electronics,3,39.00,2025-03-23,Completed,Credit Card
+ORD-00251,CUST-229,Portable Charger,Electronics,3,39.00,2025-03-23,Completed,Cash on Delivery
+ORD-00252,CUST-112,Desk Lamp,Home & Kitchen,1,34.00,2025-03-24,Returned,Debit Card
+ORD-00253,CUST-197,Hair Dryer,Beauty,4,58.00,2025-03-25,Completed,Cash on Delivery
+ORD-00254,CUST-140,Wireless Headphones,Electronics,1,149.00,2025-03-26,Completed,Credit Card
+ORD-00255,CUST-134,Denim Jacket,Fashion,1,79.00,2025-03-26,Completed,PayPal
+ORD-00256,CUST-039,Running Shoes,Fashion,1,95.00,2025-03-26,Completed,Debit Card
+ORD-00257,CUST-178,Smartwatch S2,Electronics,2,229.00,2025-03-26,Completed,Debit Card
+ORD-00258,CUST-100,Backpack,Fashion,3,65.00,2025-03-27,Returned,PayPal
+ORD-00259,CUST-021,Portable Charger,Electronics,1,39.00,2025-03-27,Completed,PayPal
+ORD-00260,CUST-162,Water Bottle,Sports,1,19.00,2025-03-27,Completed,Debit Card
+ORD-00261,CUST-006,Coffee Maker,Home & Kitchen,1,89.00,2025-03-27,Cancelled,Debit Card
+ORD-00262,CUST-064,Cookware Set,Home & Kitchen,3,159.00,2025-03-28,Cancelled,Debit Card
+ORD-00263,CUST-097,Skincare Set,Beauty,2,72.00,2025-03-28,Completed,PayPal
+ORD-00264,CUST-053,Dumbbell Set,Sports,1,135.00,2025-03-28,Completed,PayPal
+ORD-00265,CUST-206,Running Shoes,Fashion,2,95.00,2025-03-29,Completed,Credit Card
+ORD-00266,CUST-016,Running Shoes,Fashion,3,95.00,2025-03-30,Completed,Cash on Delivery
+ORD-00267,CUST-114,Electric Toothbrush,Beauty,3,69.00,2025-03-30,Completed,Credit Card
+ORD-00268,CUST-058,Dumbbell Set,Sports,1,135.00,2025-03-30,Completed,Credit Card
+ORD-00269,CUST-024,Skincare Set,Beauty,1,72.00,2025-03-31,Completed,Cash on Delivery
+ORD-00270,CUST-125,Wireless Headphones,Electronics,1,149.00,2025-03-31,Cancelled,Credit Card
+ORD-00271,CUST-028,Cookware Set,Home & Kitchen,1,159.00,2025-03-31,Completed,Debit Card
+ORD-00272,CUST-045,Backpack,Fashion,1,65.00,2025-04-01,Returned,Cash on Delivery
+ORD-00273,CUST-226,Backpack,Fashion,1,65.00,2025-04-01,Completed,PayPal
+ORD-00274,CUST-070,Air Fryer XL,Home & Kitchen,1,119.00,2025-04-01,Completed,Credit Card
+ORD-00275,CUST-061,Air Fryer XL,Home & Kitchen,1,119.00,2025-04-01,Completed,Credit Card
+ORD-00276,CUST-037,Desk Lamp,Home & Kitchen,5,34.00,2025-04-01,Completed,PayPal
+ORD-00277,CUST-239,Leather Wallet,Fashion,2,45.00,2025-04-01,Completed,PayPal
+ORD-00278,CUST-204,Leather Wallet,Fashion,3,45.00,2025-04-02,Completed,Credit Card
+ORD-00279,CUST-193,Air Fryer XL,Home & Kitchen,2,119.00,2025-04-02,Completed,PayPal
+ORD-00280,CUST-093,Denim Jacket,Fashion,2,79.00,2025-04-02,Returned,Debit Card
+ORD-00281,CUST-216,Coffee Maker,Home & Kitchen,2,89.00,2025-04-02,Cancelled,Debit Card
+ORD-00282,CUST-229,Portable Charger,Electronics,1,39.00,2025-04-02,Completed,PayPal
+ORD-00283,CUST-159,Denim Jacket,Fashion,2,79.00,2025-04-02,Completed,Credit Card
+ORD-00284,CUST-059,Skincare Set,Beauty,2,72.00,2025-04-03,Completed,Credit Card
+ORD-00285,CUST-231,Water Bottle,Sports,2,19.00,2025-04-03,Completed,Cash on Delivery
+ORD-00286,CUST-240,Skincare Set,Beauty,1,72.00,2025-04-04,Cancelled,Cash on Delivery
+ORD-00287,CUST-061,Backpack,Fashion,1,65.00,2025-04-04,Completed,Debit Card
+ORD-00288,CUST-217,Yoga Mat,Sports,1,29.00,2025-04-04,Completed,PayPal
+ORD-00289,CUST-055,Yoga Mat,Sports,1,29.00,2025-04-05,Completed,Cash on Delivery
+ORD-00290,CUST-098,Laptop Pro 14,Electronics,3,1199.00,2025-04-05,Completed,Credit Card
+ORD-00291,CUST-099,Yoga Mat,Sports,2,29.00,2025-04-05,Cancelled,Debit Card
+ORD-00292,CUST-189,Cookware Set,Home & Kitchen,2,159.00,2025-04-06,Completed,Debit Card
+ORD-00293,CUST-178,Air Fryer XL,Home & Kitchen,1,119.00,2025-04-06,Returned,PayPal
+ORD-00294,CUST-216,Hair Dryer,Beauty,4,58.00,2025-04-06,Completed,Credit Card
+ORD-00295,CUST-140,Portable Charger,Electronics,3,39.00,2025-04-07,Cancelled,Credit Card
+ORD-00296,CUST-022,Smartwatch S2,Electronics,2,229.00,2025-04-07,Completed,Credit Card
+ORD-00297,CUST-040,Electric Toothbrush,Beauty,3,69.00,2025-04-08,Completed,PayPal
+ORD-00298,CUST-152,Hair Dryer,Beauty,2,58.00,2025-04-08,Completed,PayPal
+ORD-00299,CUST-066,Dumbbell Set,Sports,1,135.00,2025-04-08,Completed,PayPal
+ORD-00300,CUST-064,Water Bottle,Sports,5,19.00,2025-04-09,Completed,Cash on Delivery
+ORD-00301,CUST-064,Wireless Headphones,Electronics,1,149.00,2025-04-09,Completed,PayPal
+ORD-00302,CUST-072,Leather Wallet,Fashion,1,45.00,2025-04-10,Completed,Credit Card
+ORD-00303,CUST-208,Wireless Headphones,Electronics,5,149.00,2025-04-10,Completed,Credit Card
+ORD-00304,CUST-229,Water Bottle,Sports,1,19.00,2025-04-10,Completed,Cash on Delivery
+ORD-00305,CUST-053,Hair Dryer,Beauty,1,58.00,2025-04-11,Completed,Debit Card
+ORD-00306,CUST-044,Fitness Tracker,Sports,2,99.00,2025-04-11,Completed,Debit Card
+ORD-00307,CUST-024,Portable Charger,Electronics,1,39.00,2025-04-11,Completed,PayPal
+ORD-00308,CUST-092,Air Fryer XL,Home & Kitchen,4,119.00,2025-04-11,Completed,Credit Card
+ORD-00309,CUST-144,Running Shoes,Fashion,1,95.00,2025-04-11,Cancelled,Credit Card
+ORD-00310,CUST-104,Portable Charger,Electronics,1,39.00,2025-04-11,Completed,Debit Card
+ORD-00311,CUST-220,Running Shoes,Fashion,4,95.00,2025-04-12,Completed,Debit Card
+ORD-00312,CUST-101,Skincare Set,Beauty,1,72.00,2025-04-12,Completed,Credit Card
+ORD-00313,CUST-123,Perfume 50ml,Beauty,4,84.00,2025-04-13,Returned,Credit Card
+ORD-00314,CUST-137,Cookware Set,Home & Kitchen,1,159.00,2025-04-13,Returned,PayPal
+ORD-00315,CUST-120,Air Fryer XL,Home & Kitchen,1,119.00,2025-04-13,Completed,Credit Card
+ORD-00316,CUST-067,Coffee Maker,Home & Kitchen,1,89.00,2025-04-13,Returned,Credit Card
+ORD-00317,CUST-193,Dumbbell Set,Sports,1,135.00,2025-04-13,Completed,Debit Card
+ORD-00318,CUST-011,Water Bottle,Sports,2,19.00,2025-04-13,Cancelled,Credit Card
+ORD-00319,CUST-033,Skincare Set,Beauty,2,72.00,2025-04-13,Completed,Debit Card
+ORD-00320,CUST-063,Skincare Set,Beauty,3,72.00,2025-04-14,Completed,Debit Card
+ORD-00321,CUST-080,Wireless Headphones,Electronics,4,149.00,2025-04-14,Completed,PayPal
+ORD-00322,CUST-209,Air Fryer XL,Home & Kitchen,1,119.00,2025-04-14,Completed,Debit Card
+ORD-00323,CUST-001,Skincare Set,Beauty,1,72.00,2025-04-14,Completed,Credit Card
+ORD-00324,CUST-005,Wireless Headphones,Electronics,1,149.00,2025-04-14,Completed,Credit Card
+ORD-00325,CUST-017,Skincare Set,Beauty,2,72.00,2025-04-15,Cancelled,PayPal
+ORD-00326,CUST-152,Electric Toothbrush,Beauty,1,69.00,2025-04-16,Completed,Credit Card
+ORD-00327,CUST-059,Backpack,Fashion,3,65.00,2025-04-16,Cancelled,Credit Card
+ORD-00328,CUST-072,Perfume 50ml,Beauty,4,84.00,2025-04-16,Completed,Credit Card
+ORD-00329,CUST-092,Wireless Headphones,Electronics,1,149.00,2025-04-18,Completed,PayPal
+ORD-00330,CUST-049,Coffee Maker,Home & Kitchen,3,89.00,2025-04-18,Completed,Credit Card
+ORD-00331,CUST-068,Yoga Mat,Sports,2,29.00,2025-04-18,Completed,PayPal
+ORD-00332,CUST-216,Perfume 50ml,Beauty,2,84.00,2025-04-18,Completed,PayPal
+ORD-00333,CUST-204,Skincare Set,Beauty,1,72.00,2025-04-19,Cancelled,Credit Card
+ORD-00334,CUST-092,Air Fryer XL,Home & Kitchen,1,119.00,2025-04-19,Completed,Debit Card
+ORD-00335,CUST-048,Portable Charger,Electronics,1,39.00,2025-04-19,Completed,PayPal
+ORD-00336,CUST-100,Coffee Maker,Home & Kitchen,2,89.00,2025-04-20,Completed,PayPal
+ORD-00337,CUST-184,Smartwatch S2,Electronics,4,229.00,2025-04-21,Completed,Debit Card
+ORD-00338,CUST-001,Fitness Tracker,Sports,3,99.00,2025-04-21,Completed,Credit Card
+ORD-00339,CUST-104,Backpack,Fashion,4,65.00,2025-04-21,Completed,Credit Card
+ORD-00340,CUST-181,Desk Lamp,Home & Kitchen,2,34.00,2025-04-21,Completed,Credit Card
+ORD-00341,CUST-053,Air Fryer XL,Home & Kitchen,2,119.00,2025-04-23,Cancelled,Credit Card
+ORD-00342,CUST-163,Water Bottle,Sports,1,19.00,2025-04-23,Completed,Credit Card
+ORD-00343,CUST-226,Perfume 50ml,Beauty,3,84.00,2025-04-23,Completed,Debit Card
+ORD-00344,CUST-121,Fitness Tracker,Sports,1,99.00,2025-04-23,Completed,Debit Card
+ORD-00345,CUST-095,Leather Wallet,Fashion,2,45.00,2025-04-23,Returned,Debit Card
+ORD-00346,CUST-179,Wireless Headphones,Electronics,4,149.00,2025-04-23,Completed,Credit Card
+ORD-00347,CUST-150,Coffee Maker,Home & Kitchen,2,89.00,2025-04-23,Returned,Credit Card
+ORD-00348,CUST-135,Air Fryer XL,Home & Kitchen,2,119.00,2025-04-23,Cancelled,PayPal
+ORD-00349,CUST-161,Yoga Mat,Sports,1,29.00,2025-04-24,Completed,Cash on Delivery
+ORD-00350,CUST-235,Coffee Maker,Home & Kitchen,5,89.00,2025-04-24,Completed,Credit Card
+ORD-00351,CUST-169,Yoga Mat,Sports,2,29.00,2025-04-25,Cancelled,Debit Card
+ORD-00352,CUST-057,Backpack,Fashion,2,65.00,2025-04-25,Completed,Debit Card
+ORD-00353,CUST-204,Fitness Tracker,Sports,2,99.00,2025-04-26,Cancelled,Credit Card
+ORD-00354,CUST-089,Backpack,Fashion,1,65.00,2025-04-26,Completed,Credit Card
+ORD-00355,CUST-112,Leather Wallet,Fashion,3,45.00,2025-04-26,Completed,Debit Card
+ORD-00356,CUST-218,Wireless Headphones,Electronics,1,149.00,2025-04-27,Completed,Credit Card
+ORD-00357,CUST-063,Water Bottle,Sports,1,19.00,2025-04-27,Completed,Credit Card
+ORD-00358,CUST-154,Skincare Set,Beauty,1,72.00,2025-04-27,Completed,Cash on Delivery
+ORD-00359,CUST-122,Yoga Mat,Sports,2,29.00,2025-04-27,Completed,Cash on Delivery
+ORD-00360,CUST-043,Skincare Set,Beauty,2,72.00,2025-04-28,Completed,Debit Card
+ORD-00361,CUST-006,Water Bottle,Sports,1,19.00,2025-04-29,Completed,Credit Card
+ORD-00362,CUST-229,Portable Charger,Electronics,1,39.00,2025-04-29,Completed,Debit Card
+ORD-00363,CUST-215,Hair Dryer,Beauty,3,58.00,2025-04-29,Completed,PayPal
+ORD-00364,CUST-033,Water Bottle,Sports,1,19.00,2025-04-29,Completed,PayPal
+ORD-00365,CUST-214,Coffee Maker,Home & Kitchen,2,89.00,2025-04-29,Cancelled,Debit Card
+ORD-00366,CUST-122,Hair Dryer,Beauty,1,58.00,2025-04-30,Completed,PayPal
+ORD-00367,CUST-177,Running Shoes,Fashion,1,95.00,2025-04-30,Completed,Credit Card
+ORD-00368,CUST-046,Portable Charger,Electronics,1,39.00,2025-04-30,Completed,Credit Card
+ORD-00369,CUST-070,Portable Charger,Electronics,4,39.00,2025-04-30,Completed,Credit Card
+ORD-00370,CUST-053,Portable Charger,Electronics,3,39.00,2025-04-30,Completed,Debit Card
+ORD-00371,CUST-221,Coffee Maker,Home & Kitchen,2,89.00,2025-05-01,Completed,Cash on Delivery
+ORD-00372,CUST-024,Hair Dryer,Beauty,2,58.00,2025-05-01,Completed,Debit Card
+ORD-00373,CUST-053,Denim Jacket,Fashion,1,79.00,2025-05-01,Completed,Debit Card
+ORD-00374,CUST-037,Fitness Tracker,Sports,3,99.00,2025-05-01,Returned,Debit Card
+ORD-00375,CUST-123,Hair Dryer,Beauty,2,58.00,2025-05-01,Completed,Credit Card
+ORD-00376,CUST-241,Running Shoes,Fashion,1,95.00,2025-05-01,Cancelled,Cash on Delivery
+ORD-00377,CUST-004,Water Bottle,Sports,2,19.00,2025-05-01,Completed,PayPal
+ORD-00378,CUST-160,Dumbbell Set,Sports,3,135.00,2025-05-01,Completed,PayPal
+ORD-00379,CUST-100,Wireless Headphones,Electronics,1,149.00,2025-05-02,Completed,Credit Card
+ORD-00380,CUST-217,Portable Charger,Electronics,3,39.00,2025-05-02,Completed,Cash on Delivery
+ORD-00381,CUST-224,Skincare Set,Beauty,1,72.00,2025-05-02,Completed,Credit Card
+ORD-00382,CUST-215,Perfume 50ml,Beauty,1,84.00,2025-05-03,Cancelled,Debit Card
+ORD-00383,CUST-071,Air Fryer XL,Home & Kitchen,3,119.00,2025-05-04,Completed,Credit Card
+ORD-00384,CUST-056,Skincare Set,Beauty,2,72.00,2025-05-04,Returned,Debit Card
+ORD-00385,CUST-216,Water Bottle,Sports,1,19.00,2025-05-05,Returned,PayPal
+ORD-00386,CUST-122,Denim Jacket,Fashion,2,79.00,2025-05-05,Completed,Cash on Delivery
+ORD-00387,CUST-056,Coffee Maker,Home & Kitchen,4,89.00,2025-05-06,Returned,PayPal
+ORD-00388,CUST-063,Wireless Headphones,Electronics,1,149.00,2025-05-06,Completed,Cash on Delivery
+ORD-00389,CUST-117,Wireless Headphones,Electronics,3,149.00,2025-05-06,Completed,Cash on Delivery
+ORD-00390,CUST-130,Denim Jacket,Fashion,1,79.00,2025-05-07,Completed,Debit Card
+ORD-00391,CUST-124,Water Bottle,Sports,1,19.00,2025-05-07,Cancelled,Cash on Delivery
+ORD-00392,CUST-121,Dumbbell Set,Sports,2,135.00,2025-05-07,Completed,Credit Card
+ORD-00393,CUST-068,Coffee Maker,Home & Kitchen,3,89.00,2025-05-07,Completed,Cash on Delivery
+ORD-00394,CUST-114,Electric Toothbrush,Beauty,1,69.00,2025-05-08,Completed,Debit Card
+ORD-00395,CUST-124,Air Fryer XL,Home & Kitchen,1,119.00,2025-05-09,Completed,Credit Card
+ORD-00396,CUST-173,Laptop Pro 14,Electronics,1,1199.00,2025-05-09,Completed,PayPal
+ORD-00397,CUST-183,Perfume 50ml,Beauty,1,84.00,2025-05-09,Completed,Cash on Delivery
+ORD-00398,CUST-048,Backpack,Fashion,1,65.00,2025-05-10,Completed,Credit Card
+ORD-00399,CUST-122,Yoga Mat,Sports,2,29.00,2025-05-10,Completed,Debit Card
+ORD-00400,CUST-230,Backpack,Fashion,2,65.00,2025-05-10,Completed,Credit Card
+ORD-00401,CUST-118,Cookware Set,Home & Kitchen,1,159.00,2025-05-10,Returned,Debit Card
+ORD-00402,CUST-204,Backpack,Fashion,1,65.00,2025-05-10,Completed,Debit Card
+ORD-00403,CUST-092,Fitness Tracker,Sports,2,99.00,2025-05-11,Completed,PayPal
+ORD-00404,CUST-131,Yoga Mat,Sports,2,29.00,2025-05-11,Completed,Credit Card
+ORD-00405,CUST-074,Air Fryer XL,Home & Kitchen,2,119.00,2025-05-11,Completed,PayPal
+ORD-00406,CUST-124,Hair Dryer,Beauty,1,58.00,2025-05-12,Completed,Credit Card
+ORD-00407,CUST-225,Laptop Pro 14,Electronics,3,1199.00,2025-05-12,Completed,Credit Card
+ORD-00408,CUST-200,Wireless Headphones,Electronics,2,149.00,2025-05-12,Completed,Credit Card
+ORD-00409,CUST-156,Portable Charger,Electronics,3,39.00,2025-05-12,Completed,Credit Card
+ORD-00410,CUST-041,Backpack,Fashion,3,65.00,2025-05-13,Cancelled,Credit Card
+ORD-00411,CUST-108,Running Shoes,Fashion,3,95.00,2025-05-13,Completed,Debit Card
+ORD-00412,CUST-161,Hair Dryer,Beauty,1,58.00,2025-05-13,Completed,Credit Card
+ORD-00413,CUST-130,Air Fryer XL,Home & Kitchen,1,119.00,2025-05-13,Completed,Cash on Delivery
+ORD-00414,CUST-115,Wireless Headphones,Electronics,1,149.00,2025-05-13,Completed,Debit Card
+ORD-00415,CUST-073,Coffee Maker,Home & Kitchen,1,89.00,2025-05-14,Returned,Debit Card
+ORD-00416,CUST-124,Water Bottle,Sports,1,19.00,2025-05-14,Completed,PayPal
+ORD-00417,CUST-204,Wireless Headphones,Electronics,1,149.00,2025-05-14,Completed,Credit Card
+ORD-00418,CUST-117,Leather Wallet,Fashion,1,45.00,2025-05-14,Completed,Debit Card
+ORD-00419,CUST-181,Cookware Set,Home & Kitchen,2,159.00,2025-05-14,Completed,PayPal
+ORD-00420,CUST-136,Electric Toothbrush,Beauty,1,69.00,2025-05-14,Completed,Debit Card
+ORD-00421,CUST-208,Electric Toothbrush,Beauty,2,69.00,2025-05-15,Completed,Credit Card
+ORD-00422,CUST-088,Smartwatch S2,Electronics,5,229.00,2025-05-15,Completed,Credit Card
+ORD-00423,CUST-205,Coffee Maker,Home & Kitchen,2,89.00,2025-05-15,Completed,Debit Card
+ORD-00424,CUST-161,Water Bottle,Sports,1,19.00,2025-05-15,Completed,Debit Card
+ORD-00425,CUST-035,Wireless Headphones,Electronics,4,149.00,2025-05-15,Completed,Credit Card
+ORD-00426,CUST-163,Running Shoes,Fashion,1,95.00,2025-05-15,Completed,Credit Card
+ORD-00427,CUST-103,Backpack,Fashion,3,65.00,2025-05-16,Completed,Debit Card
+ORD-00428,CUST-005,Electric Toothbrush,Beauty,1,69.00,2025-05-16,Cancelled,Debit Card
+ORD-00429,CUST-193,Desk Lamp,Home & Kitchen,1,34.00,2025-05-16,Completed,Credit Card
+ORD-00430,CUST-033,Leather Wallet,Fashion,1,45.00,2025-05-16,Completed,Cash on Delivery
+ORD-00431,CUST-045,Skincare Set,Beauty,1,72.00,2025-05-17,Returned,Credit Card
+ORD-00432,CUST-196,Denim Jacket,Fashion,1,79.00,2025-05-17,Completed,Credit Card
+ORD-00433,CUST-216,Desk Lamp,Home & Kitchen,1,34.00,2025-05-17,Completed,Credit Card
+ORD-00434,CUST-098,Running Shoes,Fashion,2,95.00,2025-05-17,Completed,PayPal
+ORD-00435,CUST-205,Running Shoes,Fashion,1,95.00,2025-05-18,Completed,Cash on Delivery
+ORD-00436,CUST-130,Portable Charger,Electronics,2,39.00,2025-05-18,Returned,Credit Card
+ORD-00437,CUST-056,Backpack,Fashion,1,65.00,2025-05-18,Completed,Debit Card
+ORD-00438,CUST-237,Running Shoes,Fashion,1,95.00,2025-05-18,Completed,PayPal
+ORD-00439,CUST-124,Dumbbell Set,Sports,1,135.00,2025-05-18,Completed,Debit Card
+ORD-00440,CUST-033,Coffee Maker,Home & Kitchen,2,89.00,2025-05-19,Completed,Debit Card
+ORD-00441,CUST-097,Denim Jacket,Fashion,2,79.00,2025-05-19,Completed,PayPal
+ORD-00442,CUST-158,Yoga Mat,Sports,4,29.00,2025-05-19,Completed,Credit Card
+ORD-00443,CUST-048,Fitness Tracker,Sports,1,99.00,2025-05-20,Completed,Debit Card
+ORD-00444,CUST-139,Electric Toothbrush,Beauty,4,69.00,2025-05-20,Completed,Debit Card
+ORD-00445,CUST-114,Air Fryer XL,Home & Kitchen,4,119.00,2025-05-20,Completed,Credit Card
+ORD-00446,CUST-011,Water Bottle,Sports,1,19.00,2025-05-20,Completed,Credit Card
+ORD-00447,CUST-169,Denim Jacket,Fashion,2,79.00,2025-05-20,Completed,Debit Card
+ORD-00448,CUST-007,Coffee Maker,Home & Kitchen,3,89.00,2025-05-21,Completed,PayPal
+ORD-00449,CUST-196,Air Fryer XL,Home & Kitchen,1,119.00,2025-05-21,Completed,Credit Card
+ORD-00450,CUST-081,Wireless Headphones,Electronics,1,149.00,2025-05-21,Completed,Debit Card
+ORD-00451,CUST-162,Fitness Tracker,Sports,1,99.00,2025-05-21,Completed,Debit Card
+ORD-00452,CUST-162,Cookware Set,Home & Kitchen,2,159.00,2025-05-22,Completed,Credit Card
+ORD-00453,CUST-156,Portable Charger,Electronics,1,39.00,2025-05-22,Completed,Debit Card
+ORD-00454,CUST-053,Coffee Maker,Home & Kitchen,4,89.00,2025-05-22,Completed,Debit Card
+ORD-00455,CUST-207,Air Fryer XL,Home & Kitchen,2,119.00,2025-05-22,Completed,Cash on Delivery
+ORD-00456,CUST-208,Fitness Tracker,Sports,1,99.00,2025-05-22,Completed,Credit Card
+ORD-00457,CUST-132,Water Bottle,Sports,5,19.00,2025-05-22,Completed,Credit Card
+ORD-00458,CUST-102,Air Fryer XL,Home & Kitchen,1,119.00,2025-05-23,Completed,PayPal
+ORD-00459,CUST-218,Coffee Maker,Home & Kitchen,2,89.00,2025-05-23,Completed,Cash on Delivery
+ORD-00460,CUST-114,Wireless Headphones,Electronics,1,149.00,2025-05-23,Returned,Credit Card
+ORD-00461,CUST-216,Denim Jacket,Fashion,3,79.00,2025-05-23,Completed,PayPal
+ORD-00462,CUST-051,Wireless Headphones,Electronics,1,149.00,2025-05-23,Returned,Credit Card
+ORD-00463,CUST-143,Leather Wallet,Fashion,1,45.00,2025-05-23,Completed,Credit Card
+ORD-00464,CUST-100,Portable Charger,Electronics,2,39.00,2025-05-24,Completed,Debit Card
+ORD-00465,CUST-231,Backpack,Fashion,1,65.00,2025-05-24,Completed,Credit Card
+ORD-00466,CUST-003,Portable Charger,Electronics,1,39.00,2025-05-24,Completed,Credit Card
+ORD-00467,CUST-221,Skincare Set,Beauty,2,72.00,2025-05-25,Cancelled,Debit Card
+ORD-00468,CUST-100,Leather Wallet,Fashion,1,45.00,2025-05-25,Returned,PayPal
+ORD-00469,CUST-196,Water Bottle,Sports,1,19.00,2025-05-25,Returned,PayPal
+ORD-00470,CUST-229,Coffee Maker,Home & Kitchen,1,89.00,2025-05-25,Completed,Credit Card
+ORD-00471,CUST-160,Denim Jacket,Fashion,1,79.00,2025-05-25,Completed,PayPal
+ORD-00472,CUST-046,Wireless Headphones,Electronics,2,149.00,2025-05-25,Completed,Cash on Delivery
+ORD-00473,CUST-007,Denim Jacket,Fashion,1,79.00,2025-05-25,Completed,Cash on Delivery
+ORD-00474,CUST-172,Water Bottle,Sports,3,19.00,2025-05-25,Completed,PayPal
+ORD-00475,CUST-170,Skincare Set,Beauty,1,72.00,2025-05-26,Completed,Debit Card
+ORD-00476,CUST-067,Portable Charger,Electronics,5,39.00,2025-05-26,Cancelled,Debit Card
+ORD-00477,CUST-180,Water Bottle,Sports,1,19.00,2025-05-26,Completed,Cash on Delivery
+ORD-00478,CUST-156,Wireless Headphones,Electronics,2,149.00,2025-05-26,Completed,PayPal
+ORD-00479,CUST-126,Cookware Set,Home & Kitchen,3,159.00,2025-05-26,Completed,Credit Card
+ORD-00480,CUST-027,Smartwatch S2,Electronics,1,229.00,2025-05-26,Completed,Debit Card
+ORD-00481,CUST-229,Water Bottle,Sports,1,19.00,2025-05-27,Completed,Debit Card
+ORD-00482,CUST-093,Fitness Tracker,Sports,4,99.00,2025-05-27,Cancelled,Credit Card
+ORD-00483,CUST-242,Wireless Headphones,Electronics,1,149.00,2025-05-27,Cancelled,PayPal
+ORD-00484,CUST-178,Wireless Headphones,Electronics,1,149.00,2025-05-27,Completed,PayPal
+ORD-00485,CUST-118,Water Bottle,Sports,1,19.00,2025-05-27,Cancelled,Cash on Delivery
+ORD-00486,CUST-011,Denim Jacket,Fashion,1,79.00,2025-05-28,Completed,Debit Card
+ORD-00487,CUST-007,Portable Charger,Electronics,2,39.00,2025-05-28,Cancelled,Credit Card
+ORD-00488,CUST-091,Wireless Headphones,Electronics,2,149.00,2025-05-28,Completed,Debit Card
+ORD-00489,CUST-056,Smartwatch S2,Electronics,1,229.00,2025-05-28,Completed,Credit Card
+ORD-00490,CUST-069,Wireless Headphones,Electronics,2,149.00,2025-05-28,Completed,Credit Card
+ORD-00491,CUST-074,Wireless Headphones,Electronics,1,149.00,2025-05-28,Cancelled,Credit Card
+ORD-00492,CUST-140,Air Fryer XL,Home & Kitchen,1,119.00,2025-05-29,Completed,Credit Card
+ORD-00493,CUST-161,Wireless Headphones,Electronics,4,149.00,2025-05-30,Completed,Debit Card
+ORD-00494,CUST-245,Laptop Pro 14,Electronics,3,1199.00,2025-05-30,Returned,Credit Card
+ORD-00495,CUST-225,Smartwatch S2,Electronics,1,229.00,2025-05-30,Completed,Debit Card
+ORD-00496,CUST-081,Water Bottle,Sports,2,19.00,2025-05-30,Completed,PayPal
+ORD-00497,CUST-230,Wireless Headphones,Electronics,3,149.00,2025-05-31,Completed,Credit Card
+ORD-00498,CUST-093,Denim Jacket,Fashion,1,79.00,2025-05-31,Completed,Credit Card
+ORD-00499,CUST-056,Water Bottle,Sports,1,19.00,2025-05-31,Completed,Debit Card
+ORD-00500,CUST-168,Desk Lamp,Home & Kitchen,3,34.00,2025-05-31,Completed,Credit Card
+ORD-00501,CUST-090,Electric Toothbrush,Beauty,1,69.00,2025-05-31,Cancelled,Credit Card
+ORD-00502,CUST-027,Portable Charger,Electronics,1,39.00,2025-06-01,Completed,PayPal
+ORD-00503,CUST-114,Portable Charger,Electronics,2,39.00,2025-06-01,Completed,Cash on Delivery
+ORD-00504,CUST-100,Coffee Maker,Home & Kitchen,1,89.00,2025-06-01,Completed,Credit Card
+ORD-00505,CUST-125,Yoga Mat,Sports,1,29.00,2025-06-01,Completed,PayPal
+ORD-00506,CUST-211,Air Fryer XL,Home & Kitchen,3,119.00,2025-06-02,Completed,PayPal
+ORD-00507,CUST-005,Air Fryer XL,Home & Kitchen,1,119.00,2025-06-02,Cancelled,Credit Card
+ORD-00508,CUST-080,Water Bottle,Sports,5,19.00,2025-06-02,Completed,Debit Card
+ORD-00509,CUST-050,Water Bottle,Sports,4,19.00,2025-06-02,Completed,Credit Card
+ORD-00510,CUST-116,Portable Charger,Electronics,5,39.00,2025-06-03,Completed,Debit Card
+ORD-00511,CUST-114,Backpack,Fashion,1,65.00,2025-06-03,Completed,Credit Card
+ORD-00512,CUST-061,Denim Jacket,Fashion,2,79.00,2025-06-03,Completed,Credit Card
+ORD-00513,CUST-098,Fitness Tracker,Sports,1,99.00,2025-06-03,Completed,PayPal
+ORD-00514,CUST-023,Hair Dryer,Beauty,1,58.00,2025-06-04,Completed,Credit Card
+ORD-00515,CUST-216,Wireless Headphones,Electronics,4,149.00,2025-06-05,Completed,Credit Card
+ORD-00516,CUST-152,Water Bottle,Sports,1,19.00,2025-06-05,Completed,Debit Card
+ORD-00517,CUST-078,Perfume 50ml,Beauty,1,84.00,2025-06-05,Returned,Credit Card
+ORD-00518,CUST-039,Portable Charger,Electronics,2,39.00,2025-06-05,Completed,Credit Card
+ORD-00519,CUST-204,Backpack,Fashion,1,65.00,2025-06-05,Completed,PayPal
+ORD-00520,CUST-236,Water Bottle,Sports,1,19.00,2025-06-05,Completed,Credit Card
+ORD-00521,CUST-119,Electric Toothbrush,Beauty,2,69.00,2025-06-05,Completed,Credit Card
+ORD-00522,CUST-176,Running Shoes,Fashion,2,95.00,2025-06-05,Completed,Debit Card
+ORD-00523,CUST-093,Dumbbell Set,Sports,3,135.00,2025-06-06,Cancelled,Debit Card
+ORD-00524,CUST-232,Perfume 50ml,Beauty,1,84.00,2025-06-06,Completed,PayPal
+ORD-00525,CUST-248,Air Fryer XL,Home & Kitchen,3,119.00,2025-06-06,Completed,Credit Card
+ORD-00526,CUST-161,Water Bottle,Sports,1,19.00,2025-06-07,Completed,Debit Card
+ORD-00527,CUST-181,Wireless Headphones,Electronics,1,149.00,2025-06-07,Completed,Cash on Delivery
+ORD-00528,CUST-206,Water Bottle,Sports,4,19.00,2025-06-07,Completed,PayPal
+ORD-00529,CUST-041,Portable Charger,Electronics,1,39.00,2025-06-08,Completed,Cash on Delivery
+ORD-00530,CUST-156,Leather Wallet,Fashion,2,45.00,2025-06-08,Cancelled,Credit Card
+ORD-00531,CUST-092,Wireless Headphones,Electronics,1,149.00,2025-06-09,Completed,PayPal
+ORD-00532,CUST-085,Backpack,Fashion,3,65.00,2025-06-09,Completed,PayPal
+ORD-00533,CUST-061,Skincare Set,Beauty,1,72.00,2025-06-09,Completed,Debit Card
+ORD-00534,CUST-229,Smartwatch S2,Electronics,5,229.00,2025-06-09,Completed,Credit Card
+ORD-00535,CUST-055,Wireless Headphones,Electronics,2,149.00,2025-06-09,Cancelled,Credit Card
+ORD-00536,CUST-172,Perfume 50ml,Beauty,2,84.00,2025-06-10,Completed,Debit Card
+ORD-00537,CUST-169,Wireless Headphones,Electronics,2,149.00,2025-06-10,Completed,PayPal
+ORD-00538,CUST-183,Water Bottle,Sports,1,19.00,2025-06-10,Completed,Credit Card
+ORD-00539,CUST-049,Running Shoes,Fashion,2,95.00,2025-06-11,Completed,Credit Card
+ORD-00540,CUST-207,Backpack,Fashion,1,65.00,2025-06-11,Completed,PayPal
+ORD-00541,CUST-217,Hair Dryer,Beauty,2,58.00,2025-06-11,Cancelled,Debit Card
+ORD-00542,CUST-037,Coffee Maker,Home & Kitchen,1,89.00,2025-06-11,Completed,PayPal
+ORD-00543,CUST-014,Leather Wallet,Fashion,1,45.00,2025-06-11,Completed,Debit Card
+ORD-00544,CUST-114,Dumbbell Set,Sports,2,135.00,2025-06-11,Completed,Debit Card
+ORD-00545,CUST-217,Fitness Tracker,Sports,3,99.00,2025-06-11,Completed,PayPal
+ORD-00546,CUST-129,Wireless Headphones,Electronics,1,149.00,2025-06-12,Completed,PayPal
+ORD-00547,CUST-204,Water Bottle,Sports,2,19.00,2025-06-12,Completed,Debit Card
+ORD-00548,CUST-202,Wireless Headphones,Electronics,3,149.00,2025-06-13,Completed,PayPal
+ORD-00549,CUST-139,Air Fryer XL,Home & Kitchen,2,119.00,2025-06-13,Completed,Debit Card
+ORD-00550,CUST-115,Skincare Set,Beauty,1,72.00,2025-06-13,Completed,PayPal
+ORD-00551,CUST-114,Air Fryer XL,Home & Kitchen,1,119.00,2025-06-13,Completed,Debit Card
+ORD-00552,CUST-041,Perfume 50ml,Beauty,1,84.00,2025-06-14,Returned,Credit Card
+ORD-00553,CUST-199,Perfume 50ml,Beauty,2,84.00,2025-06-14,Returned,Credit Card
+ORD-00554,CUST-152,Smartwatch S2,Electronics,1,229.00,2025-06-14,Completed,Debit Card
+ORD-00555,CUST-011,Denim Jacket,Fashion,4,79.00,2025-06-15,Completed,Cash on Delivery
+ORD-00556,CUST-132,Portable Charger,Electronics,2,39.00,2025-06-15,Completed,Debit Card
+ORD-00557,CUST-100,Cookware Set,Home & Kitchen,1,159.00,2025-06-15,Completed,Credit Card
+ORD-00558,CUST-011,Smartwatch S2,Electronics,1,229.00,2025-06-15,Completed,Credit Card
+ORD-00559,CUST-126,Perfume 50ml,Beauty,3,84.00,2025-06-15,Completed,Cash on Delivery
+ORD-00560,CUST-130,Portable Charger,Electronics,1,39.00,2025-06-16,Completed,Debit Card
+ORD-00561,CUST-067,Portable Charger,Electronics,2,39.00,2025-06-16,Completed,Credit Card
+ORD-00562,CUST-093,Electric Toothbrush,Beauty,2,69.00,2025-06-16,Returned,Debit Card
+ORD-00563,CUST-241,Perfume 50ml,Beauty,3,84.00,2025-06-17,Completed,Debit Card
+ORD-00564,CUST-124,Smartwatch S2,Electronics,1,229.00,2025-06-17,Cancelled,Credit Card
+ORD-00565,CUST-124,Cookware Set,Home & Kitchen,2,159.00,2025-06-17,Completed,Credit Card
+ORD-00566,CUST-216,Fitness Tracker,Sports,2,99.00,2025-06-17,Cancelled,Credit Card
+ORD-00567,CUST-087,Running Shoes,Fashion,2,95.00,2025-06-17,Completed,PayPal
+ORD-00568,CUST-200,Portable Charger,Electronics,1,39.00,2025-06-18,Completed,Cash on Delivery
+ORD-00569,CUST-100,Air Fryer XL,Home & Kitchen,1,119.00,2025-06-18,Completed,Debit Card
+ORD-00570,CUST-029,Smartwatch S2,Electronics,3,229.00,2025-06-18,Completed,Debit Card
+ORD-00571,CUST-054,Air Fryer XL,Home & Kitchen,5,119.00,2025-06-19,Completed,PayPal
+ORD-00572,CUST-203,Running Shoes,Fashion,1,95.00,2025-06-19,Completed,Cash on Delivery
+ORD-00573,CUST-121,Backpack,Fashion,1,65.00,2025-06-20,Completed,Credit Card
+ORD-00574,CUST-056,Running Shoes,Fashion,2,95.00,2025-06-20,Completed,Debit Card
+ORD-00575,CUST-137,Skincare Set,Beauty,1,72.00,2025-06-20,Cancelled,Cash on Delivery
+ORD-00576,CUST-022,Wireless Headphones,Electronics,2,149.00,2025-06-21,Cancelled,Debit Card
+ORD-00577,CUST-035,Portable Charger,Electronics,2,39.00,2025-06-21,Completed,Debit Card
+ORD-00578,CUST-008,Fitness Tracker,Sports,2,99.00,2025-06-21,Completed,Credit Card
+ORD-00579,CUST-172,Wireless Headphones,Electronics,2,149.00,2025-06-21,Cancelled,Debit Card
+ORD-00580,CUST-114,Skincare Set,Beauty,1,72.00,2025-06-22,Completed,Cash on Delivery
+ORD-00581,CUST-040,Running Shoes,Fashion,1,95.00,2025-06-22,Completed,Credit Card
+ORD-00582,CUST-131,Portable Charger,Electronics,2,39.00,2025-06-22,Completed,Credit Card
+ORD-00583,CUST-153,Water Bottle,Sports,4,19.00,2025-06-22,Completed,Debit Card
+ORD-00584,CUST-096,Running Shoes,Fashion,3,95.00,2025-06-22,Cancelled,Debit Card
+ORD-00585,CUST-161,Smartwatch S2,Electronics,1,229.00,2025-06-22,Returned,Credit Card
+ORD-00586,CUST-196,Perfume 50ml,Beauty,4,84.00,2025-06-22,Completed,Credit Card
+ORD-00587,CUST-022,Laptop Pro 14,Electronics,1,1199.00,2025-06-23,Returned,Credit Card
+ORD-00588,CUST-229,Electric Toothbrush,Beauty,3,69.00,2025-06-23,Completed,Credit Card
+ORD-00589,CUST-191,Laptop Pro 14,Electronics,1,1199.00,2025-06-23,Returned,Credit Card
+ORD-00590,CUST-229,Wireless Headphones,Electronics,1,149.00,2025-06-24,Returned,Credit Card
+ORD-00591,CUST-216,Water Bottle,Sports,1,19.00,2025-06-24,Returned,Credit Card
+ORD-00592,CUST-122,Water Bottle,Sports,1,19.00,2025-06-24,Completed,Credit Card
+ORD-00593,CUST-131,Leather Wallet,Fashion,1,45.00,2025-06-25,Completed,Credit Card
+ORD-00594,CUST-233,Wireless Headphones,Electronics,2,149.00,2025-06-26,Completed,PayPal
+ORD-00595,CUST-161,Electric Toothbrush,Beauty,1,69.00,2025-06-26,Completed,Cash on Delivery
+ORD-00596,CUST-122,Running Shoes,Fashion,3,95.00,2025-06-26,Completed,PayPal
+ORD-00597,CUST-227,Skincare Set,Beauty,4,72.00,2025-06-26,Completed,Credit Card
+ORD-00598,CUST-186,Wireless Headphones,Electronics,1,149.00,2025-06-26,Completed,Credit Card
+ORD-00599,CUST-055,Running Shoes,Fashion,5,95.00,2025-06-26,Completed,Debit Card
+ORD-00600,CUST-011,Skincare Set,Beauty,2,72.00,2025-06-26,Completed,PayPal
+ORD-00601,CUST-108,Leather Wallet,Fashion,5,45.00,2025-06-26,Completed,Credit Card
+ORD-00602,CUST-006,Dumbbell Set,Sports,1,135.00,2025-06-27,Completed,Credit Card
+ORD-00603,CUST-100,Denim Jacket,Fashion,2,79.00,2025-06-27,Completed,PayPal
+ORD-00604,CUST-100,Perfume 50ml,Beauty,1,84.00,2025-06-27,Completed,Debit Card
+ORD-00605,CUST-124,Water Bottle,Sports,1,19.00,2025-06-27,Cancelled,Credit Card
+ORD-00606,CUST-148,Smartwatch S2,Electronics,4,229.00,2025-06-28,Completed,Credit Card
+ORD-00607,CUST-140,Yoga Mat,Sports,1,29.00,2025-06-28,Cancelled,Cash on Delivery
+ORD-00608,CUST-146,Air Fryer XL,Home & Kitchen,5,119.00,2025-06-28,Completed,PayPal
+ORD-00609,CUST-100,Coffee Maker,Home & Kitchen,2,89.00,2025-06-28,Completed,Cash on Delivery
+ORD-00610,CUST-053,Water Bottle,Sports,4,19.00,2025-06-29,Completed,Debit Card
+ORD-00611,CUST-003,Electric Toothbrush,Beauty,1,69.00,2025-06-29,Completed,Debit Card
+ORD-00612,CUST-086,Dumbbell Set,Sports,3,135.00,2025-06-29,Completed,PayPal
+ORD-00613,CUST-052,Air Fryer XL,Home & Kitchen,1,119.00,2025-06-30,Returned,Credit Card
+ORD-00614,CUST-161,Backpack,Fashion,1,65.00,2025-06-30,Completed,Cash on Delivery
+ORD-00615,CUST-161,Portable Charger,Electronics,1,39.00,2025-06-30,Cancelled,PayPal
+ORD-00616,CUST-115,Hair Dryer,Beauty,2,58.00,2025-06-30,Completed,Credit Card
+ORD-00617,CUST-161,Perfume 50ml,Beauty,4,84.00,2025-06-30,Cancelled,PayPal
+ORD-00618,CUST-082,Denim Jacket,Fashion,1,79.00,2025-06-30,Cancelled,Cash on Delivery
+ORD-00619,CUST-053,Yoga Mat,Sports,1,29.00,2025-07-01,Completed,Credit Card
+ORD-00620,CUST-196,Water Bottle,Sports,2,19.00,2025-07-01,Completed,PayPal
+ORD-00621,CUST-126,Air Fryer XL,Home & Kitchen,2,119.00,2025-07-01,Completed,Credit Card
+ORD-00622,CUST-092,Yoga Mat,Sports,3,29.00,2025-07-02,Completed,Cash on Delivery
+ORD-00623,CUST-140,Water Bottle,Sports,2,19.00,2025-07-02,Cancelled,Credit Card
+ORD-00624,CUST-156,Air Fryer XL,Home & Kitchen,3,119.00,2025-07-02,Completed,Credit Card
+ORD-00625,CUST-131,Coffee Maker,Home & Kitchen,2,89.00,2025-07-03,Completed,PayPal
+ORD-00626,CUST-090,Coffee Maker,Home & Kitchen,1,89.00,2025-07-03,Completed,Debit Card
+ORD-00627,CUST-229,Water Bottle,Sports,3,19.00,2025-07-03,Completed,Credit Card
+ORD-00628,CUST-183,Perfume 50ml,Beauty,1,84.00,2025-07-03,Completed,Debit Card
+ORD-00629,CUST-036,Water Bottle,Sports,2,19.00,2025-07-03,Completed,PayPal
+ORD-00630,CUST-122,Portable Charger,Electronics,3,39.00,2025-07-04,Completed,PayPal
+ORD-00631,CUST-082,Air Fryer XL,Home & Kitchen,1,119.00,2025-07-05,Cancelled,Credit Card
+ORD-00632,CUST-161,Wireless Headphones,Electronics,4,149.00,2025-07-05,Completed,Debit Card
+ORD-00633,CUST-069,Running Shoes,Fashion,1,95.00,2025-07-05,Completed,Debit Card
+ORD-00634,CUST-233,Fitness Tracker,Sports,1,99.00,2025-07-05,Completed,Credit Card
+ORD-00635,CUST-078,Backpack,Fashion,1,65.00,2025-07-05,Completed,Cash on Delivery
+ORD-00636,CUST-098,Portable Charger,Electronics,3,39.00,2025-07-06,Completed,PayPal
+ORD-00637,CUST-007,Running Shoes,Fashion,1,95.00,2025-07-06,Completed,Debit Card
+ORD-00638,CUST-170,Portable Charger,Electronics,1,39.00,2025-07-06,Completed,Credit Card
+ORD-00639,CUST-150,Wireless Headphones,Electronics,1,149.00,2025-07-06,Completed,Debit Card
+ORD-00640,CUST-043,Perfume 50ml,Beauty,2,84.00,2025-07-07,Completed,PayPal
+ORD-00641,CUST-010,Air Fryer XL,Home & Kitchen,2,119.00,2025-07-07,Completed,Credit Card
+ORD-00642,CUST-156,Electric Toothbrush,Beauty,1,69.00,2025-07-07,Returned,Credit Card
+ORD-00643,CUST-243,Skincare Set,Beauty,1,72.00,2025-07-07,Completed,PayPal
+ORD-00644,CUST-229,Water Bottle,Sports,1,19.00,2025-07-08,Completed,Cash on Delivery
+ORD-00645,CUST-218,Cookware Set,Home & Kitchen,1,159.00,2025-07-08,Completed,Credit Card
+ORD-00646,CUST-129,Wireless Headphones,Electronics,2,149.00,2025-07-08,Cancelled,PayPal
+ORD-00647,CUST-216,Perfume 50ml,Beauty,1,84.00,2025-07-09,Cancelled,PayPal
+ORD-00648,CUST-160,Running Shoes,Fashion,1,95.00,2025-07-09,Cancelled,Debit Card
+ORD-00649,CUST-015,Dumbbell Set,Sports,2,135.00,2025-07-09,Completed,Debit Card
+ORD-00650,CUST-108,Dumbbell Set,Sports,4,135.00,2025-07-09,Returned,Debit Card
+ORD-00651,CUST-011,Electric Toothbrush,Beauty,1,69.00,2025-07-10,Completed,Cash on Delivery
+ORD-00652,CUST-159,Skincare Set,Beauty,3,72.00,2025-07-10,Completed,Debit Card
+ORD-00653,CUST-007,Hair Dryer,Beauty,1,58.00,2025-07-10,Completed,PayPal
+ORD-00654,CUST-203,Perfume 50ml,Beauty,4,84.00,2025-07-10,Cancelled,Debit Card
+ORD-00655,CUST-075,Dumbbell Set,Sports,1,135.00,2025-07-10,Completed,Credit Card
+ORD-00656,CUST-012,Portable Charger,Electronics,4,39.00,2025-07-11,Completed,Credit Card
+ORD-00657,CUST-088,Air Fryer XL,Home & Kitchen,2,119.00,2025-07-11,Completed,Debit Card
+ORD-00658,CUST-198,Running Shoes,Fashion,2,95.00,2025-07-11,Returned,Credit Card
+ORD-00659,CUST-124,Yoga Mat,Sports,2,29.00,2025-07-11,Completed,Credit Card
+ORD-00660,CUST-096,Skincare Set,Beauty,1,72.00,2025-07-11,Completed,Debit Card
+ORD-00661,CUST-234,Electric Toothbrush,Beauty,1,69.00,2025-07-11,Completed,Debit Card
+ORD-00662,CUST-240,Coffee Maker,Home & Kitchen,4,89.00,2025-07-11,Cancelled,PayPal
+ORD-00663,CUST-191,Skincare Set,Beauty,1,72.00,2025-07-11,Completed,Credit Card
+ORD-00664,CUST-053,Portable Charger,Electronics,1,39.00,2025-07-12,Completed,Credit Card
+ORD-00665,CUST-116,Running Shoes,Fashion,2,95.00,2025-07-12,Cancelled,PayPal
+ORD-00666,CUST-056,Air Fryer XL,Home & Kitchen,1,119.00,2025-07-12,Completed,Debit Card
+ORD-00667,CUST-221,Leather Wallet,Fashion,1,45.00,2025-07-12,Completed,Credit Card
+ORD-00668,CUST-122,Portable Charger,Electronics,4,39.00,2025-07-13,Completed,Debit Card
+ORD-00669,CUST-236,Water Bottle,Sports,3,19.00,2025-07-13,Completed,Credit Card
+ORD-00670,CUST-170,Denim Jacket,Fashion,1,79.00,2025-07-13,Returned,Debit Card
+ORD-00671,CUST-001,Running Shoes,Fashion,1,95.00,2025-07-13,Completed,Cash on Delivery
+ORD-00672,CUST-048,Backpack,Fashion,4,65.00,2025-07-13,Cancelled,Credit Card
+ORD-00673,CUST-077,Fitness Tracker,Sports,1,99.00,2025-07-13,Completed,Credit Card
+ORD-00674,CUST-236,Electric Toothbrush,Beauty,5,69.00,2025-07-13,Completed,PayPal
+ORD-00675,CUST-156,Denim Jacket,Fashion,1,79.00,2025-07-13,Completed,Credit Card
+ORD-00676,CUST-204,Water Bottle,Sports,1,19.00,2025-07-14,Completed,Debit Card
+ORD-00677,CUST-215,Water Bottle,Sports,4,19.00,2025-07-14,Completed,Credit Card
+ORD-00678,CUST-045,Water Bottle,Sports,1,19.00,2025-07-14,Completed,Credit Card
+ORD-00679,CUST-011,Wireless Headphones,Electronics,1,149.00,2025-07-15,Cancelled,Credit Card
+ORD-00680,CUST-152,Wireless Headphones,Electronics,1,149.00,2025-07-15,Cancelled,Debit Card
+ORD-00681,CUST-040,Wireless Headphones,Electronics,1,149.00,2025-07-15,Completed,Debit Card
+ORD-00682,CUST-117,Denim Jacket,Fashion,1,79.00,2025-07-15,Completed,Debit Card
+ORD-00683,CUST-208,Wireless Headphones,Electronics,1,149.00,2025-07-15,Completed,PayPal
+ORD-00684,CUST-050,Wireless Headphones,Electronics,1,149.00,2025-07-15,Completed,PayPal
+ORD-00685,CUST-217,Wireless Headphones,Electronics,1,149.00,2025-07-16,Completed,PayPal
+ORD-00686,CUST-090,Air Fryer XL,Home & Kitchen,3,119.00,2025-07-16,Completed,Credit Card
+ORD-00687,CUST-108,Portable Charger,Electronics,3,39.00,2025-07-17,Completed,Credit Card
+ORD-00688,CUST-202,Coffee Maker,Home & Kitchen,1,89.00,2025-07-17,Returned,Credit Card
+ORD-00689,CUST-036,Cookware Set,Home & Kitchen,1,159.00,2025-07-17,Completed,Debit Card
+ORD-00690,CUST-099,Wireless Headphones,Electronics,3,149.00,2025-07-17,Completed,Credit Card
+ORD-00691,CUST-100,Hair Dryer,Beauty,1,58.00,2025-07-17,Returned,Cash on Delivery
+ORD-00692,CUST-133,Leather Wallet,Fashion,1,45.00,2025-07-18,Completed,Credit Card
+ORD-00693,CUST-215,Water Bottle,Sports,2,19.00,2025-07-18,Completed,Debit Card
+ORD-00694,CUST-023,Water Bottle,Sports,3,19.00,2025-07-18,Completed,Debit Card
+ORD-00695,CUST-121,Cookware Set,Home & Kitchen,1,159.00,2025-07-18,Completed,Credit Card
+ORD-00696,CUST-053,Running Shoes,Fashion,1,95.00,2025-07-18,Completed,PayPal
+ORD-00697,CUST-195,Portable Charger,Electronics,3,39.00,2025-07-18,Completed,PayPal
+ORD-00698,CUST-007,Running Shoes,Fashion,1,95.00,2025-07-19,Completed,Credit Card
+ORD-00699,CUST-004,Portable Charger,Electronics,2,39.00,2025-07-19,Completed,Debit Card
+ORD-00700,CUST-207,Coffee Maker,Home & Kitchen,1,89.00,2025-07-19,Completed,Credit Card
+ORD-00701,CUST-007,Water Bottle,Sports,1,19.00,2025-07-19,Cancelled,PayPal
+ORD-00702,CUST-156,Portable Charger,Electronics,1,39.00,2025-07-20,Completed,Credit Card
+ORD-00703,CUST-125,Perfume 50ml,Beauty,1,84.00,2025-07-21,Completed,Credit Card
+ORD-00704,CUST-052,Fitness Tracker,Sports,2,99.00,2025-07-21,Completed,Credit Card
+ORD-00705,CUST-100,Wireless Headphones,Electronics,4,149.00,2025-07-21,Completed,PayPal
+ORD-00706,CUST-107,Portable Charger,Electronics,2,39.00,2025-07-21,Completed,Debit Card
+ORD-00707,CUST-056,Portable Charger,Electronics,2,39.00,2025-07-22,Completed,Debit Card
+ORD-00708,CUST-092,Running Shoes,Fashion,1,95.00,2025-07-22,Completed,Credit Card
+ORD-00709,CUST-188,Running Shoes,Fashion,4,95.00,2025-07-22,Completed,Credit Card
+ORD-00710,CUST-100,Portable Charger,Electronics,1,39.00,2025-07-22,Completed,Credit Card
+ORD-00711,CUST-040,Hair Dryer,Beauty,2,58.00,2025-07-22,Completed,Credit Card
+ORD-00712,CUST-100,Skincare Set,Beauty,1,72.00,2025-07-23,Completed,Cash on Delivery
+ORD-00713,CUST-117,Smartwatch S2,Electronics,1,229.00,2025-07-23,Completed,Debit Card
+ORD-00714,CUST-172,Portable Charger,Electronics,2,39.00,2025-07-23,Cancelled,Cash on Delivery
+ORD-00715,CUST-024,Portable Charger,Electronics,3,39.00,2025-07-23,Completed,Debit Card
+ORD-00716,CUST-217,Denim Jacket,Fashion,2,79.00,2025-07-23,Completed,Credit Card
+ORD-00717,CUST-059,Laptop Pro 14,Electronics,2,1199.00,2025-07-24,Completed,Credit Card
+ORD-00718,CUST-186,Dumbbell Set,Sports,1,135.00,2025-07-24,Returned,Debit Card
+ORD-00719,CUST-056,Coffee Maker,Home & Kitchen,1,89.00,2025-07-24,Cancelled,Credit Card
+ORD-00720,CUST-178,Leather Wallet,Fashion,1,45.00,2025-07-25,Completed,PayPal
+ORD-00721,CUST-040,Water Bottle,Sports,2,19.00,2025-07-25,Completed,Credit Card
+ORD-00722,CUST-215,Yoga Mat,Sports,1,29.00,2025-07-25,Cancelled,PayPal
+ORD-00723,CUST-084,Desk Lamp,Home & Kitchen,1,34.00,2025-07-25,Completed,Debit Card
+ORD-00724,CUST-030,Water Bottle,Sports,1,19.00,2025-07-25,Completed,Credit Card
+ORD-00725,CUST-071,Fitness Tracker,Sports,3,99.00,2025-07-25,Completed,Credit Card
+ORD-00726,CUST-055,Water Bottle,Sports,2,19.00,2025-07-26,Completed,Debit Card
+ORD-00727,CUST-030,Wireless Headphones,Electronics,1,149.00,2025-07-26,Cancelled,PayPal
+ORD-00728,CUST-217,Yoga Mat,Sports,2,29.00,2025-07-26,Completed,Credit Card
+ORD-00729,CUST-060,Running Shoes,Fashion,3,95.00,2025-07-26,Completed,Debit Card
+ORD-00730,CUST-186,Air Fryer XL,Home & Kitchen,2,119.00,2025-07-26,Returned,Debit Card
+ORD-00731,CUST-108,Denim Jacket,Fashion,4,79.00,2025-07-27,Completed,Credit Card
+ORD-00732,CUST-017,Fitness Tracker,Sports,1,99.00,2025-07-27,Returned,Credit Card
+ORD-00733,CUST-056,Electric Toothbrush,Beauty,1,69.00,2025-07-27,Completed,PayPal
+ORD-00734,CUST-091,Backpack,Fashion,1,65.00,2025-07-27,Completed,PayPal
+ORD-00735,CUST-122,Yoga Mat,Sports,1,29.00,2025-07-27,Cancelled,Debit Card
+ORD-00736,CUST-137,Water Bottle,Sports,3,19.00,2025-07-27,Completed,Cash on Delivery
+ORD-00737,CUST-241,Wireless Headphones,Electronics,2,149.00,2025-07-28,Completed,Credit Card
+ORD-00738,CUST-011,Perfume 50ml,Beauty,3,84.00,2025-07-28,Completed,Credit Card
+ORD-00739,CUST-056,Electric Toothbrush,Beauty,3,69.00,2025-07-29,Completed,Debit Card
+ORD-00740,CUST-226,Wireless Headphones,Electronics,2,149.00,2025-07-29,Completed,Debit Card
+ORD-00741,CUST-156,Laptop Pro 14,Electronics,2,1199.00,2025-07-29,Completed,Credit Card
+ORD-00742,CUST-122,Dumbbell Set,Sports,2,135.00,2025-07-29,Completed,Cash on Delivery
+ORD-00743,CUST-119,Coffee Maker,Home & Kitchen,3,89.00,2025-07-29,Cancelled,Cash on Delivery
+ORD-00744,CUST-071,Wireless Headphones,Electronics,1,149.00,2025-07-30,Completed,Credit Card
+ORD-00745,CUST-229,Water Bottle,Sports,5,19.00,2025-07-30,Completed,Credit Card
+ORD-00746,CUST-056,Yoga Mat,Sports,1,29.00,2025-07-31,Completed,Credit Card
+ORD-00747,CUST-196,Skincare Set,Beauty,4,72.00,2025-08-01,Cancelled,Credit Card
+ORD-00748,CUST-048,Skincare Set,Beauty,1,72.00,2025-08-01,Completed,Debit Card
+ORD-00749,CUST-027,Yoga Mat,Sports,4,29.00,2025-08-01,Completed,Cash on Delivery
+ORD-00750,CUST-203,Electric Toothbrush,Beauty,1,69.00,2025-08-01,Returned,Cash on Delivery
+ORD-00751,CUST-156,Wireless Headphones,Electronics,3,149.00,2025-08-01,Completed,Credit Card
+ORD-00752,CUST-060,Running Shoes,Fashion,3,95.00,2025-08-02,Completed,Debit Card
+ORD-00753,CUST-114,Wireless Headphones,Electronics,1,149.00,2025-08-02,Completed,Credit Card
+ORD-00754,CUST-021,Perfume 50ml,Beauty,1,84.00,2025-08-03,Completed,Debit Card
+ORD-00755,CUST-191,Air Fryer XL,Home & Kitchen,4,119.00,2025-08-03,Completed,PayPal
+ORD-00756,CUST-007,Dumbbell Set,Sports,1,135.00,2025-08-03,Completed,Cash on Delivery
+ORD-00757,CUST-122,Denim Jacket,Fashion,1,79.00,2025-08-04,Completed,Credit Card
+ORD-00758,CUST-250,Leather Wallet,Fashion,4,45.00,2025-08-04,Returned,Credit Card
+ORD-00759,CUST-042,Perfume 50ml,Beauty,3,84.00,2025-08-05,Completed,PayPal
+ORD-00760,CUST-167,Water Bottle,Sports,3,19.00,2025-08-05,Completed,Debit Card
+ORD-00761,CUST-022,Dumbbell Set,Sports,2,135.00,2025-08-05,Completed,Credit Card
+ORD-00762,CUST-250,Leather Wallet,Fashion,1,45.00,2025-08-05,Completed,Debit Card
+ORD-00763,CUST-206,Leather Wallet,Fashion,1,45.00,2025-08-06,Completed,Credit Card
+ORD-00764,CUST-161,Skincare Set,Beauty,2,72.00,2025-08-06,Completed,PayPal
+ORD-00765,CUST-101,Smartwatch S2,Electronics,1,229.00,2025-08-06,Completed,Debit Card
+ORD-00766,CUST-040,Wireless Headphones,Electronics,5,149.00,2025-08-06,Cancelled,Credit Card
+ORD-00767,CUST-053,Air Fryer XL,Home & Kitchen,1,119.00,2025-08-06,Cancelled,Credit Card
+ORD-00768,CUST-221,Coffee Maker,Home & Kitchen,2,89.00,2025-08-06,Completed,Credit Card
+ORD-00769,CUST-135,Fitness Tracker,Sports,1,99.00,2025-08-06,Completed,Cash on Delivery
+ORD-00770,CUST-135,Hair Dryer,Beauty,1,58.00,2025-08-06,Returned,Cash on Delivery
+ORD-00771,CUST-029,Desk Lamp,Home & Kitchen,3,34.00,2025-08-07,Completed,Credit Card
+ORD-00772,CUST-201,Electric Toothbrush,Beauty,4,69.00,2025-08-07,Completed,Credit Card
+ORD-00773,CUST-122,Air Fryer XL,Home & Kitchen,1,119.00,2025-08-07,Completed,Debit Card
+ORD-00774,CUST-207,Fitness Tracker,Sports,1,99.00,2025-08-08,Completed,Credit Card
+ORD-00775,CUST-008,Wireless Headphones,Electronics,1,149.00,2025-08-08,Cancelled,Cash on Delivery
+ORD-00776,CUST-063,Yoga Mat,Sports,4,29.00,2025-08-08,Completed,Cash on Delivery
+ORD-00777,CUST-016,Cookware Set,Home & Kitchen,5,159.00,2025-08-08,Cancelled,Credit Card
+ORD-00778,CUST-119,Laptop Pro 14,Electronics,1,1199.00,2025-08-09,Completed,Credit Card
+ORD-00779,CUST-219,Skincare Set,Beauty,2,72.00,2025-08-09,Completed,Credit Card
+ORD-00780,CUST-110,Air Fryer XL,Home & Kitchen,1,119.00,2025-08-09,Completed,Credit Card
+ORD-00781,CUST-032,Coffee Maker,Home & Kitchen,4,89.00,2025-08-09,Completed,Cash on Delivery
+ORD-00782,CUST-242,Dumbbell Set,Sports,1,135.00,2025-08-09,Completed,Credit Card
+ORD-00783,CUST-092,Smartwatch S2,Electronics,2,229.00,2025-08-10,Completed,Debit Card
+ORD-00784,CUST-108,Portable Charger,Electronics,4,39.00,2025-08-10,Completed,Credit Card
+ORD-00785,CUST-132,Fitness Tracker,Sports,3,99.00,2025-08-10,Cancelled,PayPal
+ORD-00786,CUST-003,Hair Dryer,Beauty,3,58.00,2025-08-11,Completed,Cash on Delivery
+ORD-00787,CUST-135,Coffee Maker,Home & Kitchen,2,89.00,2025-08-11,Completed,Debit Card
+ORD-00788,CUST-122,Air Fryer XL,Home & Kitchen,2,119.00,2025-08-11,Completed,Credit Card
+ORD-00789,CUST-179,Portable Charger,Electronics,2,39.00,2025-08-11,Completed,Credit Card
+ORD-00790,CUST-216,Coffee Maker,Home & Kitchen,2,89.00,2025-08-11,Completed,Debit Card
+ORD-00791,CUST-195,Dumbbell Set,Sports,2,135.00,2025-08-11,Cancelled,Cash on Delivery
+ORD-00792,CUST-056,Wireless Headphones,Electronics,1,149.00,2025-08-12,Completed,Credit Card
+ORD-00793,CUST-048,Yoga Mat,Sports,2,29.00,2025-08-12,Completed,Credit Card
+ORD-00794,CUST-122,Portable Charger,Electronics,2,39.00,2025-08-12,Completed,Credit Card
+ORD-00795,CUST-007,Portable Charger,Electronics,1,39.00,2025-08-12,Completed,Credit Card
+ORD-00796,CUST-239,Air Fryer XL,Home & Kitchen,1,119.00,2025-08-13,Completed,PayPal
+ORD-00797,CUST-108,Backpack,Fashion,1,65.00,2025-08-13,Completed,Credit Card
+ORD-00798,CUST-115,Denim Jacket,Fashion,1,79.00,2025-08-13,Completed,PayPal
+ORD-00799,CUST-135,Coffee Maker,Home & Kitchen,1,89.00,2025-08-13,Completed,Debit Card
+ORD-00800,CUST-100,Wireless Headphones,Electronics,2,149.00,2025-08-13,Completed,Debit Card
+ORD-00801,CUST-133,Wireless Headphones,Electronics,1,149.00,2025-08-14,Completed,Debit Card
+ORD-00802,CUST-216,Skincare Set,Beauty,3,72.00,2025-08-14,Completed,PayPal
+ORD-00803,CUST-112,Smartwatch S2,Electronics,1,229.00,2025-08-14,Completed,Credit Card
+ORD-00804,CUST-082,Yoga Mat,Sports,3,29.00,2025-08-15,Completed,Credit Card
+ORD-00805,CUST-161,Fitness Tracker,Sports,2,99.00,2025-08-15,Completed,Credit Card
+ORD-00806,CUST-094,Coffee Maker,Home & Kitchen,4,89.00,2025-08-15,Cancelled,Debit Card
+ORD-00807,CUST-115,Yoga Mat,Sports,1,29.00,2025-08-15,Completed,Cash on Delivery
+ORD-00808,CUST-240,Water Bottle,Sports,2,19.00,2025-08-15,Completed,Credit Card
+ORD-00809,CUST-156,Backpack,Fashion,1,65.00,2025-08-16,Completed,Credit Card
+ORD-00810,CUST-067,Dumbbell Set,Sports,1,135.00,2025-08-16,Completed,Debit Card
+ORD-00811,CUST-195,Laptop Pro 14,Electronics,2,1199.00,2025-08-16,Completed,Debit Card
+ORD-00812,CUST-237,Running Shoes,Fashion,1,95.00,2025-08-16,Completed,Debit Card
+ORD-00813,CUST-133,Electric Toothbrush,Beauty,2,69.00,2025-08-16,Completed,Credit Card
+ORD-00814,CUST-217,Smartwatch S2,Electronics,3,229.00,2025-08-17,Completed,PayPal
+ORD-00815,CUST-098,Yoga Mat,Sports,1,29.00,2025-08-17,Cancelled,PayPal
+ORD-00816,CUST-247,Water Bottle,Sports,3,19.00,2025-08-17,Completed,Debit Card
+ORD-00817,CUST-229,Dumbbell Set,Sports,3,135.00,2025-08-17,Completed,Cash on Delivery
+ORD-00818,CUST-100,Smartwatch S2,Electronics,2,229.00,2025-08-17,Completed,Credit Card
+ORD-00819,CUST-229,Desk Lamp,Home & Kitchen,1,34.00,2025-08-18,Returned,Cash on Delivery
+ORD-00820,CUST-186,Electric Toothbrush,Beauty,3,69.00,2025-08-18,Completed,Debit Card
+ORD-00821,CUST-217,Running Shoes,Fashion,1,95.00,2025-08-19,Completed,Debit Card
+ORD-00822,CUST-089,Electric Toothbrush,Beauty,1,69.00,2025-08-20,Completed,Cash on Delivery
+ORD-00823,CUST-208,Skincare Set,Beauty,3,72.00,2025-08-20,Completed,PayPal
+ORD-00824,CUST-114,Portable Charger,Electronics,2,39.00,2025-08-20,Completed,Credit Card
+ORD-00825,CUST-053,Portable Charger,Electronics,1,39.00,2025-08-20,Completed,Credit Card
+ORD-00826,CUST-243,Leather Wallet,Fashion,3,45.00,2025-08-21,Completed,PayPal
+ORD-00827,CUST-124,Water Bottle,Sports,5,19.00,2025-08-21,Cancelled,Credit Card
+ORD-00828,CUST-062,Skincare Set,Beauty,3,72.00,2025-08-21,Completed,Cash on Delivery
+ORD-00829,CUST-011,Hair Dryer,Beauty,2,58.00,2025-08-21,Completed,Debit Card
+ORD-00830,CUST-197,Skincare Set,Beauty,4,72.00,2025-08-21,Cancelled,PayPal
+ORD-00831,CUST-068,Electric Toothbrush,Beauty,3,69.00,2025-08-21,Completed,Credit Card
+ORD-00832,CUST-161,Skincare Set,Beauty,2,72.00,2025-08-21,Completed,Debit Card
+ORD-00833,CUST-137,Portable Charger,Electronics,2,39.00,2025-08-22,Cancelled,PayPal
+ORD-00834,CUST-232,Yoga Mat,Sports,1,29.00,2025-08-22,Completed,PayPal
+ORD-00835,CUST-028,Running Shoes,Fashion,3,95.00,2025-08-22,Returned,Credit Card
+ORD-00836,CUST-088,Portable Charger,Electronics,2,39.00,2025-08-22,Completed,Debit Card
+ORD-00837,CUST-249,Portable Charger,Electronics,3,39.00,2025-08-22,Cancelled,Credit Card
+ORD-00838,CUST-061,Fitness Tracker,Sports,2,99.00,2025-08-23,Completed,PayPal
+ORD-00839,CUST-061,Yoga Mat,Sports,2,29.00,2025-08-23,Completed,Debit Card
+ORD-00840,CUST-099,Desk Lamp,Home & Kitchen,2,34.00,2025-08-23,Completed,Credit Card
+ORD-00841,CUST-212,Hair Dryer,Beauty,5,58.00,2025-08-23,Completed,Credit Card
+ORD-00842,CUST-114,Smartwatch S2,Electronics,1,229.00,2025-08-23,Completed,Credit Card
+ORD-00843,CUST-077,Portable Charger,Electronics,1,39.00,2025-08-24,Completed,Cash on Delivery
+ORD-00844,CUST-072,Portable Charger,Electronics,2,39.00,2025-08-24,Cancelled,Cash on Delivery
+ORD-00845,CUST-048,Coffee Maker,Home & Kitchen,2,89.00,2025-08-24,Completed,Credit Card
+ORD-00846,CUST-037,Leather Wallet,Fashion,1,45.00,2025-08-24,Completed,Debit Card
+ORD-00847,CUST-029,Portable Charger,Electronics,2,39.00,2025-08-24,Cancelled,PayPal
+ORD-00848,CUST-047,Denim Jacket,Fashion,1,79.00,2025-08-25,Completed,Cash on Delivery
+ORD-00849,CUST-142,Coffee Maker,Home & Kitchen,4,89.00,2025-08-25,Completed,Cash on Delivery
+ORD-00850,CUST-151,Coffee Maker,Home & Kitchen,1,89.00,2025-08-26,Completed,Credit Card
+ORD-00851,CUST-090,Water Bottle,Sports,1,19.00,2025-08-26,Completed,Credit Card
+ORD-00852,CUST-011,Coffee Maker,Home & Kitchen,2,89.00,2025-08-26,Completed,Debit Card
+ORD-00853,CUST-112,Running Shoes,Fashion,1,95.00,2025-08-26,Completed,PayPal
+ORD-00854,CUST-122,Electric Toothbrush,Beauty,1,69.00,2025-08-27,Completed,PayPal
+ORD-00855,CUST-230,Water Bottle,Sports,2,19.00,2025-08-27,Completed,PayPal
+ORD-00856,CUST-215,Skincare Set,Beauty,2,72.00,2025-08-27,Completed,PayPal
+ORD-00857,CUST-007,Running Shoes,Fashion,2,95.00,2025-08-28,Completed,Credit Card
+ORD-00858,CUST-238,Wireless Headphones,Electronics,5,149.00,2025-08-28,Completed,Credit Card
+ORD-00859,CUST-031,Perfume 50ml,Beauty,1,84.00,2025-08-28,Cancelled,PayPal
+ORD-00860,CUST-204,Water Bottle,Sports,1,19.00,2025-08-28,Completed,Credit Card
+ORD-00861,CUST-175,Wireless Headphones,Electronics,2,149.00,2025-08-28,Completed,PayPal
+ORD-00862,CUST-185,Air Fryer XL,Home & Kitchen,1,119.00,2025-08-28,Completed,Cash on Delivery
+ORD-00863,CUST-168,Portable Charger,Electronics,5,39.00,2025-08-28,Cancelled,Credit Card
+ORD-00864,CUST-011,Smartwatch S2,Electronics,1,229.00,2025-08-28,Completed,Debit Card
+ORD-00865,CUST-172,Denim Jacket,Fashion,2,79.00,2025-08-29,Completed,PayPal
+ORD-00866,CUST-090,Wireless Headphones,Electronics,1,149.00,2025-08-30,Completed,Credit Card
+ORD-00867,CUST-053,Skincare Set,Beauty,1,72.00,2025-08-30,Completed,Credit Card
+ORD-00868,CUST-053,Hair Dryer,Beauty,2,58.00,2025-08-30,Completed,PayPal
+ORD-00869,CUST-110,Yoga Mat,Sports,3,29.00,2025-08-30,Cancelled,Debit Card
+ORD-00870,CUST-100,Backpack,Fashion,2,65.00,2025-08-31,Completed,Cash on Delivery
+ORD-00871,CUST-200,Water Bottle,Sports,3,19.00,2025-08-31,Completed,PayPal
+ORD-00872,CUST-128,Coffee Maker,Home & Kitchen,2,89.00,2025-09-01,Completed,Debit Card
+ORD-00873,CUST-088,Dumbbell Set,Sports,1,135.00,2025-09-01,Completed,Cash on Delivery
+ORD-00874,CUST-053,Fitness Tracker,Sports,2,99.00,2025-09-01,Completed,PayPal
+ORD-00875,CUST-064,Portable Charger,Electronics,1,39.00,2025-09-02,Completed,PayPal
+ORD-00876,CUST-077,Desk Lamp,Home & Kitchen,5,34.00,2025-09-02,Completed,Debit Card
+ORD-00877,CUST-152,Coffee Maker,Home & Kitchen,4,89.00,2025-09-03,Completed,Cash on Delivery
+ORD-00878,CUST-171,Fitness Tracker,Sports,5,99.00,2025-09-03,Completed,PayPal
+ORD-00879,CUST-223,Running Shoes,Fashion,4,95.00,2025-09-03,Cancelled,PayPal
+ORD-00880,CUST-117,Leather Wallet,Fashion,1,45.00,2025-09-03,Completed,PayPal
+ORD-00881,CUST-208,Air Fryer XL,Home & Kitchen,1,119.00,2025-09-03,Completed,Debit Card
+ORD-00882,CUST-141,Portable Charger,Electronics,3,39.00,2025-09-04,Completed,Credit Card
+ORD-00883,CUST-217,Dumbbell Set,Sports,2,135.00,2025-09-04,Completed,Debit Card
+ORD-00884,CUST-166,Perfume 50ml,Beauty,1,84.00,2025-09-04,Returned,Credit Card
+ORD-00885,CUST-149,Coffee Maker,Home & Kitchen,1,89.00,2025-09-04,Completed,Credit Card
+ORD-00886,CUST-120,Leather Wallet,Fashion,1,45.00,2025-09-04,Completed,Credit Card
+ORD-00887,CUST-249,Portable Charger,Electronics,1,39.00,2025-09-05,Completed,PayPal
+ORD-00888,CUST-212,Running Shoes,Fashion,3,95.00,2025-09-05,Completed,Debit Card
+ORD-00889,CUST-208,Perfume 50ml,Beauty,3,84.00,2025-09-05,Completed,PayPal
+ORD-00890,CUST-138,Running Shoes,Fashion,1,95.00,2025-09-05,Completed,Credit Card
+ORD-00891,CUST-166,Portable Charger,Electronics,1,39.00,2025-09-06,Completed,Debit Card
+ORD-00892,CUST-030,Wireless Headphones,Electronics,5,149.00,2025-09-06,Completed,Debit Card
+ORD-00893,CUST-147,Air Fryer XL,Home & Kitchen,2,119.00,2025-09-06,Completed,Cash on Delivery
+ORD-00894,CUST-114,Dumbbell Set,Sports,3,135.00,2025-09-07,Completed,Cash on Delivery
+ORD-00895,CUST-056,Leather Wallet,Fashion,1,45.00,2025-09-07,Completed,PayPal
+ORD-00896,CUST-036,Desk Lamp,Home & Kitchen,1,34.00,2025-09-07,Completed,Credit Card
+ORD-00897,CUST-161,Denim Jacket,Fashion,4,79.00,2025-09-07,Completed,Credit Card
+ORD-00898,CUST-212,Laptop Pro 14,Electronics,1,1199.00,2025-09-07,Completed,PayPal
+ORD-00899,CUST-209,Running Shoes,Fashion,4,95.00,2025-09-07,Cancelled,Credit Card
+ORD-00900,CUST-156,Yoga Mat,Sports,3,29.00,2025-09-07,Completed,Debit Card
+ORD-00901,CUST-216,Coffee Maker,Home & Kitchen,3,89.00,2025-09-07,Completed,Credit Card
+ORD-00902,CUST-246,Running Shoes,Fashion,3,95.00,2025-09-08,Completed,Credit Card
+ORD-00903,CUST-135,Running Shoes,Fashion,2,95.00,2025-09-09,Returned,Credit Card
+ORD-00904,CUST-190,Backpack,Fashion,3,65.00,2025-09-09,Completed,Debit Card
+ORD-00905,CUST-205,Skincare Set,Beauty,4,72.00,2025-09-09,Completed,Credit Card
+ORD-00906,CUST-223,Skincare Set,Beauty,2,72.00,2025-09-09,Completed,Credit Card
+ORD-00907,CUST-123,Coffee Maker,Home & Kitchen,1,89.00,2025-09-09,Completed,Credit Card
+ORD-00908,CUST-229,Electric Toothbrush,Beauty,5,69.00,2025-09-10,Completed,Credit Card
+ORD-00909,CUST-144,Smartwatch S2,Electronics,3,229.00,2025-09-10,Completed,Credit Card
+ORD-00910,CUST-209,Coffee Maker,Home & Kitchen,3,89.00,2025-09-10,Completed,Credit Card
+ORD-00911,CUST-048,Denim Jacket,Fashion,1,79.00,2025-09-10,Completed,PayPal
+ORD-00912,CUST-048,Smartwatch S2,Electronics,4,229.00,2025-09-11,Completed,PayPal
+ORD-00913,CUST-209,Coffee Maker,Home & Kitchen,1,89.00,2025-09-11,Completed,Debit Card
+ORD-00914,CUST-035,Fitness Tracker,Sports,2,99.00,2025-09-11,Returned,Debit Card
+ORD-00915,CUST-100,Smartwatch S2,Electronics,5,229.00,2025-09-11,Completed,Credit Card
+ORD-00916,CUST-107,Water Bottle,Sports,1,19.00,2025-09-11,Completed,PayPal
+ORD-00917,CUST-092,Portable Charger,Electronics,3,39.00,2025-09-12,Completed,Credit Card
+ORD-00918,CUST-071,Dumbbell Set,Sports,4,135.00,2025-09-12,Returned,Credit Card
+ORD-00919,CUST-073,Backpack,Fashion,3,65.00,2025-09-12,Returned,Credit Card
+ORD-00920,CUST-181,Denim Jacket,Fashion,2,79.00,2025-09-12,Completed,PayPal
+ORD-00921,CUST-013,Leather Wallet,Fashion,5,45.00,2025-09-12,Completed,Credit Card
+ORD-00922,CUST-056,Electric Toothbrush,Beauty,1,69.00,2025-09-12,Completed,Debit Card
+ORD-00923,CUST-213,Portable Charger,Electronics,2,39.00,2025-09-12,Completed,Credit Card
+ORD-00924,CUST-025,Fitness Tracker,Sports,1,99.00,2025-09-13,Completed,Debit Card
+ORD-00925,CUST-228,Electric Toothbrush,Beauty,2,69.00,2025-09-13,Cancelled,Credit Card
+ORD-00926,CUST-216,Yoga Mat,Sports,3,29.00,2025-09-13,Completed,Credit Card
+ORD-00927,CUST-178,Wireless Headphones,Electronics,1,149.00,2025-09-13,Completed,Debit Card
+ORD-00928,CUST-194,Water Bottle,Sports,3,19.00,2025-09-13,Cancelled,Cash on Delivery
+ORD-00929,CUST-043,Electric Toothbrush,Beauty,1,69.00,2025-09-13,Completed,Credit Card
+ORD-00930,CUST-160,Smartwatch S2,Electronics,1,229.00,2025-09-14,Completed,Credit Card
+ORD-00931,CUST-178,Air Fryer XL,Home & Kitchen,1,119.00,2025-09-14,Completed,Credit Card
+ORD-00932,CUST-161,Perfume 50ml,Beauty,2,84.00,2025-09-14,Cancelled,Debit Card
+ORD-00933,CUST-124,Fitness Tracker,Sports,2,99.00,2025-09-14,Completed,Credit Card
+ORD-00934,CUST-138,Smartwatch S2,Electronics,5,229.00,2025-09-14,Completed,Credit Card
+ORD-00935,CUST-121,Air Fryer XL,Home & Kitchen,2,119.00,2025-09-14,Completed,Credit Card
+ORD-00936,CUST-144,Perfume 50ml,Beauty,1,84.00,2025-09-14,Completed,Credit Card
+ORD-00937,CUST-181,Smartwatch S2,Electronics,3,229.00,2025-09-14,Cancelled,Credit Card
+ORD-00938,CUST-114,Wireless Headphones,Electronics,3,149.00,2025-09-15,Completed,Credit Card
+ORD-00939,CUST-064,Wireless Headphones,Electronics,2,149.00,2025-09-15,Completed,Credit Card
+ORD-00940,CUST-132,Air Fryer XL,Home & Kitchen,1,119.00,2025-09-15,Completed,Credit Card
+ORD-00941,CUST-220,Denim Jacket,Fashion,3,79.00,2025-09-16,Completed,Credit Card
+ORD-00942,CUST-108,Perfume 50ml,Beauty,1,84.00,2025-09-17,Completed,PayPal
+ORD-00943,CUST-005,Skincare Set,Beauty,3,72.00,2025-09-18,Completed,Credit Card
+ORD-00944,CUST-092,Denim Jacket,Fashion,1,79.00,2025-09-18,Completed,Credit Card
+ORD-00945,CUST-030,Desk Lamp,Home & Kitchen,1,34.00,2025-09-18,Cancelled,Credit Card
+ORD-00946,CUST-161,Water Bottle,Sports,1,19.00,2025-09-18,Completed,Credit Card
+ORD-00947,CUST-217,Dumbbell Set,Sports,2,135.00,2025-09-18,Cancelled,Credit Card
+ORD-00948,CUST-131,Yoga Mat,Sports,5,29.00,2025-09-19,Completed,Credit Card
+ORD-00949,CUST-099,Backpack,Fashion,2,65.00,2025-09-19,Completed,Debit Card
+ORD-00950,CUST-122,Water Bottle,Sports,1,19.00,2025-09-20,Completed,Credit Card
+ORD-00951,CUST-126,Coffee Maker,Home & Kitchen,2,89.00,2025-09-20,Completed,Debit Card
+ORD-00952,CUST-022,Laptop Pro 14,Electronics,2,1199.00,2025-09-20,Completed,Debit Card
+ORD-00953,CUST-062,Wireless Headphones,Electronics,4,149.00,2025-09-20,Completed,Debit Card
+ORD-00954,CUST-089,Water Bottle,Sports,2,19.00,2025-09-20,Cancelled,Credit Card
+ORD-00955,CUST-040,Water Bottle,Sports,3,19.00,2025-09-21,Completed,Debit Card
+ORD-00956,CUST-056,Water Bottle,Sports,4,19.00,2025-09-21,Completed,Debit Card
+ORD-00957,CUST-025,Yoga Mat,Sports,3,29.00,2025-09-21,Completed,PayPal
+ORD-00958,CUST-061,Smartwatch S2,Electronics,1,229.00,2025-09-21,Returned,PayPal
+ORD-00959,CUST-038,Electric Toothbrush,Beauty,5,69.00,2025-09-21,Completed,Credit Card
+ORD-00960,CUST-214,Wireless Headphones,Electronics,1,149.00,2025-09-21,Completed,Credit Card
+ORD-00961,CUST-161,Fitness Tracker,Sports,1,99.00,2025-09-21,Cancelled,Credit Card
+ORD-00962,CUST-076,Skincare Set,Beauty,1,72.00,2025-09-21,Cancelled,Cash on Delivery
+ORD-00963,CUST-144,Denim Jacket,Fashion,2,79.00,2025-09-21,Completed,Credit Card
+ORD-00964,CUST-077,Electric Toothbrush,Beauty,3,69.00,2025-09-21,Completed,Credit Card
+ORD-00965,CUST-061,Air Fryer XL,Home & Kitchen,1,119.00,2025-09-22,Completed,PayPal
+ORD-00966,CUST-129,Smartwatch S2,Electronics,3,229.00,2025-09-22,Completed,Credit Card
+ORD-00967,CUST-022,Perfume 50ml,Beauty,3,84.00,2025-09-22,Completed,PayPal
+ORD-00968,CUST-216,Smartwatch S2,Electronics,2,229.00,2025-09-22,Completed,PayPal
+ORD-00969,CUST-073,Denim Jacket,Fashion,2,79.00,2025-09-23,Completed,PayPal
+ORD-00970,CUST-120,Skincare Set,Beauty,2,72.00,2025-09-23,Completed,Debit Card
+ORD-00971,CUST-232,Yoga Mat,Sports,3,29.00,2025-09-23,Completed,Credit Card
+ORD-00972,CUST-098,Hair Dryer,Beauty,1,58.00,2025-09-24,Completed,Credit Card
+ORD-00973,CUST-061,Yoga Mat,Sports,1,29.00,2025-09-24,Completed,Credit Card
+ORD-00974,CUST-192,Running Shoes,Fashion,1,95.00,2025-09-25,Completed,PayPal
+ORD-00975,CUST-048,Hair Dryer,Beauty,2,58.00,2025-09-25,Completed,PayPal
+ORD-00976,CUST-075,Perfume 50ml,Beauty,1,84.00,2025-09-26,Completed,Credit Card
+ORD-00977,CUST-161,Yoga Mat,Sports,1,29.00,2025-09-26,Completed,Cash on Delivery
+ORD-00978,CUST-090,Electric Toothbrush,Beauty,5,69.00,2025-09-26,Completed,PayPal
+ORD-00979,CUST-055,Electric Toothbrush,Beauty,2,69.00,2025-09-26,Completed,Credit Card
+ORD-00980,CUST-217,Electric Toothbrush,Beauty,1,69.00,2025-09-26,Completed,Cash on Delivery
+ORD-00981,CUST-114,Wireless Headphones,Electronics,1,149.00,2025-09-27,Completed,Debit Card
+ORD-00982,CUST-014,Running Shoes,Fashion,1,95.00,2025-09-27,Completed,Debit Card
+ORD-00983,CUST-108,Backpack,Fashion,2,65.00,2025-09-27,Completed,Cash on Delivery
+ORD-00984,CUST-046,Running Shoes,Fashion,2,95.00,2025-09-28,Cancelled,Credit Card
+ORD-00985,CUST-143,Denim Jacket,Fashion,1,79.00,2025-09-28,Completed,Credit Card
+ORD-00986,CUST-246,Wireless Headphones,Electronics,1,149.00,2025-09-28,Returned,PayPal
+ORD-00987,CUST-153,Coffee Maker,Home & Kitchen,3,89.00,2025-09-29,Completed,PayPal
+ORD-00988,CUST-001,Smartwatch S2,Electronics,3,229.00,2025-09-29,Returned,Credit Card
+ORD-00989,CUST-104,Air Fryer XL,Home & Kitchen,1,119.00,2025-09-29,Completed,Debit Card
+ORD-00990,CUST-229,Backpack,Fashion,4,65.00,2025-09-29,Completed,Credit Card
+ORD-00991,CUST-192,Wireless Headphones,Electronics,2,149.00,2025-09-29,Completed,Credit Card
+ORD-00992,CUST-168,Air Fryer XL,Home & Kitchen,2,119.00,2025-09-29,Completed,Cash on Delivery
+ORD-00993,CUST-090,Skincare Set,Beauty,1,72.00,2025-09-29,Completed,Credit Card
+ORD-00994,CUST-130,Hair Dryer,Beauty,1,58.00,2025-09-29,Completed,PayPal
+ORD-00995,CUST-172,Laptop Pro 14,Electronics,2,1199.00,2025-09-30,Completed,Debit Card
+ORD-00996,CUST-080,Yoga Mat,Sports,1,29.00,2025-09-30,Completed,PayPal
+ORD-00997,CUST-126,Laptop Pro 14,Electronics,2,1199.00,2025-09-30,Completed,Debit Card
+ORD-00998,CUST-140,Fitness Tracker,Sports,1,99.00,2025-09-30,Completed,Credit Card
+ORD-00999,CUST-022,Perfume 50ml,Beauty,5,84.00,2025-09-30,Completed,Cash on Delivery
+ORD-01000,CUST-087,Running Shoes,Fashion,4,95.00,2025-09-30,Completed,Debit Card
+ORD-01001,CUST-099,Wireless Headphones,Electronics,1,149.00,2025-09-30,Completed,Credit Card
+ORD-01002,CUST-155,Portable Charger,Electronics,4,39.00,2025-09-30,Completed,Debit Card
+ORD-01003,CUST-074,Coffee Maker,Home & Kitchen,5,89.00,2025-09-30,Completed,PayPal
+ORD-01004,CUST-192,Leather Wallet,Fashion,2,45.00,2025-10-01,Completed,Cash on Delivery
+ORD-01005,CUST-053,Hair Dryer,Beauty,1,58.00,2025-10-01,Completed,Debit Card
+ORD-01006,CUST-122,Backpack,Fashion,1,65.00,2025-10-01,Completed,Credit Card
+ORD-01007,CUST-084,Water Bottle,Sports,2,19.00,2025-10-01,Completed,Credit Card
+ORD-01008,CUST-169,Running Shoes,Fashion,2,95.00,2025-10-01,Completed,Credit Card
+ORD-01009,CUST-007,Wireless Headphones,Electronics,2,149.00,2025-10-01,Cancelled,Credit Card
+ORD-01010,CUST-216,Coffee Maker,Home & Kitchen,1,89.00,2025-10-02,Completed,Credit Card
+ORD-01011,CUST-155,Air Fryer XL,Home & Kitchen,1,119.00,2025-10-02,Completed,Credit Card
+ORD-01012,CUST-239,Wireless Headphones,Electronics,1,149.00,2025-10-02,Completed,Credit Card
+ORD-01013,CUST-122,Electric Toothbrush,Beauty,2,69.00,2025-10-02,Completed,Debit Card
+ORD-01014,CUST-226,Water Bottle,Sports,2,19.00,2025-10-02,Completed,Debit Card
+ORD-01015,CUST-056,Fitness Tracker,Sports,1,99.00,2025-10-02,Completed,Debit Card
+ORD-01016,CUST-116,Skincare Set,Beauty,1,72.00,2025-10-02,Completed,Credit Card
+ORD-01017,CUST-240,Wireless Headphones,Electronics,2,149.00,2025-10-03,Completed,Credit Card
+ORD-01018,CUST-046,Coffee Maker,Home & Kitchen,1,89.00,2025-10-03,Completed,Debit Card
+ORD-01019,CUST-043,Yoga Mat,Sports,1,29.00,2025-10-03,Returned,Credit Card
+ORD-01020,CUST-043,Desk Lamp,Home & Kitchen,5,34.00,2025-10-03,Completed,Credit Card
+ORD-01021,CUST-012,Perfume 50ml,Beauty,1,84.00,2025-10-03,Completed,Credit Card
+ORD-01022,CUST-062,Cookware Set,Home & Kitchen,1,159.00,2025-10-04,Completed,Debit Card
+ORD-01023,CUST-043,Running Shoes,Fashion,1,95.00,2025-10-04,Completed,Debit Card
+ORD-01024,CUST-098,Water Bottle,Sports,1,19.00,2025-10-04,Returned,PayPal
+ORD-01025,CUST-107,Denim Jacket,Fashion,1,79.00,2025-10-05,Completed,PayPal
+ORD-01026,CUST-126,Wireless Headphones,Electronics,4,149.00,2025-10-05,Cancelled,Debit Card
+ORD-01027,CUST-203,Running Shoes,Fashion,1,95.00,2025-10-05,Completed,Cash on Delivery
+ORD-01028,CUST-026,Wireless Headphones,Electronics,3,149.00,2025-10-05,Returned,Credit Card
+ORD-01029,CUST-221,Denim Jacket,Fashion,1,79.00,2025-10-05,Completed,Cash on Delivery
+ORD-01030,CUST-230,Water Bottle,Sports,2,19.00,2025-10-05,Completed,Cash on Delivery
+ORD-01031,CUST-124,Running Shoes,Fashion,1,95.00,2025-10-05,Completed,PayPal
+ORD-01032,CUST-040,Air Fryer XL,Home & Kitchen,2,119.00,2025-10-06,Completed,Credit Card
+ORD-01033,CUST-122,Dumbbell Set,Sports,1,135.00,2025-10-06,Completed,Cash on Delivery
+ORD-01034,CUST-085,Smartwatch S2,Electronics,1,229.00,2025-10-06,Completed,PayPal
+ORD-01035,CUST-061,Perfume 50ml,Beauty,3,84.00,2025-10-06,Completed,Credit Card
+ORD-01036,CUST-101,Yoga Mat,Sports,1,29.00,2025-10-06,Completed,Credit Card
+ORD-01037,CUST-249,Skincare Set,Beauty,1,72.00,2025-10-06,Completed,Credit Card
+ORD-01038,CUST-146,Wireless Headphones,Electronics,2,149.00,2025-10-07,Completed,Credit Card
+ORD-01039,CUST-195,Running Shoes,Fashion,1,95.00,2025-10-07,Completed,PayPal
+ORD-01040,CUST-064,Hair Dryer,Beauty,1,58.00,2025-10-07,Completed,PayPal
+ORD-01041,CUST-132,Backpack,Fashion,3,65.00,2025-10-07,Completed,Credit Card
+ORD-01042,CUST-217,Water Bottle,Sports,2,19.00,2025-10-07,Completed,Credit Card
+ORD-01043,CUST-007,Portable Charger,Electronics,3,39.00,2025-10-08,Returned,Credit Card
+ORD-01044,CUST-121,Wireless Headphones,Electronics,1,149.00,2025-10-08,Returned,Credit Card
+ORD-01045,CUST-063,Wireless Headphones,Electronics,2,149.00,2025-10-09,Completed,Credit Card
+ORD-01046,CUST-104,Running Shoes,Fashion,3,95.00,2025-10-09,Returned,Credit Card
+ORD-01047,CUST-079,Wireless Headphones,Electronics,1,149.00,2025-10-09,Returned,Credit Card
+ORD-01048,CUST-075,Wireless Headphones,Electronics,2,149.00,2025-10-09,Completed,Credit Card
+ORD-01049,CUST-012,Wireless Headphones,Electronics,1,149.00,2025-10-10,Completed,Credit Card
+ORD-01050,CUST-161,Coffee Maker,Home & Kitchen,1,89.00,2025-10-10,Cancelled,Credit Card
+ORD-01051,CUST-129,Water Bottle,Sports,2,19.00,2025-10-10,Cancelled,Credit Card
+ORD-01052,CUST-161,Fitness Tracker,Sports,1,99.00,2025-10-10,Completed,Debit Card
+ORD-01053,CUST-001,Dumbbell Set,Sports,3,135.00,2025-10-10,Completed,Cash on Delivery
+ORD-01054,CUST-106,Coffee Maker,Home & Kitchen,3,89.00,2025-10-10,Completed,Debit Card
+ORD-01055,CUST-122,Yoga Mat,Sports,4,29.00,2025-10-11,Returned,PayPal
+ORD-01056,CUST-216,Skincare Set,Beauty,1,72.00,2025-10-11,Completed,PayPal
+ORD-01057,CUST-126,Denim Jacket,Fashion,1,79.00,2025-10-12,Completed,Credit Card
+ORD-01058,CUST-104,Portable Charger,Electronics,1,39.00,2025-10-12,Completed,Cash on Delivery
+ORD-01059,CUST-225,Water Bottle,Sports,1,19.00,2025-10-12,Completed,PayPal
+ORD-01060,CUST-103,Portable Charger,Electronics,2,39.00,2025-10-12,Completed,Debit Card
+ORD-01061,CUST-142,Electric Toothbrush,Beauty,4,69.00,2025-10-12,Completed,PayPal
+ORD-01062,CUST-123,Denim Jacket,Fashion,1,79.00,2025-10-13,Completed,PayPal
+ORD-01063,CUST-227,Skincare Set,Beauty,1,72.00,2025-10-13,Completed,Credit Card
+ORD-01064,CUST-141,Coffee Maker,Home & Kitchen,1,89.00,2025-10-13,Completed,Credit Card
+ORD-01065,CUST-053,Wireless Headphones,Electronics,1,149.00,2025-10-13,Completed,Cash on Delivery
+ORD-01066,CUST-133,Leather Wallet,Fashion,1,45.00,2025-10-13,Completed,Credit Card
+ORD-01067,CUST-097,Portable Charger,Electronics,3,39.00,2025-10-14,Cancelled,Credit Card
+ORD-01068,CUST-134,Yoga Mat,Sports,1,29.00,2025-10-14,Completed,Credit Card
+ORD-01069,CUST-192,Perfume 50ml,Beauty,2,84.00,2025-10-14,Returned,PayPal
+ORD-01070,CUST-013,Air Fryer XL,Home & Kitchen,4,119.00,2025-10-14,Returned,Credit Card
+ORD-01071,CUST-217,Air Fryer XL,Home & Kitchen,1,119.00,2025-10-15,Completed,Credit Card
+ORD-01072,CUST-097,Perfume 50ml,Beauty,5,84.00,2025-10-15,Completed,Debit Card
+ORD-01073,CUST-244,Laptop Pro 14,Electronics,1,1199.00,2025-10-15,Completed,Credit Card
+ORD-01074,CUST-069,Portable Charger,Electronics,1,39.00,2025-10-16,Completed,Credit Card
+ORD-01075,CUST-040,Portable Charger,Electronics,5,39.00,2025-10-17,Completed,Debit Card
+ORD-01076,CUST-097,Yoga Mat,Sports,1,29.00,2025-10-17,Completed,Cash on Delivery
+ORD-01077,CUST-135,Air Fryer XL,Home & Kitchen,3,119.00,2025-10-17,Cancelled,Debit Card
+ORD-01078,CUST-146,Water Bottle,Sports,1,19.00,2025-10-18,Cancelled,Debit Card
+ORD-01079,CUST-178,Cookware Set,Home & Kitchen,1,159.00,2025-10-18,Completed,Cash on Delivery
+ORD-01080,CUST-192,Perfume 50ml,Beauty,2,84.00,2025-10-18,Completed,Cash on Delivery
+ORD-01081,CUST-172,Water Bottle,Sports,1,19.00,2025-10-19,Completed,Debit Card
+ORD-01082,CUST-050,Hair Dryer,Beauty,3,58.00,2025-10-19,Completed,Credit Card
+ORD-01083,CUST-202,Perfume 50ml,Beauty,3,84.00,2025-10-19,Completed,PayPal
+ORD-01084,CUST-245,Desk Lamp,Home & Kitchen,1,34.00,2025-10-19,Completed,Credit Card
+ORD-01085,CUST-034,Running Shoes,Fashion,1,95.00,2025-10-19,Completed,PayPal
+ORD-01086,CUST-107,Portable Charger,Electronics,1,39.00,2025-10-20,Completed,Credit Card
+ORD-01087,CUST-146,Running Shoes,Fashion,4,95.00,2025-10-20,Completed,Credit Card
+ORD-01088,CUST-204,Denim Jacket,Fashion,2,79.00,2025-10-20,Completed,PayPal
+ORD-01089,CUST-046,Running Shoes,Fashion,2,95.00,2025-10-20,Completed,Credit Card
+ORD-01090,CUST-063,Wireless Headphones,Electronics,2,149.00,2025-10-20,Completed,Debit Card
+ORD-01091,CUST-134,Air Fryer XL,Home & Kitchen,2,119.00,2025-10-20,Completed,Credit Card
+ORD-01092,CUST-169,Wireless Headphones,Electronics,3,149.00,2025-10-20,Completed,PayPal
+ORD-01093,CUST-245,Electric Toothbrush,Beauty,1,69.00,2025-10-21,Completed,Credit Card
+ORD-01094,CUST-161,Fitness Tracker,Sports,1,99.00,2025-10-21,Completed,Credit Card
+ORD-01095,CUST-015,Wireless Headphones,Electronics,1,149.00,2025-10-21,Completed,Credit Card
+ORD-01096,CUST-100,Running Shoes,Fashion,1,95.00,2025-10-21,Completed,Cash on Delivery
+ORD-01097,CUST-087,Denim Jacket,Fashion,4,79.00,2025-10-21,Completed,Debit Card
+ORD-01098,CUST-027,Portable Charger,Electronics,1,39.00,2025-10-22,Completed,PayPal
+ORD-01099,CUST-056,Dumbbell Set,Sports,3,135.00,2025-10-22,Completed,Credit Card
+ORD-01100,CUST-028,Wireless Headphones,Electronics,2,149.00,2025-10-22,Cancelled,Credit Card
+ORD-01101,CUST-131,Desk Lamp,Home & Kitchen,5,34.00,2025-10-22,Completed,PayPal
+ORD-01102,CUST-061,Wireless Headphones,Electronics,2,149.00,2025-10-22,Completed,Debit Card
+ORD-01103,CUST-098,Fitness Tracker,Sports,4,99.00,2025-10-22,Completed,Credit Card
+ORD-01104,CUST-170,Fitness Tracker,Sports,2,99.00,2025-10-22,Completed,Credit Card
+ORD-01105,CUST-236,Backpack,Fashion,1,65.00,2025-10-22,Returned,Credit Card
+ORD-01106,CUST-221,Water Bottle,Sports,1,19.00,2025-10-22,Completed,Credit Card
+ORD-01107,CUST-162,Skincare Set,Beauty,4,72.00,2025-10-23,Completed,PayPal
+ORD-01108,CUST-128,Water Bottle,Sports,3,19.00,2025-10-23,Completed,Debit Card
+ORD-01109,CUST-061,Coffee Maker,Home & Kitchen,4,89.00,2025-10-23,Completed,Credit Card
+ORD-01110,CUST-191,Electric Toothbrush,Beauty,4,69.00,2025-10-23,Returned,Credit Card
+ORD-01111,CUST-152,Backpack,Fashion,1,65.00,2025-10-23,Completed,Debit Card
+ORD-01112,CUST-100,Running Shoes,Fashion,4,95.00,2025-10-23,Completed,Debit Card
+ORD-01113,CUST-126,Laptop Pro 14,Electronics,1,1199.00,2025-10-23,Cancelled,PayPal
+ORD-01114,CUST-155,Perfume 50ml,Beauty,1,84.00,2025-10-24,Completed,Credit Card
+ORD-01115,CUST-056,Backpack,Fashion,4,65.00,2025-10-24,Completed,Credit Card
+ORD-01116,CUST-215,Coffee Maker,Home & Kitchen,1,89.00,2025-10-24,Completed,Credit Card
+ORD-01117,CUST-115,Air Fryer XL,Home & Kitchen,2,119.00,2025-10-25,Completed,Credit Card
+ORD-01118,CUST-056,Water Bottle,Sports,1,19.00,2025-10-25,Completed,PayPal
+ORD-01119,CUST-228,Coffee Maker,Home & Kitchen,4,89.00,2025-10-25,Completed,Debit Card
+ORD-01120,CUST-150,Backpack,Fashion,1,65.00,2025-10-25,Completed,Credit Card
+ORD-01121,CUST-053,Portable Charger,Electronics,1,39.00,2025-10-26,Completed,Credit Card
+ORD-01122,CUST-138,Wireless Headphones,Electronics,5,149.00,2025-10-26,Completed,Credit Card
+ORD-01123,CUST-038,Water Bottle,Sports,1,19.00,2025-10-26,Completed,Credit Card
+ORD-01124,CUST-229,Desk Lamp,Home & Kitchen,3,34.00,2025-10-27,Completed,Cash on Delivery
+ORD-01125,CUST-084,Portable Charger,Electronics,2,39.00,2025-10-27,Completed,Debit Card
+ORD-01126,CUST-108,Portable Charger,Electronics,1,39.00,2025-10-27,Completed,Credit Card
+ORD-01127,CUST-130,Yoga Mat,Sports,1,29.00,2025-10-27,Completed,Debit Card
+ORD-01128,CUST-217,Denim Jacket,Fashion,1,79.00,2025-10-28,Completed,Debit Card
+ORD-01129,CUST-231,Skincare Set,Beauty,2,72.00,2025-10-28,Completed,Debit Card
+ORD-01130,CUST-074,Denim Jacket,Fashion,2,79.00,2025-10-28,Completed,Credit Card
+ORD-01131,CUST-056,Wireless Headphones,Electronics,1,149.00,2025-10-28,Completed,Debit Card
+ORD-01132,CUST-121,Water Bottle,Sports,3,19.00,2025-10-28,Completed,Credit Card
+ORD-01133,CUST-019,Hair Dryer,Beauty,1,58.00,2025-10-29,Completed,Debit Card
+ORD-01134,CUST-092,Air Fryer XL,Home & Kitchen,3,119.00,2025-10-29,Completed,Credit Card
+ORD-01135,CUST-216,Fitness Tracker,Sports,4,99.00,2025-10-29,Completed,PayPal
+ORD-01136,CUST-100,Backpack,Fashion,1,65.00,2025-10-29,Completed,Credit Card
+ORD-01137,CUST-218,Backpack,Fashion,1,65.00,2025-10-29,Completed,Cash on Delivery
+ORD-01138,CUST-012,Smartwatch S2,Electronics,4,229.00,2025-10-30,Completed,Debit Card
+ORD-01139,CUST-053,Fitness Tracker,Sports,1,99.00,2025-10-30,Completed,PayPal
+ORD-01140,CUST-063,Hair Dryer,Beauty,1,58.00,2025-10-30,Completed,Debit Card
+ORD-01141,CUST-136,Perfume 50ml,Beauty,1,84.00,2025-10-31,Cancelled,Credit Card
+ORD-01142,CUST-181,Portable Charger,Electronics,2,39.00,2025-10-31,Completed,Debit Card
+ORD-01143,CUST-100,Denim Jacket,Fashion,2,79.00,2025-10-31,Completed,Cash on Delivery
+ORD-01144,CUST-234,Coffee Maker,Home & Kitchen,2,89.00,2025-10-31,Completed,Debit Card
+ORD-01145,CUST-219,Coffee Maker,Home & Kitchen,3,89.00,2025-10-31,Completed,PayPal
+ORD-01146,CUST-203,Water Bottle,Sports,1,19.00,2025-11-01,Completed,Debit Card
+ORD-01147,CUST-029,Fitness Tracker,Sports,1,99.00,2025-11-01,Completed,Credit Card
+ORD-01148,CUST-240,Portable Charger,Electronics,1,39.00,2025-11-01,Cancelled,Credit Card
+ORD-01149,CUST-229,Backpack,Fashion,1,65.00,2025-11-01,Completed,Credit Card
+ORD-01150,CUST-130,Wireless Headphones,Electronics,2,149.00,2025-11-01,Completed,PayPal
+ORD-01151,CUST-117,Leather Wallet,Fashion,1,45.00,2025-11-01,Completed,PayPal
+ORD-01152,CUST-061,Portable Charger,Electronics,2,39.00,2025-11-01,Completed,Credit Card
+ORD-01153,CUST-108,Running Shoes,Fashion,1,95.00,2025-11-02,Completed,PayPal
+ORD-01154,CUST-040,Wireless Headphones,Electronics,2,149.00,2025-11-02,Completed,PayPal
+ORD-01155,CUST-248,Wireless Headphones,Electronics,1,149.00,2025-11-02,Completed,Credit Card
+ORD-01156,CUST-043,Perfume 50ml,Beauty,1,84.00,2025-11-02,Completed,Cash on Delivery
+ORD-01157,CUST-067,Laptop Pro 14,Electronics,3,1199.00,2025-11-02,Completed,Credit Card
+ORD-01158,CUST-121,Skincare Set,Beauty,2,72.00,2025-11-02,Completed,Cash on Delivery
+ORD-01159,CUST-078,Coffee Maker,Home & Kitchen,2,89.00,2025-11-02,Completed,PayPal
+ORD-01160,CUST-086,Fitness Tracker,Sports,1,99.00,2025-11-02,Completed,PayPal
+ORD-01161,CUST-122,Air Fryer XL,Home & Kitchen,1,119.00,2025-11-03,Completed,Credit Card
+ORD-01162,CUST-014,Fitness Tracker,Sports,3,99.00,2025-11-03,Completed,PayPal
+ORD-01163,CUST-172,Water Bottle,Sports,1,19.00,2025-11-03,Completed,Credit Card
+ORD-01164,CUST-175,Skincare Set,Beauty,2,72.00,2025-11-03,Completed,Cash on Delivery
+ORD-01165,CUST-113,Dumbbell Set,Sports,1,135.00,2025-11-03,Completed,Debit Card
+ORD-01166,CUST-061,Desk Lamp,Home & Kitchen,1,34.00,2025-11-03,Completed,Credit Card
+ORD-01167,CUST-120,Skincare Set,Beauty,1,72.00,2025-11-03,Completed,Cash on Delivery
+ORD-01168,CUST-171,Cookware Set,Home & Kitchen,1,159.00,2025-11-03,Completed,PayPal
+ORD-01169,CUST-033,Cookware Set,Home & Kitchen,1,159.00,2025-11-03,Completed,Credit Card
+ORD-01170,CUST-124,Cookware Set,Home & Kitchen,4,159.00,2025-11-03,Completed,PayPal
+ORD-01171,CUST-244,Backpack,Fashion,1,65.00,2025-11-03,Completed,Credit Card
+ORD-01172,CUST-216,Running Shoes,Fashion,1,95.00,2025-11-04,Completed,Credit Card
+ORD-01173,CUST-217,Portable Charger,Electronics,1,39.00,2025-11-04,Completed,Credit Card
+ORD-01174,CUST-210,Desk Lamp,Home & Kitchen,3,34.00,2025-11-04,Completed,Cash on Delivery
+ORD-01175,CUST-101,Portable Charger,Electronics,1,39.00,2025-11-04,Returned,Credit Card
+ORD-01176,CUST-100,Yoga Mat,Sports,3,29.00,2025-11-04,Returned,Debit Card
+ORD-01177,CUST-217,Portable Charger,Electronics,3,39.00,2025-11-04,Completed,Debit Card
+ORD-01178,CUST-181,Running Shoes,Fashion,2,95.00,2025-11-05,Completed,PayPal
+ORD-01179,CUST-162,Smartwatch S2,Electronics,2,229.00,2025-11-05,Completed,PayPal
+ORD-01180,CUST-136,Dumbbell Set,Sports,2,135.00,2025-11-05,Completed,Debit Card
+ORD-01181,CUST-135,Wireless Headphones,Electronics,1,149.00,2025-11-05,Completed,PayPal
+ORD-01182,CUST-135,Hair Dryer,Beauty,1,58.00,2025-11-05,Completed,Credit Card
+ORD-01183,CUST-161,Yoga Mat,Sports,2,29.00,2025-11-05,Returned,Credit Card
+ORD-01184,CUST-119,Wireless Headphones,Electronics,1,149.00,2025-11-05,Completed,Credit Card
+ORD-01185,CUST-013,Running Shoes,Fashion,2,95.00,2025-11-05,Completed,PayPal
+ORD-01186,CUST-161,Portable Charger,Electronics,1,39.00,2025-11-05,Completed,Cash on Delivery
+ORD-01187,CUST-224,Air Fryer XL,Home & Kitchen,4,119.00,2025-11-05,Cancelled,Debit Card
+ORD-01188,CUST-040,Hair Dryer,Beauty,1,58.00,2025-11-06,Cancelled,PayPal
+ORD-01189,CUST-152,Electric Toothbrush,Beauty,1,69.00,2025-11-06,Completed,PayPal
+ORD-01190,CUST-140,Backpack,Fashion,2,65.00,2025-11-06,Completed,Cash on Delivery
+ORD-01191,CUST-155,Water Bottle,Sports,2,19.00,2025-11-06,Cancelled,Debit Card
+ORD-01192,CUST-136,Air Fryer XL,Home & Kitchen,1,119.00,2025-11-06,Returned,Cash on Delivery
+ORD-01193,CUST-124,Backpack,Fashion,4,65.00,2025-11-06,Completed,Debit Card
+ORD-01194,CUST-122,Skincare Set,Beauty,1,72.00,2025-11-06,Completed,Credit Card
+ORD-01195,CUST-100,Denim Jacket,Fashion,2,79.00,2025-11-06,Completed,Credit Card
+ORD-01196,CUST-206,Wireless Headphones,Electronics,1,149.00,2025-11-07,Completed,Credit Card
+ORD-01197,CUST-056,Portable Charger,Electronics,1,39.00,2025-11-07,Returned,PayPal
+ORD-01198,CUST-118,Air Fryer XL,Home & Kitchen,1,119.00,2025-11-07,Completed,Credit Card
+ORD-01199,CUST-098,Laptop Pro 14,Electronics,2,1199.00,2025-11-07,Completed,Credit Card
+ORD-01200,CUST-248,Skincare Set,Beauty,2,72.00,2025-11-07,Completed,Credit Card
+ORD-01201,CUST-122,Portable Charger,Electronics,1,39.00,2025-11-07,Completed,Credit Card
+ORD-01202,CUST-152,Running Shoes,Fashion,1,95.00,2025-11-07,Completed,Credit Card
+ORD-01203,CUST-233,Fitness Tracker,Sports,3,99.00,2025-11-07,Completed,Debit Card
+ORD-01204,CUST-172,Fitness Tracker,Sports,1,99.00,2025-11-07,Completed,Credit Card
+ORD-01205,CUST-173,Backpack,Fashion,1,65.00,2025-11-08,Completed,PayPal
+ORD-01206,CUST-146,Portable Charger,Electronics,1,39.00,2025-11-08,Completed,PayPal
+ORD-01207,CUST-241,Water Bottle,Sports,1,19.00,2025-11-09,Completed,Debit Card
+ORD-01208,CUST-122,Water Bottle,Sports,1,19.00,2025-11-09,Completed,PayPal
+ORD-01209,CUST-110,Perfume 50ml,Beauty,1,84.00,2025-11-09,Completed,PayPal
+ORD-01210,CUST-152,Hair Dryer,Beauty,2,58.00,2025-11-09,Completed,Debit Card
+ORD-01211,CUST-204,Backpack,Fashion,2,65.00,2025-11-09,Completed,PayPal
+ORD-01212,CUST-161,Wireless Headphones,Electronics,3,149.00,2025-11-09,Completed,Debit Card
+ORD-01213,CUST-145,Hair Dryer,Beauty,1,58.00,2025-11-09,Completed,Credit Card
+ORD-01214,CUST-084,Running Shoes,Fashion,3,95.00,2025-11-09,Cancelled,Credit Card
+ORD-01215,CUST-008,Desk Lamp,Home & Kitchen,3,34.00,2025-11-09,Completed,Credit Card
+ORD-01216,CUST-049,Running Shoes,Fashion,2,95.00,2025-11-10,Completed,Debit Card
+ORD-01217,CUST-063,Water Bottle,Sports,2,19.00,2025-11-10,Completed,Credit Card
+ORD-01218,CUST-101,Backpack,Fashion,4,65.00,2025-11-10,Cancelled,Debit Card
+ORD-01219,CUST-092,Desk Lamp,Home & Kitchen,2,34.00,2025-11-10,Completed,PayPal
+ORD-01220,CUST-072,Portable Charger,Electronics,2,39.00,2025-11-11,Completed,Debit Card
+ORD-01221,CUST-209,Water Bottle,Sports,2,19.00,2025-11-11,Completed,PayPal
+ORD-01222,CUST-011,Coffee Maker,Home & Kitchen,1,89.00,2025-11-11,Completed,Cash on Delivery
+ORD-01223,CUST-150,Leather Wallet,Fashion,2,45.00,2025-11-11,Completed,Debit Card
+ORD-01224,CUST-053,Skincare Set,Beauty,5,72.00,2025-11-11,Completed,Credit Card
+ORD-01225,CUST-012,Wireless Headphones,Electronics,1,149.00,2025-11-11,Completed,Credit Card
+ORD-01226,CUST-063,Running Shoes,Fashion,2,95.00,2025-11-11,Completed,PayPal
+ORD-01227,CUST-240,Hair Dryer,Beauty,1,58.00,2025-11-11,Completed,Credit Card
+ORD-01228,CUST-045,Denim Jacket,Fashion,1,79.00,2025-11-11,Completed,Credit Card
+ORD-01229,CUST-053,Coffee Maker,Home & Kitchen,1,89.00,2025-11-12,Completed,PayPal
+ORD-01230,CUST-160,Skincare Set,Beauty,2,72.00,2025-11-12,Returned,Debit Card
+ORD-01231,CUST-215,Portable Charger,Electronics,2,39.00,2025-11-12,Completed,Credit Card
+ORD-01232,CUST-125,Air Fryer XL,Home & Kitchen,2,119.00,2025-11-12,Completed,PayPal
+ORD-01233,CUST-204,Portable Charger,Electronics,2,39.00,2025-11-12,Completed,PayPal
+ORD-01234,CUST-200,Desk Lamp,Home & Kitchen,3,34.00,2025-11-12,Completed,Credit Card
+ORD-01235,CUST-122,Air Fryer XL,Home & Kitchen,3,119.00,2025-11-12,Completed,Credit Card
+ORD-01236,CUST-218,Coffee Maker,Home & Kitchen,1,89.00,2025-11-12,Completed,Debit Card
+ORD-01237,CUST-216,Yoga Mat,Sports,2,29.00,2025-11-12,Completed,Debit Card
+ORD-01238,CUST-217,Coffee Maker,Home & Kitchen,2,89.00,2025-11-13,Completed,Credit Card
+ORD-01239,CUST-024,Smartwatch S2,Electronics,5,229.00,2025-11-13,Completed,PayPal
+ORD-01240,CUST-160,Coffee Maker,Home & Kitchen,1,89.00,2025-11-13,Completed,PayPal
+ORD-01241,CUST-088,Skincare Set,Beauty,3,72.00,2025-11-13,Completed,Debit Card
+ORD-01242,CUST-240,Electric Toothbrush,Beauty,3,69.00,2025-11-13,Completed,PayPal
+ORD-01243,CUST-072,Smartwatch S2,Electronics,3,229.00,2025-11-14,Completed,Debit Card
+ORD-01244,CUST-053,Hair Dryer,Beauty,3,58.00,2025-11-14,Completed,Credit Card
+ORD-01245,CUST-140,Electric Toothbrush,Beauty,1,69.00,2025-11-14,Completed,Debit Card
+ORD-01246,CUST-061,Running Shoes,Fashion,3,95.00,2025-11-14,Completed,Credit Card
+ORD-01247,CUST-018,Water Bottle,Sports,3,19.00,2025-11-14,Completed,Debit Card
+ORD-01248,CUST-008,Air Fryer XL,Home & Kitchen,2,119.00,2025-11-14,Completed,Cash on Delivery
+ORD-01249,CUST-108,Coffee Maker,Home & Kitchen,1,89.00,2025-11-14,Returned,Credit Card
+ORD-01250,CUST-122,Wireless Headphones,Electronics,1,149.00,2025-11-15,Completed,Debit Card
+ORD-01251,CUST-135,Dumbbell Set,Sports,5,135.00,2025-11-15,Completed,Debit Card
+ORD-01252,CUST-007,Dumbbell Set,Sports,1,135.00,2025-11-15,Cancelled,Credit Card
+ORD-01253,CUST-105,Hair Dryer,Beauty,3,58.00,2025-11-15,Completed,Cash on Delivery
+ORD-01254,CUST-131,Denim Jacket,Fashion,1,79.00,2025-11-15,Completed,PayPal
+ORD-01255,CUST-189,Running Shoes,Fashion,3,95.00,2025-11-16,Completed,Credit Card
+ORD-01256,CUST-228,Water Bottle,Sports,1,19.00,2025-11-16,Completed,Credit Card
+ORD-01257,CUST-224,Backpack,Fashion,2,65.00,2025-11-16,Completed,Debit Card
+ORD-01258,CUST-238,Denim Jacket,Fashion,1,79.00,2025-11-16,Completed,Debit Card
+ORD-01259,CUST-019,Hair Dryer,Beauty,1,58.00,2025-11-16,Completed,Debit Card
+ORD-01260,CUST-113,Fitness Tracker,Sports,2,99.00,2025-11-16,Completed,Cash on Delivery
+ORD-01261,CUST-205,Portable Charger,Electronics,1,39.00,2025-11-17,Completed,Credit Card
+ORD-01262,CUST-100,Backpack,Fashion,2,65.00,2025-11-17,Completed,PayPal
+ORD-01263,CUST-198,Wireless Headphones,Electronics,3,149.00,2025-11-17,Completed,Credit Card
+ORD-01264,CUST-098,Portable Charger,Electronics,2,39.00,2025-11-17,Completed,Credit Card
+ORD-01265,CUST-164,Coffee Maker,Home & Kitchen,4,89.00,2025-11-17,Completed,Cash on Delivery
+ORD-01266,CUST-163,Laptop Pro 14,Electronics,1,1199.00,2025-11-17,Completed,Debit Card
+ORD-01267,CUST-105,Water Bottle,Sports,2,19.00,2025-11-17,Cancelled,PayPal
+ORD-01268,CUST-088,Denim Jacket,Fashion,1,79.00,2025-11-18,Completed,Credit Card
+ORD-01269,CUST-120,Hair Dryer,Beauty,3,58.00,2025-11-18,Completed,PayPal
+ORD-01270,CUST-161,Smartwatch S2,Electronics,1,229.00,2025-11-18,Returned,PayPal
+ORD-01271,CUST-090,Desk Lamp,Home & Kitchen,2,34.00,2025-11-18,Completed,PayPal
+ORD-01272,CUST-034,Coffee Maker,Home & Kitchen,1,89.00,2025-11-18,Completed,Cash on Delivery
+ORD-01273,CUST-106,Electric Toothbrush,Beauty,1,69.00,2025-11-18,Completed,Cash on Delivery
+ORD-01274,CUST-159,Portable Charger,Electronics,1,39.00,2025-11-19,Completed,Credit Card
+ORD-01275,CUST-195,Water Bottle,Sports,2,19.00,2025-11-19,Completed,Credit Card
+ORD-01276,CUST-117,Laptop Pro 14,Electronics,2,1199.00,2025-11-19,Completed,Debit Card
+ORD-01277,CUST-161,Water Bottle,Sports,2,19.00,2025-11-19,Returned,PayPal
+ORD-01278,CUST-186,Running Shoes,Fashion,2,95.00,2025-11-19,Completed,Credit Card
+ORD-01279,CUST-212,Electric Toothbrush,Beauty,1,69.00,2025-11-19,Completed,Cash on Delivery
+ORD-01280,CUST-200,Hair Dryer,Beauty,2,58.00,2025-11-20,Completed,Credit Card
+ORD-01281,CUST-172,Wireless Headphones,Electronics,1,149.00,2025-11-20,Cancelled,Credit Card
+ORD-01282,CUST-116,Skincare Set,Beauty,1,72.00,2025-11-20,Completed,Debit Card
+ORD-01283,CUST-061,Portable Charger,Electronics,2,39.00,2025-11-21,Completed,PayPal
+ORD-01284,CUST-170,Wireless Headphones,Electronics,1,149.00,2025-11-21,Returned,Cash on Delivery
+ORD-01285,CUST-161,Cookware Set,Home & Kitchen,1,159.00,2025-11-21,Completed,Credit Card
+ORD-01286,CUST-114,Running Shoes,Fashion,1,95.00,2025-11-21,Completed,Credit Card
+ORD-01287,CUST-215,Dumbbell Set,Sports,1,135.00,2025-11-21,Completed,PayPal
+ORD-01288,CUST-031,Air Fryer XL,Home & Kitchen,5,119.00,2025-11-21,Completed,Debit Card
+ORD-01289,CUST-122,Yoga Mat,Sports,1,29.00,2025-11-21,Completed,Debit Card
+ORD-01290,CUST-118,Denim Jacket,Fashion,1,79.00,2025-11-22,Completed,Credit Card
+ORD-01291,CUST-138,Cookware Set,Home & Kitchen,1,159.00,2025-11-22,Cancelled,Cash on Delivery
+ORD-01292,CUST-100,Coffee Maker,Home & Kitchen,5,89.00,2025-11-22,Completed,Credit Card
+ORD-01293,CUST-100,Leather Wallet,Fashion,3,45.00,2025-11-22,Completed,Credit Card
+ORD-01294,CUST-230,Fitness Tracker,Sports,2,99.00,2025-11-22,Completed,Cash on Delivery
+ORD-01295,CUST-150,Smartwatch S2,Electronics,2,229.00,2025-11-23,Completed,Credit Card
+ORD-01296,CUST-181,Skincare Set,Beauty,3,72.00,2025-11-23,Completed,Debit Card
+ORD-01297,CUST-186,Skincare Set,Beauty,2,72.00,2025-11-23,Completed,PayPal
+ORD-01298,CUST-033,Desk Lamp,Home & Kitchen,2,34.00,2025-11-23,Completed,PayPal
+ORD-01299,CUST-160,Wireless Headphones,Electronics,5,149.00,2025-11-23,Completed,Credit Card
+ORD-01300,CUST-122,Water Bottle,Sports,1,19.00,2025-11-24,Cancelled,Credit Card
+ORD-01301,CUST-124,Hair Dryer,Beauty,3,58.00,2025-11-24,Completed,Credit Card
+ORD-01302,CUST-125,Skincare Set,Beauty,3,72.00,2025-11-24,Cancelled,Credit Card
+ORD-01303,CUST-048,Coffee Maker,Home & Kitchen,2,89.00,2025-11-24,Completed,Credit Card
+ORD-01304,CUST-232,Coffee Maker,Home & Kitchen,2,89.00,2025-11-24,Completed,Credit Card
+ORD-01305,CUST-171,Water Bottle,Sports,1,19.00,2025-11-24,Completed,Cash on Delivery
+ORD-01306,CUST-092,Water Bottle,Sports,4,19.00,2025-11-25,Returned,PayPal
+ORD-01307,CUST-053,Running Shoes,Fashion,1,95.00,2025-11-25,Completed,Credit Card
+ORD-01308,CUST-216,Perfume 50ml,Beauty,1,84.00,2025-11-25,Cancelled,Credit Card
+ORD-01309,CUST-227,Wireless Headphones,Electronics,1,149.00,2025-11-25,Completed,Debit Card
+ORD-01310,CUST-161,Hair Dryer,Beauty,1,58.00,2025-11-26,Returned,Debit Card
+ORD-01311,CUST-237,Desk Lamp,Home & Kitchen,2,34.00,2025-11-26,Completed,Credit Card
+ORD-01312,CUST-026,Dumbbell Set,Sports,4,135.00,2025-11-26,Completed,Credit Card
+ORD-01313,CUST-056,Backpack,Fashion,2,65.00,2025-11-26,Completed,PayPal
+ORD-01314,CUST-068,Backpack,Fashion,2,65.00,2025-11-26,Completed,Cash on Delivery
+ORD-01315,CUST-053,Backpack,Fashion,1,65.00,2025-11-26,Completed,PayPal
+ORD-01316,CUST-078,Wireless Headphones,Electronics,1,149.00,2025-11-27,Completed,Debit Card
+ORD-01317,CUST-087,Water Bottle,Sports,3,19.00,2025-11-27,Completed,Credit Card
+ORD-01318,CUST-122,Smartwatch S2,Electronics,1,229.00,2025-11-27,Completed,Debit Card
+ORD-01319,CUST-101,Portable Charger,Electronics,1,39.00,2025-11-27,Cancelled,Credit Card
+ORD-01320,CUST-181,Hair Dryer,Beauty,3,58.00,2025-11-27,Returned,Debit Card
+ORD-01321,CUST-019,Coffee Maker,Home & Kitchen,1,89.00,2025-11-27,Completed,Debit Card
+ORD-01322,CUST-123,Cookware Set,Home & Kitchen,1,159.00,2025-11-28,Completed,Credit Card
+ORD-01323,CUST-015,Water Bottle,Sports,1,19.00,2025-11-28,Completed,Cash on Delivery
+ORD-01324,CUST-144,Backpack,Fashion,2,65.00,2025-11-28,Cancelled,Cash on Delivery
+ORD-01325,CUST-162,Water Bottle,Sports,1,19.00,2025-11-28,Completed,PayPal
+ORD-01326,CUST-056,Fitness Tracker,Sports,1,99.00,2025-11-28,Completed,Cash on Delivery
+ORD-01327,CUST-043,Leather Wallet,Fashion,1,45.00,2025-11-28,Completed,Credit Card
+ORD-01328,CUST-216,Portable Charger,Electronics,2,39.00,2025-11-29,Completed,Cash on Delivery
+ORD-01329,CUST-038,Denim Jacket,Fashion,4,79.00,2025-11-29,Completed,Credit Card
+ORD-01330,CUST-170,Desk Lamp,Home & Kitchen,1,34.00,2025-11-29,Completed,Cash on Delivery
+ORD-01331,CUST-077,Portable Charger,Electronics,2,39.00,2025-11-30,Completed,Debit Card
+ORD-01332,CUST-205,Smartwatch S2,Electronics,4,229.00,2025-11-30,Returned,Credit Card
+ORD-01333,CUST-245,Electric Toothbrush,Beauty,2,69.00,2025-11-30,Completed,Cash on Delivery
+ORD-01334,CUST-031,Air Fryer XL,Home & Kitchen,1,119.00,2025-11-30,Completed,Credit Card
+ORD-01335,CUST-063,Water Bottle,Sports,1,19.00,2025-11-30,Completed,Credit Card
+ORD-01336,CUST-110,Water Bottle,Sports,3,19.00,2025-11-30,Returned,Credit Card
+ORD-01337,CUST-178,Air Fryer XL,Home & Kitchen,3,119.00,2025-12-01,Cancelled,Credit Card
+ORD-01338,CUST-230,Portable Charger,Electronics,1,39.00,2025-12-01,Completed,Credit Card
+ORD-01339,CUST-120,Water Bottle,Sports,2,19.00,2025-12-01,Completed,Credit Card
+ORD-01340,CUST-150,Portable Charger,Electronics,2,39.00,2025-12-01,Completed,Cash on Delivery
+ORD-01341,CUST-158,Coffee Maker,Home & Kitchen,2,89.00,2025-12-01,Completed,Debit Card
+ORD-01342,CUST-149,Coffee Maker,Home & Kitchen,2,89.00,2025-12-01,Shipped,Cash on Delivery
+ORD-01343,CUST-053,Laptop Pro 14,Electronics,3,1199.00,2025-12-01,Completed,Debit Card
+ORD-01344,CUST-001,Cookware Set,Home & Kitchen,1,159.00,2025-12-01,Completed,Credit Card
+ORD-01345,CUST-216,Fitness Tracker,Sports,2,99.00,2025-12-02,Returned,PayPal
+ORD-01346,CUST-119,Denim Jacket,Fashion,1,79.00,2025-12-02,Completed,Credit Card
+ORD-01347,CUST-121,Coffee Maker,Home & Kitchen,2,89.00,2025-12-02,Completed,Credit Card
+ORD-01348,CUST-209,Skincare Set,Beauty,2,72.00,2025-12-02,Returned,Cash on Delivery
+ORD-01349,CUST-063,Dumbbell Set,Sports,1,135.00,2025-12-02,Completed,Credit Card
+ORD-01350,CUST-130,Air Fryer XL,Home & Kitchen,3,119.00,2025-12-02,Completed,Credit Card
+ORD-01351,CUST-161,Yoga Mat,Sports,4,29.00,2025-12-02,Cancelled,Credit Card
+ORD-01352,CUST-006,Denim Jacket,Fashion,3,79.00,2025-12-02,Cancelled,PayPal
+ORD-01353,CUST-103,Water Bottle,Sports,3,19.00,2025-12-02,Completed,Credit Card
+ORD-01354,CUST-140,Running Shoes,Fashion,5,95.00,2025-12-03,Completed,PayPal
+ORD-01355,CUST-033,Skincare Set,Beauty,1,72.00,2025-12-03,Returned,Credit Card
+ORD-01356,CUST-045,Smartwatch S2,Electronics,1,229.00,2025-12-03,Shipped,Debit Card
+ORD-01357,CUST-023,Air Fryer XL,Home & Kitchen,2,119.00,2025-12-03,Returned,Credit Card
+ORD-01358,CUST-108,Running Shoes,Fashion,3,95.00,2025-12-03,Completed,Credit Card
+ORD-01359,CUST-051,Running Shoes,Fashion,1,95.00,2025-12-03,Completed,Debit Card
+ORD-01360,CUST-126,Backpack,Fashion,2,65.00,2025-12-03,Cancelled,PayPal
+ORD-01361,CUST-056,Yoga Mat,Sports,1,29.00,2025-12-04,Completed,Credit Card
+ORD-01362,CUST-192,Laptop Pro 14,Electronics,1,1199.00,2025-12-04,Completed,Credit Card
+ORD-01363,CUST-091,Hair Dryer,Beauty,1,58.00,2025-12-05,Shipped,Credit Card
+ORD-01364,CUST-002,Coffee Maker,Home & Kitchen,1,89.00,2025-12-05,Completed,Credit Card
+ORD-01365,CUST-078,Water Bottle,Sports,1,19.00,2025-12-05,Completed,Debit Card
+ORD-01366,CUST-135,Dumbbell Set,Sports,2,135.00,2025-12-06,Returned,Credit Card
+ORD-01367,CUST-162,Running Shoes,Fashion,4,95.00,2025-12-06,Completed,Credit Card
+ORD-01368,CUST-229,Wireless Headphones,Electronics,4,149.00,2025-12-06,Completed,Credit Card
+ORD-01369,CUST-090,Yoga Mat,Sports,1,29.00,2025-12-06,Shipped,Debit Card
+ORD-01370,CUST-047,Skincare Set,Beauty,1,72.00,2025-12-06,Completed,PayPal
+ORD-01371,CUST-208,Dumbbell Set,Sports,3,135.00,2025-12-07,Shipped,Credit Card
+ORD-01372,CUST-124,Skincare Set,Beauty,1,72.00,2025-12-07,Completed,Cash on Delivery
+ORD-01373,CUST-126,Desk Lamp,Home & Kitchen,1,34.00,2025-12-07,Completed,PayPal
+ORD-01374,CUST-229,Skincare Set,Beauty,1,72.00,2025-12-07,Shipped,Debit Card
+ORD-01375,CUST-056,Water Bottle,Sports,1,19.00,2025-12-07,Completed,Credit Card
+ORD-01376,CUST-043,Portable Charger,Electronics,4,39.00,2025-12-07,Completed,PayPal
+ORD-01377,CUST-085,Dumbbell Set,Sports,2,135.00,2025-12-08,Shipped,PayPal
+ORD-01378,CUST-123,Skincare Set,Beauty,2,72.00,2025-12-08,Completed,Debit Card
+ORD-01379,CUST-013,Portable Charger,Electronics,3,39.00,2025-12-08,Completed,PayPal
+ORD-01380,CUST-216,Skincare Set,Beauty,4,72.00,2025-12-08,Completed,Credit Card
+ORD-01381,CUST-048,Backpack,Fashion,2,65.00,2025-12-08,Completed,Credit Card
+ORD-01382,CUST-048,Wireless Headphones,Electronics,2,149.00,2025-12-08,Completed,Debit Card
+ORD-01383,CUST-152,Wireless Headphones,Electronics,1,149.00,2025-12-08,Completed,Credit Card
+ORD-01384,CUST-121,Skincare Set,Beauty,5,72.00,2025-12-08,Completed,Debit Card
+ORD-01385,CUST-130,Hair Dryer,Beauty,1,58.00,2025-12-09,Completed,Credit Card
+ORD-01386,CUST-126,Leather Wallet,Fashion,2,45.00,2025-12-09,Completed,Debit Card
+ORD-01387,CUST-161,Wireless Headphones,Electronics,2,149.00,2025-12-09,Completed,Credit Card
+ORD-01388,CUST-152,Perfume 50ml,Beauty,1,84.00,2025-12-09,Cancelled,Cash on Delivery
+ORD-01389,CUST-058,Leather Wallet,Fashion,1,45.00,2025-12-09,Shipped,PayPal
+ORD-01390,CUST-106,Air Fryer XL,Home & Kitchen,1,119.00,2025-12-09,Completed,Credit Card
+ORD-01391,CUST-027,Portable Charger,Electronics,2,39.00,2025-12-10,Completed,Debit Card
+ORD-01392,CUST-190,Denim Jacket,Fashion,1,79.00,2025-12-10,Completed,Debit Card
+ORD-01393,CUST-150,Air Fryer XL,Home & Kitchen,1,119.00,2025-12-10,Completed,Credit Card
+ORD-01394,CUST-056,Backpack,Fashion,1,65.00,2025-12-10,Completed,Credit Card
+ORD-01395,CUST-203,Coffee Maker,Home & Kitchen,1,89.00,2025-12-10,Returned,Credit Card
+ORD-01396,CUST-102,Wireless Headphones,Electronics,2,149.00,2025-12-10,Cancelled,Credit Card
+ORD-01397,CUST-161,Smartwatch S2,Electronics,2,229.00,2025-12-10,Returned,Debit Card
+ORD-01398,CUST-137,Perfume 50ml,Beauty,2,84.00,2025-12-10,Completed,Credit Card
+ORD-01399,CUST-088,Yoga Mat,Sports,2,29.00,2025-12-10,Returned,Credit Card
+ORD-01400,CUST-100,Yoga Mat,Sports,2,29.00,2025-12-10,Completed,Credit Card
+ORD-01401,CUST-103,Air Fryer XL,Home & Kitchen,1,119.00,2025-12-10,Cancelled,Cash on Delivery
+ORD-01402,CUST-220,Denim Jacket,Fashion,2,79.00,2025-12-10,Completed,Debit Card
+ORD-01403,CUST-215,Smartwatch S2,Electronics,1,229.00,2025-12-10,Completed,Credit Card
+ORD-01404,CUST-144,Coffee Maker,Home & Kitchen,3,89.00,2025-12-11,Completed,Cash on Delivery
+ORD-01405,CUST-228,Denim Jacket,Fashion,1,79.00,2025-12-11,Returned,Credit Card
+ORD-01406,CUST-056,Yoga Mat,Sports,1,29.00,2025-12-11,Completed,Credit Card
+ORD-01407,CUST-069,Hair Dryer,Beauty,2,58.00,2025-12-11,Cancelled,Cash on Delivery
+ORD-01408,CUST-004,Yoga Mat,Sports,2,29.00,2025-12-11,Returned,Cash on Delivery
+ORD-01409,CUST-172,Leather Wallet,Fashion,1,45.00,2025-12-12,Completed,Cash on Delivery
+ORD-01410,CUST-124,Fitness Tracker,Sports,2,99.00,2025-12-12,Completed,Credit Card
+ORD-01411,CUST-237,Cookware Set,Home & Kitchen,1,159.00,2025-12-13,Completed,PayPal
+ORD-01412,CUST-138,Coffee Maker,Home & Kitchen,2,89.00,2025-12-13,Completed,PayPal
+ORD-01413,CUST-117,Skincare Set,Beauty,5,72.00,2025-12-13,Completed,PayPal
+ORD-01414,CUST-230,Running Shoes,Fashion,1,95.00,2025-12-13,Completed,Credit Card
+ORD-01415,CUST-061,Water Bottle,Sports,2,19.00,2025-12-13,Completed,PayPal
+ORD-01416,CUST-136,Perfume 50ml,Beauty,1,84.00,2025-12-14,Completed,Credit Card
+ORD-01417,CUST-221,Air Fryer XL,Home & Kitchen,2,119.00,2025-12-14,Completed,Credit Card
+ORD-01418,CUST-161,Smartwatch S2,Electronics,5,229.00,2025-12-14,Completed,Credit Card
+ORD-01419,CUST-122,Wireless Headphones,Electronics,1,149.00,2025-12-14,Completed,Credit Card
+ORD-01420,CUST-086,Skincare Set,Beauty,1,72.00,2025-12-14,Shipped,Credit Card
+ORD-01421,CUST-125,Desk Lamp,Home & Kitchen,1,34.00,2025-12-15,Completed,Debit Card
+ORD-01422,CUST-195,Air Fryer XL,Home & Kitchen,4,119.00,2025-12-15,Returned,Credit Card
+ORD-01423,CUST-015,Laptop Pro 14,Electronics,1,1199.00,2025-12-15,Completed,Credit Card
+ORD-01424,CUST-122,Backpack,Fashion,2,65.00,2025-12-15,Completed,Cash on Delivery
+ORD-01425,CUST-204,Water Bottle,Sports,1,19.00,2025-12-15,Completed,Cash on Delivery
+ORD-01426,CUST-103,Portable Charger,Electronics,3,39.00,2025-12-16,Completed,Credit Card
+ORD-01427,CUST-100,Coffee Maker,Home & Kitchen,1,89.00,2025-12-16,Shipped,PayPal
+ORD-01428,CUST-053,Smartwatch S2,Electronics,1,229.00,2025-12-16,Shipped,PayPal
+ORD-01429,CUST-221,Water Bottle,Sports,1,19.00,2025-12-16,Completed,PayPal
+ORD-01430,CUST-093,Water Bottle,Sports,4,19.00,2025-12-17,Completed,Debit Card
+ORD-01431,CUST-117,Water Bottle,Sports,2,19.00,2025-12-17,Completed,PayPal
+ORD-01432,CUST-186,Fitness Tracker,Sports,5,99.00,2025-12-17,Returned,Cash on Delivery
+ORD-01433,CUST-178,Fitness Tracker,Sports,2,99.00,2025-12-17,Cancelled,Credit Card
+ORD-01434,CUST-220,Coffee Maker,Home & Kitchen,2,89.00,2025-12-17,Returned,Debit Card
+ORD-01435,CUST-205,Denim Jacket,Fashion,5,79.00,2025-12-17,Completed,Debit Card
+ORD-01436,CUST-167,Wireless Headphones,Electronics,1,149.00,2025-12-17,Completed,Debit Card
+ORD-01437,CUST-013,Wireless Headphones,Electronics,1,149.00,2025-12-17,Completed,Debit Card
+ORD-01438,CUST-046,Skincare Set,Beauty,2,72.00,2025-12-18,Completed,Cash on Delivery
+ORD-01439,CUST-100,Coffee Maker,Home & Kitchen,5,89.00,2025-12-18,Completed,PayPal
+ORD-01440,CUST-199,Smartwatch S2,Electronics,3,229.00,2025-12-18,Completed,Debit Card
+ORD-01441,CUST-127,Wireless Headphones,Electronics,2,149.00,2025-12-18,Completed,Cash on Delivery
+ORD-01442,CUST-071,Coffee Maker,Home & Kitchen,4,89.00,2025-12-18,Completed,Credit Card
+ORD-01443,CUST-172,Backpack,Fashion,4,65.00,2025-12-19,Returned,Cash on Delivery
+ORD-01444,CUST-092,Portable Charger,Electronics,5,39.00,2025-12-19,Returned,Debit Card
+ORD-01445,CUST-053,Wireless Headphones,Electronics,1,149.00,2025-12-19,Shipped,Credit Card
+ORD-01446,CUST-090,Portable Charger,Electronics,1,39.00,2025-12-19,Completed,Credit Card
+ORD-01447,CUST-161,Yoga Mat,Sports,1,29.00,2025-12-20,Completed,Debit Card
+ORD-01448,CUST-002,Desk Lamp,Home & Kitchen,1,34.00,2025-12-20,Shipped,Credit Card
+ORD-01449,CUST-012,Coffee Maker,Home & Kitchen,3,89.00,2025-12-20,Completed,Credit Card
+ORD-01450,CUST-155,Fitness Tracker,Sports,1,99.00,2025-12-20,Completed,Credit Card
+ORD-01451,CUST-099,Wireless Headphones,Electronics,3,149.00,2025-12-20,Completed,PayPal
+ORD-01452,CUST-045,Air Fryer XL,Home & Kitchen,4,119.00,2025-12-21,Cancelled,Credit Card
+ORD-01453,CUST-156,Wireless Headphones,Electronics,1,149.00,2025-12-21,Shipped,Credit Card
+ORD-01454,CUST-121,Coffee Maker,Home & Kitchen,3,89.00,2025-12-21,Shipped,Credit Card
+ORD-01455,CUST-227,Running Shoes,Fashion,1,95.00,2025-12-21,Shipped,Cash on Delivery
+ORD-01456,CUST-216,Backpack,Fashion,1,65.00,2025-12-21,Completed,Credit Card
+ORD-01457,CUST-048,Air Fryer XL,Home & Kitchen,1,119.00,2025-12-21,Processing,Credit Card
+ORD-01458,CUST-012,Laptop Pro 14,Electronics,1,1199.00,2025-12-22,Completed,Debit Card
+ORD-01459,CUST-039,Portable Charger,Electronics,2,39.00,2025-12-22,Shipped,PayPal
+ORD-01460,CUST-145,Portable Charger,Electronics,1,39.00,2025-12-23,Shipped,Credit Card
+ORD-01461,CUST-058,Coffee Maker,Home & Kitchen,2,89.00,2025-12-23,Shipped,Debit Card
+ORD-01462,CUST-141,Perfume 50ml,Beauty,1,84.00,2025-12-23,Shipped,Credit Card
+ORD-01463,CUST-088,Coffee Maker,Home & Kitchen,1,89.00,2025-12-23,Shipped,Cash on Delivery
+ORD-01464,CUST-234,Skincare Set,Beauty,5,72.00,2025-12-23,Shipped,Debit Card
+ORD-01465,CUST-061,Hair Dryer,Beauty,2,58.00,2025-12-23,Shipped,PayPal
+ORD-01466,CUST-028,Wireless Headphones,Electronics,5,149.00,2025-12-23,Cancelled,Debit Card
+ORD-01467,CUST-122,Coffee Maker,Home & Kitchen,4,89.00,2025-12-23,Shipped,PayPal
+ORD-01468,CUST-005,Water Bottle,Sports,2,19.00,2025-12-23,Shipped,Credit Card
+ORD-01469,CUST-217,Leather Wallet,Fashion,4,45.00,2025-12-24,Shipped,PayPal
+ORD-01470,CUST-131,Coffee Maker,Home & Kitchen,2,89.00,2025-12-24,Completed,Credit Card
+ORD-01471,CUST-053,Smartwatch S2,Electronics,1,229.00,2025-12-24,Completed,Credit Card
+ORD-01472,CUST-011,Portable Charger,Electronics,2,39.00,2025-12-24,Processing,Debit Card
+ORD-01473,CUST-167,Air Fryer XL,Home & Kitchen,1,119.00,2025-12-24,Shipped,Credit Card
+ORD-01474,CUST-122,Running Shoes,Fashion,1,95.00,2025-12-25,Completed,Debit Card
+ORD-01475,CUST-194,Wireless Headphones,Electronics,2,149.00,2025-12-26,Shipped,Debit Card
+ORD-01476,CUST-122,Yoga Mat,Sports,4,29.00,2025-12-26,Returned,Credit Card
+ORD-01477,CUST-053,Hair Dryer,Beauty,1,58.00,2025-12-26,Shipped,Credit Card
+ORD-01478,CUST-171,Electric Toothbrush,Beauty,2,69.00,2025-12-26,Shipped,Debit Card
+ORD-01479,CUST-173,Coffee Maker,Home & Kitchen,2,89.00,2025-12-27,Cancelled,Debit Card
+ORD-01480,CUST-122,Electric Toothbrush,Beauty,1,69.00,2025-12-27,Shipped,Debit Card
+ORD-01481,CUST-092,Wireless Headphones,Electronics,1,149.00,2025-12-27,Shipped,Credit Card
+ORD-01482,CUST-092,Yoga Mat,Sports,1,29.00,2025-12-27,Cancelled,Credit Card
+ORD-01483,CUST-183,Cookware Set,Home & Kitchen,5,159.00,2025-12-28,Processing,PayPal
+ORD-01484,CUST-078,Dumbbell Set,Sports,1,135.00,2025-12-29,Processing,Credit Card
+ORD-01485,CUST-061,Denim Jacket,Fashion,1,79.00,2025-12-29,Processing,Debit Card
+ORD-01486,CUST-161,Perfume 50ml,Beauty,1,84.00,2025-12-30,Cancelled,Debit Card
+ORD-01487,CUST-207,Leather Wallet,Fashion,1,45.00,2025-12-30,Cancelled,Debit Card
+ORD-01488,CUST-122,Electric Toothbrush,Beauty,3,69.00,2025-12-30,Processing,Credit Card
+ORD-01489,CUST-066,Skincare Set,Beauty,1,72.00,2025-12-30,Processing,Debit Card
+ORD-01490,CUST-161,Skincare Set,Beauty,5,72.00,2025-12-30,Shipped,Credit Card
+ORD-01491,CUST-135,Skincare Set,Beauty,1,72.00,2025-12-30,Shipped,Credit Card
+ORD-01492,CUST-100,Running Shoes,Fashion,4,95.00,2025-12-30,Processing,PayPal
+ORD-01493,CUST-030,Air Fryer XL,Home & Kitchen,2,119.00,2025-12-30,Processing,Debit Card
+ORD-01494,CUST-045,Air Fryer XL,Home & Kitchen,1,119.00,2025-12-30,Processing,Credit Card
+ORD-01495,CUST-161,Yoga Mat,Sports,2,29.00,2025-12-31,Shipped,Credit Card
+ORD-01496,CUST-117,Dumbbell Set,Sports,2,135.00,2025-12-31,Processing,PayPal
+ORD-01497,CUST-071,Air Fryer XL,Home & Kitchen,1,119.00,2025-12-31,Processing,Credit Card
+ORD-01498,CUST-217,Running Shoes,Fashion,2,95.00,2025-12-31,Shipped,Credit Card
+ORD-01499,CUST-249,Running Shoes,Fashion,1,95.00,2025-12-31,Shipped,PayPal
+ORD-01500,CUST-010,Hair Dryer,Beauty,1,58.00,2025-12-31,Processing,Cash on Delivery

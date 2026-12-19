@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated at runtime (rebuilt by build_index.py)
+storage/
+
+# Not accepted by the assignment
+*.ipynb
+.ipynb_checkpoints/
+
+.DS_Store

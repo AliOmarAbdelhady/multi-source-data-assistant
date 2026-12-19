@@ -87,7 +87,7 @@ python -m pytest --live -s tests/test_live.py
 Both are extras on top of the assignment. They talk to one gateway API, which runs the same workflow as `main.py`.
 The Groq key stays on the computer running the gateway.
 
-**Start the website.** Finish the setup above, then install Node.js 22.13 or newer and
+**Start the website.** Finish the setup above, then install Node.js (22.13+, 24.3+ or 26+) and
 [pnpm](https://pnpm.io/installation). From the project root, with the Python environment active:
 
 ```bash

@@ -1,4 +1,4 @@
-"""Validate NovaCart documents and orders against docs/DATA_PLAN.md."""
+"""Validate NovaCart documents and orders."""
 
 import csv
 import re

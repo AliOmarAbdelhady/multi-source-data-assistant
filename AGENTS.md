@@ -8,29 +8,25 @@ Instructions for the coding agent working in this repo.
 
 ## Before you write anything
 
-Read in this order: `RULES.md`, `docs/REQUIREMENTS.md`, `docs/ARCHITECTURE.md`, `docs/DATA_PLAN.md`, `docs/PLAN.md`.
-For the gateway, website or Android app, also read `docs/APPS_PLAN.md`.
-
-The user has approved all phases, 1 to 12.
+Read `README.md`. The planning notes (`RULES.md` and `docs/`) and the Markdown sources of the PDFs are kept on the
+owner's computer and are not in the public repository. If you have them, read them too.
 
 ## How to work
 
-1. Find the first phase in `docs/PLAN.md` or `docs/APPS_PLAN.md` with unticked steps, or take the one you were given.
-2. Do its steps in order.
-3. Run its finish check. Fix problems until it passes.
-4. Tick the boxes, commit locally, and report what changed, what you ran and the result.
-5. Continue to the next phase unless the user asked you to stop, or you are blocked.
+1. Stay within the request. Python code goes in `.py` files; notebooks are not allowed.
+2. Make the change and run the checks in `README.md`. Fix problems until they pass.
+3. Commit locally and report what changed, what you ran and the result.
 
-Never push or add a git remote.
+Push only when the user asks. `README.md` and `AGENTS.md` are the only Markdown files that may be pushed.
+Never commit `.env` or an API key.
 
 ## Ask the user when
 
-- an open decision at the top of `docs/PLAN.md` blocks the phase;
 - a requirement is unclear or two files disagree;
-- you want a dependency, file or feature the plan does not name;
+- you want a dependency, file or feature they did not ask for;
 - an API key or account is needed.
 
-Otherwise, follow the plan and keep going.
+Otherwise, keep going.
 
 ## The agents inside the product
 
@@ -43,7 +39,7 @@ Otherwise, follow the plan and keep going.
 | Response Generation Agent | yes | question, evidence, feedback on a retry | answer |
 | Judge Agent | yes, separate | question, evidence, answer, attempt number | score, decision, feedback, suggestions, retry target |
 
-Details are in `docs/ARCHITECTURE.md`.
+`README.md` explains how they work together.
 
 ## Common mistakes to avoid
 

@@ -177,16 +177,17 @@ using shared NovaCart facts. ReportLab renders the three PDFs in `data/documents
 Its columns are `order_id`, `customer_id`, `product`, `category`, `quantity`, `unit_price`,
 `order_date`, `order_status` and `payment_method`. Revenue is `quantity * unit_price` in USD.
 
-Run `python scripts/check_data.py` to validate the supplied files. To regenerate them, the following
-commands overwrite the CSV using seed `20250101`, render the PDFs from `data/sources/`, check
-the results and rebuild the index.
+Run `python scripts/check_data.py` to validate the supplied files. To regenerate the orders, the following
+commands overwrite the CSV using seed `20250101`, check the results and rebuild the index.
 
 ```bash
 python scripts/generate_orders.py
-python scripts/render_documents.py
 python scripts/check_data.py
 python build_index.py
 ```
+
+`scripts/render_documents.py` rendered the PDFs. Its Markdown sources are not in this repository, so it cannot run
+here. The finished PDFs are included and nothing else needs the sources.
 
 ## Project structure
 
@@ -197,7 +198,7 @@ python build_index.py
 | `assistant/graph.py`, `assistant/state.py`, `assistant/prompts.py` | Workflow, state, output models and instructions |
 | `assistant/agents/` | Classifier, generator and Judge |
 | `assistant/tools/` | PDF indexing, retrieval and SQL execution |
-| `data/`, `scripts/` | Sources, PDFs, orders and data utilities |
+| `data/`, `scripts/` | PDFs, orders and data utilities |
 | `storage/` | Generated FAISS index and chunk metadata, ignored by Git |
 | `tests/` | Offline checks and opt-in live suite |
 | `gateway/` | API for the website and app, with demo mode |
@@ -223,7 +224,4 @@ The gateway adds FastAPI and Uvicorn, pinned in [gateway/requirements.txt](gatew
 
 ## Project notes
 
-[Requirements](docs/REQUIREMENTS.md) · [Architecture](docs/ARCHITECTURE.md) ·
-[Data plan](docs/DATA_PLAN.md) · [Implementation plan](docs/PLAN.md) ·
-[Website and app plan](docs/APPS_PLAN.md) ·
-[Rules](RULES.md) · [Agent instructions](AGENTS.md)
+[Agent instructions](AGENTS.md)
